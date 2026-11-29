@@ -1,5 +1,5 @@
 {
- "derniereMaj": "2026-11-28T12:20:09Z",
+ "derniereMaj": "2026-11-29T05:21:34Z",
  "brief": {
   "periode": "Semaine du 23 novembre 2026",
   "titre": "Coris ouvre son capital au public, le budget 2027 entre dans sa dernière ligne droite et les fintechs se donnent rendez-vous à Cotonou",
@@ -199,6 +199,19 @@
    ],
    "source": "Bénin Web TV",
    "url": "https://beninwebtv.bj/benin-douane-declaration-argent-liquide-voyageurs-1er-decembre-2026/"
+  },
+  {
+   "date": "2026-12-01",
+   "titre": "Sécurité sociale (CNSS) : attestations des employeurs uniquement en ligne",
+   "detail": "À partir du 1er décembre, la Caisse nationale de sécurité sociale (CNSS) ne délivre plus au guichet l'attestation d'immatriculation ni l'attestation de paiement des cotisations : les employeurs doivent les demander sur le portail service-public.bj. Ces pièces figurent souvent dans les dossiers de crédit et d'ouverture de compte des entreprises, par exemple pour une PME de Cotonou qui demande un découvert.",
+   "pourquoi": "Les pièces CNSS fournies par les clients entreprises seront désormais des documents numériques, ce qui change la façon de les recevoir et de les vérifier.",
+   "preparer": [
+    "Mettre à jour les listes de pièces des dossiers de crédit et d'ouverture de compte pour accepter les attestations en ligne.",
+    "Vérifier avec la conformité comment contrôler l'authenticité de ces attestations numériques.",
+    "Informer les chargés de clientèle PME pour qu'ils accompagnent les clients dans la démarche en ligne."
+   ],
+   "source": "La Nouvelle Tribune",
+   "url": "https://lanouvelletribune.info/2026/11/benin-des-le-1er-decembre-la-cnss-abandonne-les-demandes-physiques/"
   },
   {
    "date": "2026-12-02",
@@ -575,6 +588,12 @@
    "resume": "Premier opérateur de mobile money au Bénin.",
    "actus": [
     {
+     "date": "2026-11-26",
+     "texte": "Lancement commercial à Cotonou de la carte prépayée virtuelle MoMo Mastercard, créée depuis l'application MoMo ou le *880# : 500 FCFA à l'émission, 0,5 % par rechargement, 1,5 % par paiement, solde plafonné à 2 millions FCFA ; MTN revendique plus de 200 000 cartes en phase pilote et vise un million.",
+     "source": "Banouto ; Bénin Web TV",
+     "url": "https://www.banouto.bj/economie/article/20261127-inclusion-financiere-au-benin-mtn-mobile-money-lance-sa-carte-virtuelle-momo-mastercard-pour-faciliter-le-paiement-en-ligne"
+    },
+    {
      "date": "2026-11-20",
      "texte": "MTN Business Bénin s'associe à l'éditeur Kaspersky pour proposer des solutions de cybersécurité aux entreprises béninoises, élargissant son offre au-delà de la téléphonie et du mobile money.",
      "source": "Agence Ecofin",
@@ -603,12 +622,6 @@
      "texte": "MTN figure, avec Moov Money, sur la liste BCEAO des participants autorisés à ouvrir PI-SPI au public au Bénin ; Celtiis Cash n'y apparaît pas.",
      "source": "BCEAO / La Marina",
      "url": "https://lamarina.bj/2026/08/14/marche-beninois-du-pi-spi-qui-manque-encore-a-lappel-du-paiement-instantane-de-la-bceao/"
-    },
-    {
-     "date": "2025-10-20",
-     "texte": "Lancement de MoMo Kash avec UBA et Jumo : microcrédit par téléphone, taux de remboursement supérieur à 95 % en phase de test.",
-     "source": "Cadre Co",
-     "url": "https://cadreco.media/evenement/2025/momo-kash-le-nouveau-produit-de-mtn-mobile-money-pour-transformer-lacces-au-credit-au-benin"
     }
    ]
   },
@@ -618,6 +631,12 @@
    "type": "Banque",
    "resume": "Filiale du groupe Orabank.",
    "actus": [
+    {
+     "date": "2026-11-26",
+     "texte": "Orabank Bénin est la banque émettrice de la carte virtuelle MoMo Mastercard de MTN, lancée commercialement le 26 novembre : elle en assure l'émission et le règlement, Mastercard fournissant le réseau.",
+     "source": "Banouto ; Agence Ecofin",
+     "url": "https://www.agenceecofin.com/actualites-services/2711-143855-momo-mastercard-mtn-lance-la-phase-commerciale-de-sa-carte-bancaire-virtuelle-au-benin"
+    },
     {
      "date": "2026-11-18",
      "texte": "Au niveau du groupe : le personnel d'Orabank Guinée est en grève illimitée depuis le 17 novembre pour des primes impayées depuis 2024 ; la médiation de la banque centrale guinéenne a échoué et plusieurs agences de Conakry sont fermées.",
@@ -770,6 +789,21 @@
   }
  ],
  "reglementation": [
+  {
+   "date": "2026-11-28",
+   "organisme": "Banque centrale du Nigeria (CBN)",
+   "titre": "Nigeria : marché interbancaire de pensions livrées et de swaps au jour le jour dès le 1er trimestre 2027",
+   "resume": "La CBN veut que les banques se refinancent entre elles contre des titres en garantie plutôt qu'auprès d'elle, et affiche l'objectif de doubler le crédit au secteur privé (de 12 % à environ 24 % du PIB) d'ici 2030.",
+   "implication": "Un marché monétaire nigérian plus profond et un crédit en forte hausse renforceront UBA, Access ou Zenith, très présentes sur les flux Bénin-Nigeria, et peuvent stabiliser le naira dont dépendent beaucoup de commerçants béninois.",
+   "pistes": [
+    "Suivre l'évolution du naira et des taux nigérians pour ajuster les offres de change et de financement du commerce frontalier (Sèmè, Malanville).",
+    "Étudier avec Ecobank Nigeria des solutions communes de trésorerie et de crédit fournisseur pour les importateurs béninois de produits nigérians.",
+    "Comparer ce dispositif avec le marché interbancaire de l'UEMOA pour préparer d'éventuelles évolutions de la BCEAO."
+   ],
+   "vigilance": "Une reprise rapide du crédit au Nigeria peut renforcer la concurrence des banques nigérianes sur les grandes entreprises béninoises.",
+   "source": "BusinessDay",
+   "url": "https://businessday.ng/business-economy/article/cbn-to-launch-repo-overnight-swap-markets-in-q1-2027/"
+  },
   {
    "date": "2026-11-27",
    "organisme": "Banque centrale du Nigeria (CBN)",
@@ -1349,6 +1383,27 @@
   ],
   "actus": [
    {
+    "date": "2026-11-28",
+    "titre": "Nigeria : objectif de doubler le crédit au secteur privé d'ici 2030",
+    "resume": "La banque centrale vise environ 24 % du PIB contre 12 % en 2025 ; l'inflation est tombée à 14,06 % en octobre et le naira est remonté à 1 376 pour un dollar le 27 novembre.",
+    "source": "BusinessDay ; Nairametrics",
+    "url": "https://businessday.ng/business-economy/article/cbn-plans-doubling-credit-to-private-sector-in-growth-push"
+   },
+   {
+    "date": "2026-11-27",
+    "titre": "Banques africaines : 23 % de leurs actifs en titres d'État",
+    "resume": "Selon l'Union africaine et l'OCDE, cette part était de 16 % en 2010 et dépasse 25 % dans douze pays, ce qui lie fortement la santé des banques à celle des États.",
+    "source": "Agence Ecofin",
+    "url": "https://www.ecofinagency.com/news-finances/2711-61251-african-banks-have-nearly-a-quarter-of-their-assets-in-government-debt-ghana-showed-can-be-cut"
+   },
+   {
+    "date": "2026-11-28",
+    "titre": "Ghana : rachat anticipé de 1,1 milliard de dollars de dette intérieure",
+    "resume": "L'État a remboursé 44 % d'une obligation à échéance de février 2027 et prévoit une nouvelle opération d'ici deux semaines.",
+    "source": "The Rio Times",
+    "url": "https://www.riotimesonline.com/ghana-ddep-bond-buyback-12-9-billion-february-2027/"
+   },
+   {
     "date": "2026-11-27",
     "titre": "Budget 2027 : 181,9 milliards FCFA pour l'Agriculture (+26 %)",
     "resume": "Le ministère de l'Agriculture prévoit 123,1 milliards FCFA d'investissements et vise 724 281 tonnes de coton et 4,1 millions de tonnes de céréales pour la campagne 2027-2028.",
@@ -1606,31 +1661,17 @@
     "resume": "L'ARENA (10,8 Md), la cité lacustre de Ganvié (10,4 Md) et Ouidah (8,2 Md) concentrent l'essentiel d'un budget en hausse de 74,5 %.",
     "source": "Bénin Web TV",
     "url": "https://beninwebtv.bj/budget-2027-au-benin-2933-milliards-de-fcfa-prevus-pour-larena-ganvie-et-ouidah/"
-   },
-   {
-    "date": "2026-11-19",
-    "titre": "Sénégal : budget rectificatif 2026 imposé par décret",
-    "resume": "Déficit prévu à 7,6 % du PIB et fonds de 300 milliards FCFA pour les arriérés intérieurs, préalable à un programme FMI d'environ 2,2 milliards de dollars.",
-    "source": "La Nouvelle Tribune",
-    "url": "https://lanouvelletribune.info/2026/11/senegal-diomaye-faye-impose-par-decret-le-budget-rectificatif-2026-rejete-par-lassemblee/"
-   },
-   {
-    "date": "2026-11-19",
-    "titre": "Port de Cotonou : 854 mètres de quais réceptionnés",
-    "resume": "Nouvelle étape du programme d'extension du port pour accroître sa capacité d'accueil.",
-    "source": "Agence Ecofin",
-    "url": "https://www.agenceecofin.com/actualites-infrastructures/1911-143605-le-port-de-cotonou-poursuit-ses-objectifs-de-capacite-avec-la-reception-de-854-metres-de-quais"
-   },
-   {
-    "date": "2026-11-19",
-    "titre": "Gaz : protocole Bénin-Togo-Côte d'Ivoire pour des achats communs de GNL",
-    "resume": "Signé à Abidjan, il prépare des approvisionnements concertés ; études financées par le programme PRIME-GAS de la Banque mondiale (140 millions de dollars, dont 45 pour le Bénin).",
-    "source": "Bénin Web TV",
-    "url": "https://beninwebtv.com/benin-togo-cote-ivoire-accord-gaz-gnl-19-novembre-2026/"
    }
   ]
  },
  "groupe": [
+  {
+   "date": "2026-11-27",
+   "titre": "Ecobank Ghana et MTN MoMo lancent « Ecobank Rapid Transfer » entre la Côte d'Ivoire et le Ghana",
+   "resume": "Approuvé par la Banque du Ghana, le service envoie de l'argent depuis la Côte d'Ivoire directement sur un portefeuille MoMo ghanéen, sans compte ni application supplémentaire ; l'envoi dans l'autre sens et l'extension à d'autres pays sont annoncés sans date.",
+   "source": "Ghana Business News (GNA)",
+   "url": "https://www.ghanabusinessnews.com/2026/11/27/mtn-momo-ecobank-launch-cross-border-money-transfer-service-between-ghana-cote-divoire/"
+  },
   {
    "date": "2026-11-26",
    "titre": "Ecobank Transnational : taux de créances douteuses ramené à 7,5 %",
@@ -1843,6 +1884,48 @@
   }
  ],
  "tendances": [
+  {
+   "date": "2026-11-26",
+   "titre": "Swift : 17 grandes banques passent aux opérations réelles sur son registre partagé",
+   "resume": "BNP Paribas, Citi, HSBC, Standard Chartered ou UBS testent jusqu'en décembre 2026 un registre de type blockchain relié au réseau Swift ; DBS et Citi y ont réglé un paiement en dollars en quelques minutes un week-end.",
+   "implication": "Les paiements internationaux pourraient devenir disponibles 24 heures sur 24 et quasi instantanés, ce qui relèvera les attentes des clients importateurs béninois envers leur banque.",
+   "pistes": [
+    "Demander au groupe Ecobank sa feuille de route sur le registre Swift et les paiements transfrontaliers en continu.",
+    "Recenser les clients importateurs (Chine, Inde, Europe) pour qui un règlement le week-end serait un vrai avantage commercial.",
+    "Intégrer ce sujet dans la formation des équipes trade et trésorerie."
+   ],
+   "vigilance": "Le projet reste un pilote, sans date de généralisation ni accès annoncé pour les banques africaines.",
+   "source": "Daily Star",
+   "url": "https://dailystar.co.za/2026/11/26/swift-spotlights-chainlink-as-17-banks-adopt-its-ledger-technology/"
+  },
+  {
+   "date": "2026-11-26",
+   "titre": "Royaume-Uni : la Banque d'Angleterre allège les fonds propres exigés des banques",
+   "resume": "Elle propose de réduire d'environ 0,3 point l'exigence de fonds propres des grandes banques, ce qui libérerait jusqu'à 175 milliards de livres de capacité de prêt, tout en signalant le risque lié à l'endettement massif des géants de l'IA.",
+   "implication": "Après les États-Unis, un deuxième grand régulateur assouplit ses règles de capital, alors que l'UEMOA poursuit le renforcement de son cadre prudentiel issu de Bâle.",
+   "pistes": [
+    "Suivre si la Commission bancaire de l'UMOA maintient ou adapte son calendrier de renforcement des fonds propres.",
+    "Comparer l'appétit des banques correspondantes européennes pour le financement du commerce africain après cet allègement.",
+    "Intégrer la concentration des risques liés à l'IA dans la veille sur les marchés internationaux."
+   ],
+   "vigilance": "Un assouplissement à l'étranger ne change rien aux ratios exigés au Bénin ; il ne doit pas être confondu avec une évolution locale.",
+   "source": "Disruption Banking",
+   "url": "https://www.disruptionbanking.com/2026/11/26/boe-lowers-capital-rules-for-uk-lenders-while-flagging-ai-debt-risks/"
+  },
+  {
+   "date": "2026-11-27",
+   "titre": "IA : les banques africaines qui passent par des prestataires réussissent mieux",
+   "resume": "Une étude sectorielle menée auprès de neuf institutions indique que 56 % des banques travaillant avec des prestataires d'IA dépassent leurs objectifs financiers, contre 33 % de celles qui développent seules, mais que beaucoup ne mesurent pas le retour de leurs projets.",
+   "implication": "Pour une filiale comme Ecobank Bénin, l'IA peut avancer plus vite par des partenariats ciblés qu'en développement interne, à condition de mesurer les résultats.",
+   "pistes": [
+    "Choisir un ou deux cas d'usage mesurables (détection de fraude, relance des impayés, réponse automatique aux clients) et fixer un indicateur de retour avant de lancer.",
+    "Recenser les prestataires d'IA déjà validés par le groupe Ecobank pour éviter des développements en double.",
+    "Associer la conformité dès le départ pour la protection des données personnelles des clients béninois."
+   ],
+   "vigilance": "L'échantillon de l'étude est très réduit (dix dirigeants) ; ses chiffres sont indicatifs.",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/ia-56-des-banques-africaines-qui-collaborent-avec-des-prestataires-depassent-leurs-objectifs-financiers_66001"
+  },
   {
    "date": "2026-11-25",
    "titre": "Corée du Sud : les stablecoins en won réservés à des émetteurs contrôlés par des banques",
@@ -2360,48 +2443,6 @@
    "vigilance": "Une baisse des provisions peut refléter des reprises ponctuelles plutôt qu'une amélioration durable de la qualité des crédits.",
    "source": "ThisDay (via allAfrica)",
    "url": "https://allafrica.com/stories/202611160824.html"
-  },
-  {
-   "date": "2026-11-16",
-   "titre": "Stablecoins : les régulateurs serrent la vis, du Brésil au Royaume-Uni",
-   "resume": "La banque centrale du Brésil assimile les conversions en stablecoins pour les transferts à du blanchiment et les interdit depuis le 1er octobre, tandis que la Chambre des Lords a approuvé le 11 novembre le cadre britannique et que la justice américaine a saisi plus de 1,2 milliard de dollars de cryptoactifs volés.",
-   "implication": "Les transferts de fonds par stablecoins, qui concurrencent nos rapatriements de la diaspora, vont être de plus en plus encadrés, ce qui renforce l'avantage des circuits bancaires conformes.",
-   "pistes": [
-    "Mettre en avant la sécurité et la traçabilité de nos offres de transferts de la diaspora face aux solutions cryptos.",
-    "Renforcer les scénarios de détection des virements liés à des plateformes de cryptoactifs dans le dispositif anti-blanchiment.",
-    "Suivre les travaux de la BCEAO sur les cryptoactifs pour être prêts à un futur cadre UEMOA."
-   ],
-   "vigilance": "Une interdiction trop rigide pourrait pousser les flux vers des canaux informels encore plus difficiles à surveiller.",
-   "source": "Bitcoin.com News",
-   "url": "https://news.bitcoin.com/stablecoins/brazil-central-bank-declares-stablecoins-fuel-money-laundering"
-  },
-  {
-   "date": "2026-11-16",
-   "titre": "Nigeria : des banques très liquides qui prêtent peu",
-   "resume": "Les dépôts de huit grandes banques nigérianes bondissent de 13,4 % mais leurs crédits ne progressent que de 2,4 %, faisant tomber le ratio crédits/dépôts à 37,2 % ; la demande de crédit des ménages remonte selon la banque centrale.",
-   "implication": "Les groupes nigérians présents au Bénin (UBA notamment) disposent de liquidités abondantes qu'ils pourraient chercher à placer dans la région.",
-   "pistes": [
-    "Surveiller les offres de crédit agressives d'UBA au Bénin sur les grandes entreprises.",
-    "Renforcer nos relations de financement du commerce Bénin-Nigeria avec les filiales du groupe au Nigeria.",
-    "Étudier le crédit à la consommation au point de vente, en forte demande au Nigeria."
-   ],
-   "vigilance": "La recapitalisation en cours des banques nigérianes peut changer rapidement leur stratégie régionale.",
-   "source": "BusinessDay",
-   "url": "https://businessday.ng/business-economy/article/banks-n55-7trn-loan-book-awaits-recapitalisation-lift/"
-  },
-  {
-   "date": "2026-11-15",
-   "titre": "Visa installe un bureau régional à Dakar",
-   "resume": "Visa ouvre d'ici fin 2026 un bureau couvrant l'Afrique de l'Ouest et du Centre, avec des partenariats commerçants (hôtels, transport) ; l'UEMOA comptait près de 7 millions de points marchands acceptant la monnaie électronique en 2025 (+86 %).",
-   "implication": "Les réseaux de cartes vont multiplier les offres régionales, avec les banques comme avec les opérateurs de mobile money.",
-   "pistes": [
-    "Négocier avec Visa des campagnes co-financées pour l'acceptation carte au Bénin.",
-    "Lancer une carte virtuelle pour les achats en ligne des clients jeunes.",
-    "Monter des offres de réductions partagées avec des commerçants clients."
-   ],
-   "vigilance": "Des accords directs entre réseaux et opérateurs mobiles pourraient réduire le rôle des banques émettrices.",
-   "source": "Le Jecos",
-   "url": "https://www.lejecos.com/Paiements-numeriques-Visa-ouvre-un-bureau-a-Dakar-avec-une-forte-ambition-sous-regionale_a31846.html"
   }
  ],
  "marche": {
@@ -2708,7 +2749,7 @@
      1,
      0,
      1,
-     0
+     1
     ]
    },
    {
@@ -2755,6 +2796,10 @@
    {
     "source": "Bénin Web TV, API PI-SPI Business approuvées (septembre 2026)",
     "url": "https://beninwebtv.com/en/benin-eleven-institutions-authorized-to-open-pi-spi-only-one-approved-business-api-2/"
+   },
+   {
+    "source": "Banouto, carte virtuelle MoMo Mastercard (novembre 2026)",
+    "url": "https://www.banouto.bj/economie/article/20261127-inclusion-financiere-au-benin-mtn-mobile-money-lance-sa-carte-virtuelle-momo-mastercard-pour-faciliter-le-paiement-en-ligne"
    }
   ],
   "lecture": "Sur la liste PI-SPI du 31 juillet 2026, onze établissements béninois sont autorisés, dont NSIA Banque et MTN ; la BIIC et Société Générale Bénin n'y figurent pas. Selon la presse, la seule API PI-SPI Business approuvée au Bénin est celle d'Ecobank. En dehors d'UBA, aucune communication publique d'une banque béninoise sur le paiement par téléphone ou un crédit 100 % numérique : deux terrains encore peu occupés."
@@ -2788,6 +2833,20 @@
   "url": "https://brvmdata.com/actions/"
  },
  "opportunites": [
+  {
+   "date": "2026-11-26",
+   "titre": "Cartes virtuelles : MTN et Orabank ouvrent au grand public le paiement en ligne sans compte bancaire",
+   "resume": "La carte prépayée virtuelle MoMo Mastercard, émise par Orabank Bénin, se crée en quelques secondes depuis le portefeuille MTN et sert à payer sur internet (abonnements, achats en ligne) dans la limite de 2 millions FCFA de solde.",
+   "implication": "Le mobile money entre sur le terrain des cartes prépayées bancaires, où Ecobank Bénin est présente, avec un parcours entièrement sur téléphone et une base de clients bien plus large.",
+   "pistes": [
+    "Comparer en détail les frais et plafonds de la carte prépayée Ecobank avec ceux de la carte MoMo (500 FCFA, 0,5 % au rechargement, 1,5 % par paiement) et ajuster l'offre si besoin.",
+    "Étudier l'émission d'une carte virtuelle Ecobank instantanée dans l'application mobile, rechargeable depuis un compte ou un portefeuille mobile money via PI-SPI.",
+    "Proposer à d'autres émetteurs de monnaie électronique (Moov Money, Celtiis) un partenariat d'émission de cartes, sur le modèle Orabank-MTN."
+   ],
+   "vigilance": "Les chiffres d'adoption sont annoncés par MTN et non vérifiés ; la fraude aux paiements en ligne augmente avec ce type de carte.",
+   "source": "Banouto ; Bénin Web TV",
+   "url": "https://www.banouto.bj/economie/article/20261127-inclusion-financiere-au-benin-mtn-mobile-money-lance-sa-carte-virtuelle-momo-mastercard-pour-faciliter-le-paiement-en-ligne"
+  },
   {
    "date": "2026-11-28",
    "titre": "Épargne de la diaspora : la BAD lance une initiative pour l'orienter vers des placements africains",
@@ -3332,19 +3391,6 @@
    "vigilance": "La qualité des créances titrisées et la liquidité des titres sur le marché secondaire sont à analyser dans la note d'information.",
    "source": "Le Jecos",
    "url": "https://www.lejecos.com/TITRISATION-La-BIDC-sollicite-63-milliards-de-FCFA-en-obligations_a31805.html"
-  },
-  {
-   "date": "2026-11-08",
-   "titre": "Les communes investissent et empruntent",
-   "resume": "Cotonou a voté un budget 2027 de 72,4 milliards FCFA avec des investissements en hausse de 47,5 %, et Abomey-Calavi (11,7 milliards) a autorisé un emprunt auprès d'UBA pour ses infrastructures.",
-   "implication": "Les grandes communes deviennent des emprunteurs et des donneurs d'ordre : un concurrent s'y est déjà positionné.",
-   "pistes": [
-    "Présenter aux mairies de Cotonou, Porto-Novo et Parakou une offre de financement d'infrastructures et de gestion des recettes.",
-    "Proposer aux entreprises attributaires des marchés communaux cautions et avances sur marché."
-   ],
-   "vigilance": "Selon La Marina, les dépenses de personnel des communes ont atteint 156 % de leurs recettes fiscales en 2025 : la capacité de remboursement doit être analysée commune par commune.",
-   "source": "La Nouvelle Tribune",
-   "url": "https://lanouvelletribune.info/2026/11/benin-abomey-calavi-adopte-un-budget-de-117-milliards-un-pret-autorise-pour-les-infrastructures/"
   }
  ],
  "historique": {
@@ -4104,9 +4150,181 @@
   "ARMP": "Autorité de régulation des marchés publics : elle contrôle les procédures d'attribution des marchés de l'État et des entreprises publiques au Bénin et tranche les litiges.",
   "CEA": "Commission économique des Nations unies pour l'Afrique : organe de l'ONU basé à Addis-Abeba qui conseille les États africains en politique économique.",
   "Initiative Diaspora (BAD)": "Programme de la Banque africaine de développement qui vise à orienter l'épargne des Africains vivant à l'étranger vers des investissements sur le continent.",
-  "FSC": "Financial Services Commission : régulateur financier de la Corée du Sud."
+  "FSC": "Financial Services Commission : régulateur financier de la Corée du Sud.",
+  "Carte prépayée virtuelle": "Carte de paiement sans support physique, créée sur téléphone, qui ne permet de dépenser que l'argent préalablement chargé dessus.",
+  "Pension livrée (repo)": "Prêt de court terme entre deux institutions financières où l'emprunteur remet des titres en garantie et s'engage à les racheter à une date et un prix fixés.",
+  "CNSS": "Caisse nationale de sécurité sociale du Bénin, qui collecte les cotisations sociales des employeurs et des salariés du privé et verse les prestations (retraites, allocations).",
+  "Système de Ponzi": "Escroquerie où les gains promis aux premiers investisseurs sont payés avec l'argent des nouveaux, jusqu'à l'effondrement du système.",
+  "Registre partagé (blockchain)": "Base de données tenue en commun par plusieurs participants, où chaque opération est enregistrée de façon infalsifiable et visible par tous.",
+  "Sukuk": "Titre de financement conforme à la finance islamique, adossé à un actif réel, qui verse aux investisseurs une part des revenus de cet actif au lieu d'un intérêt."
  },
  "journal": [
+  {
+   "date": "2026-11-29",
+   "synthese": "Week-end calme, marqué au Bénin par le lancement commercial de la carte virtuelle MoMo Mastercard de MTN, émise par Orabank, et par les chiffres du paiement instantané de la BCEAO ; au Nigeria, la banque centrale prépare un marché interbancaire et vise un doublement du crédit, tandis qu'Ecobank Ghana s'allie à MTN MoMo pour les transferts transfrontaliers.",
+   "articles": [
+    {
+     "theme": "Banques et concurrents",
+     "date": "2026-11-27",
+     "titre": "MTN MoMo lance à grande échelle sa carte virtuelle Mastercard, émise par Orabank Bénin",
+     "resume": "Après un pilote revendiqué de plus de 200 000 cartes, MTN commercialise depuis le 26 novembre une carte prépayée virtuelle créée depuis l'application MoMo ou le *880# : 500 FCFA à l'émission, 0,5 % par rechargement, 1,5 % par paiement, solde plafonné à 2 millions FCFA.",
+     "source": "Banouto ; Bénin Web TV",
+     "url": "https://www.banouto.bj/economie/article/20261127-inclusion-financiere-au-benin-mtn-mobile-money-lance-sa-carte-virtuelle-momo-mastercard-pour-faciliter-le-paiement-en-ligne"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-11-28",
+     "titre": "Mobile money : découper un transfert ne permet pas d'échapper aux frais",
+     "resume": "La gratuité des transferts entre particuliers fixée par la BCEAO s'apprécie sur le cumul de la journée (8 000 FCFA par jour et par opérateur) ; au-delà, les frais restent plafonnés à 0,8 % hors taxes, et la règle s'étendra aux transferts entre pays le 1er juin 2027.",
+     "source": "La Nouvelle Tribune",
+     "url": "https://lanouvelletribune.info/2026/11/mobile-money-uemoa-fractionner-un-transfert-ne-contourne-pas-le-seuil/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-11-28",
+     "titre": "Paiement instantané : 175 participants et près de 36 milliards FCFA échangés, mais 80 % des paiements restent en espèces",
+     "resume": "Au Next Fintech Forum de Cotonou, la plateforme PI-SPI de la BCEAO a été présentée avec plus de 90 % des banques connectées, environ 60 millions de comptes et 36 milliards FCFA de transactions depuis son lancement ; Wave revendique 25 millions d'utilisateurs mensuels.",
+     "source": "Cadre Éco",
+     "url": "https://cadreco.media/innovation-technologie/2026/fintech-linteroperabilite-a-lepreuve-des-usages"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-11-27",
+     "titre": "CNSS : les attestations des employeurs uniquement en ligne dès le 1er décembre",
+     "resume": "Les attestations d'immatriculation et de paiement des cotisations sociales ne seront plus délivrées au guichet : les entreprises devront les demander sur service-public.bj.",
+     "source": "La Nouvelle Tribune ; Bénin Web TV",
+     "url": "https://lanouvelletribune.info/2026/11/benin-des-le-1er-decembre-la-cnss-abandonne-les-demandes-physiques/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-11-28",
+     "titre": "Assurance des installations de la SBEE : l'autorité des marchés publics confirme l'Africaine des Assurances",
+     "resume": "L'ARMP a rejeté le recours de SUNU Assurances en comparant les offres hors taxes (348 contre 365 millions FCFA), la taxe sur les assurances variant selon le type de risque.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/assurance-de-la-sbee-pourquoi-larmp-a-valide-une-offre-plus-chere-toutes-taxes-comprises/"
+    },
+    {
+     "theme": "Ecobank",
+     "date": "2026-11-27",
+     "titre": "Ecobank Ghana et MTN MoMo lancent un transfert direct de la Côte d'Ivoire vers les portefeuilles MoMo au Ghana",
+     "resume": "Le service « Ecobank Rapid Transfer », approuvé par la Banque du Ghana, envoie de l'argent vers un portefeuille MoMo sans compte bancaire ; le sens inverse et d'autres pays sont annoncés sans calendrier.",
+     "source": "Ghana Business News (GNA)",
+     "url": "https://www.ghanabusinessnews.com/2026/11/27/mtn-momo-ecobank-launch-cross-border-money-transfer-service-between-ghana-cote-divoire/"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-11-28",
+     "titre": "Nigeria : la banque centrale lancera début 2027 un marché interbancaire de pensions livrées et de swaps",
+     "resume": "Le gouverneur de la CBN veut que les banques se prêtent davantage entre elles sans passer par la banque centrale, pour mieux transmettre ses décisions de taux à l'économie.",
+     "source": "BusinessDay",
+     "url": "https://businessday.ng/business-economy/article/cbn-to-launch-repo-overnight-swap-markets-in-q1-2027/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-11-28",
+     "titre": "Nigeria : objectif de doubler le crédit au secteur privé d'ici 2030",
+     "resume": "La CBN vise environ 24 % du PIB contre 12 % en 2025, alors que seuls 10 % des adultes empruntent auprès d'institutions formelles ; l'inflation est retombée à 14,06 % en octobre.",
+     "source": "BusinessDay",
+     "url": "https://businessday.ng/business-economy/article/cbn-plans-doubling-credit-to-private-sector-in-growth-push"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-11-28",
+     "titre": "Le naira remonte à 1 376 pour un dollar, avec un marché des changes très calme",
+     "resume": "Deuxième hausse d'affilée après un plus bas depuis mars ; les volumes interbancaires ont chuté de 55 % et le marché parallèle reste à 1 458 nairas.",
+     "source": "Nairametrics",
+     "url": "https://nairametrics.com/2026/11/28/naira-extends-recovery-to-n1376-as-interbank-fx-turnover-crashes-55/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-11-27",
+     "titre": "Nigeria : la banque centrale change le directeur général de Keystone Bank",
+     "resume": "Murtala Mohammed prend l'intérim depuis le 26 novembre ; la banque, sous contrôle de l'État depuis 2024, reste ouverte et ses dépôts sont garantis selon la CBN.",
+     "source": "Premium Times",
+     "url": "https://www.premiumtimesng.com/business/business-news/928348-cbn-appoints-acting-managing-director-for-keystone-bank.html"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-11-28",
+     "titre": "Ghana : rachat anticipé de 1,1 milliard de dollars de dette intérieure",
+     "resume": "L'État a remboursé par avance 44 % d'une obligation issue de sa restructuration de dette qui arrive à échéance en février 2027, et prévoit une nouvelle opération d'ici deux semaines.",
+     "source": "The Rio Times",
+     "url": "https://www.riotimesonline.com/ghana-ddep-bond-buyback-12-9-billion-february-2027/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-11-27",
+     "titre": "Banques africaines : près d'un quart de leurs actifs placés en dette publique",
+     "resume": "Selon l'Union africaine et l'OCDE, la part des titres d'État dans les bilans bancaires est passée de 16 % en 2010 à 23 % en 2023, et dépasse 25 % dans douze pays.",
+     "source": "Agence Ecofin",
+     "url": "https://www.ecofinagency.com/news-finances/2711-61251-african-banks-have-nearly-a-quarter-of-their-assets-in-government-debt-ghana-showed-can-be-cut"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-11-28",
+     "titre": "Sénégal : les députés veulent enquêter sur la dette publique de 2012 à 2026",
+     "resume": "Le bureau de l'Assemblée a validé quatre projets de commissions d'enquête, dont un sur la gestion de la dette et un sur des financements impliquant Banco Santander.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/senegal-dette-publique-2012-2026-enquete-parlementaire/"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-11-27",
+     "titre": "Finance islamique : cinq sukuk cotés à la BRVM pour 766 milliards FCFA",
+     "resume": "Au forum de Dakar, le ministre sénégalais des Finances a annoncé un nouveau sukuk ; la finance islamique ne pèse encore que 1,7 % des actifs bancaires de l'UEMOA.",
+     "source": "Le Jecos ; Dakaractu",
+     "url": "https://www.lejecos.com/FINANCE-ISLAMIQUE-AU-SENEGAL-Les-trois-priorites-de-Cheikh-Diba_a31914.html"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-11-27",
+     "titre": "Togo : sept arrestations dans une affaire de placement frauduleux promettant 3 % par jour",
+     "resume": "La plateforme non agréée CBC, présente dans plusieurs villes, est qualifiée de système de Ponzi par la police ; l'enquête s'étend à l'étranger.",
+     "source": "Togo First",
+     "url": "https://www.togofirst.com/fr/justice/2711-20782-affaire-cbc-au-togo-sept-suspects-interpelles-l-enquete-se-poursuit-sur-les-pertes-des-souscripteurs"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-11-28",
+     "titre": "Nigeria et Togo s'allient pour deux parcs de centres de données régionaux",
+     "resume": "Un protocole signé à Lagos prévoit un site principal au Nigeria et un site de secours au Togo, pour une première phase estimée entre 30 et 50 millions de dollars.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/nigeria-togo-deux-parcs-centres-donnees-afrique-ouest/"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-11-26",
+     "titre": "Royaume-Uni : la Banque d'Angleterre allège les exigences de fonds propres des banques",
+     "resume": "La baisse proposée (environ 0,3 point pour les grandes banques) libérerait jusqu'à 175 milliards de livres de capacité de prêt ; la banque centrale s'inquiète en parallèle de l'endettement lié à l'IA.",
+     "source": "Disruption Banking",
+     "url": "https://www.disruptionbanking.com/2026/11/26/boe-lowers-capital-rules-for-uk-lenders-while-flagging-ai-debt-risks/"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-11-26",
+     "titre": "Swift : 17 grandes banques font de vraies opérations sur son registre partagé",
+     "resume": "BNP Paribas, Citi, HSBC ou Standard Chartered testent jusqu'en décembre ce registre de type blockchain ; un paiement en dollars a été réglé en quelques minutes un week-end.",
+     "source": "Daily Star",
+     "url": "https://dailystar.co.za/2026/11/26/swift-spotlights-chainlink-as-17-banks-adopt-its-ledger-technology/"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-11-26",
+     "titre": "Asie : 14 pays coordonnent paiements numériques et règles sur les stablecoins",
+     "resume": "L'ASEAN, la Chine, le Japon et la Corée du Sud lancent un programme commun de paiements de détail transfrontaliers (transferts, tourisme, commerce en ligne).",
+     "source": "crypto.news",
+     "url": "https://crypto.news/asean-china-japan-south-korea-digital-payments/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-11-27",
+     "titre": "IA : les banques africaines qui s'appuient sur des prestataires obtiennent de meilleurs résultats",
+     "resume": "Selon une étude sectorielle, 56 % d'entre elles dépassent leurs objectifs financiers contre 33 % pour celles qui développent en interne ; beaucoup ne savent pas mesurer le retour de leurs projets.",
+     "source": "Sika Finance",
+     "url": "https://www.sikafinance.com/marches/ia-56-des-banques-africaines-qui-collaborent-avec-des-prestataires-depassent-leurs-objectifs-financiers_66001"
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "synthese": "Fin de semaine dominée par l'examen du budget 2027 au Parlement (Agriculture, PME, Sécurité, Défense) et par une Bourse régionale qui se stabilise après dix séances de baisse ; à l'extérieur, la banque centrale du Nigeria se félicite d'un milliard de dollars de transferts mensuels de la diaspora et la Corée du Sud confie aux banques l'émission des stablecoins.",
