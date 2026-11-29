@@ -1,5 +1,5 @@
 {
- "derniereMaj": "2026-11-29T05:21:34Z",
+ "derniereMaj": "2026-11-29T12:13:07Z",
  "brief": {
   "periode": "Semaine du 23 novembre 2026",
   "titre": "Coris ouvre son capital au public, le budget 2027 entre dans sa dernière ligne droite et les fintechs se donnent rendez-vous à Cotonou",
@@ -279,6 +279,19 @@
    "url": "https://www.les4verites.bj/le-ballet-des-ministres-et-des-presidents-dinstitutions-a-commence/"
   },
   {
+   "date": "2026-12-11",
+   "titre": "Port de Cotonou : date limite pour se positionner sur les futurs travaux",
+   "detail": "Le Port autonome de Cotonou (PAC) consulte les entreprises de BTP intéressées par ses futurs chantiers (capitainerie, centre de recrutement et de formation des dockers, parkings pour camions), financés en partie par un prêt envisagé de la BERD (Banque européenne pour la reconstruction et le développement) allant jusqu'à 20 millions d'euros, soit environ 13 milliards FCFA. Les entreprises ont jusqu'au 11 décembre pour rendre leur questionnaire ; les premiers appels d'offres sont prévus au 1er trimestre 2027.",
+   "pourquoi": "Les entreprises retenues auront besoin de cautions de soumission, de garanties de bonne exécution et de préfinancements : un marché à prendre pour les banques qui les accompagnent dès maintenant.",
+   "preparer": [
+    "Identifier les clients BTP susceptibles de répondre à la consultation et les contacter avant le 11 décembre.",
+    "Préparer une offre groupée cautions de soumission, garanties de bonne fin et avances sur marché.",
+    "Suivre la décision de la BERD et le calendrier des appels d'offres de 2027."
+   ],
+   "source": "Bénin Web TV",
+   "url": "https://beninwebtv.bj/port-cotonou-consultation-entreprises-11-decembre-2026/"
+  },
+  {
    "date": "2026-12-18",
    "titre": "La BRVM fête ses 30 ans",
    "detail": "La Bourse régionale des valeurs mobilières (BRVM), où sont cotées notamment la BIIC, Bank of Africa Bénin et Ecobank Transnational, célèbre ses 30 ans le 18 décembre à Abidjan. Le lancement des produits dérivés, initialement prévu ce jour-là, est reporté à 2027.",
@@ -500,6 +513,12 @@
    "resume": "Filiale du groupe ivoirien NSIA.",
    "actus": [
     {
+     "date": "2026-11-20",
+     "texte": "Au niveau du groupe : NSIA Asset Management distribue ses fonds de placement via Moov Money au Bénin, dès 1 000 FCFA (offre NSIA Invest).",
+     "source": "Matin Libre",
+     "url": "https://matinlibre.com/2026/11/28/moov-money-et-nsia-asset-management-rendent-linvestissement-accessible-des-1-000-fcfa/"
+    },
+    {
      "date": "2026-11-17",
      "texte": "Au niveau du groupe : NSIA Banque Sénégal a porté son capital de 27 à 51 milliards FCFA, devient filiale à part entière et vise le top 5 sénégalais d'ici 2030.",
      "source": "Le Jecos",
@@ -528,12 +547,6 @@
      "texte": "Obtient devant le tribunal de commerce de Dakar la condamnation d'une société débitrice à lui verser 111 millions FCFA, pour une créance bancaire d'environ 102 millions.",
      "source": "Financial Afrik",
      "url": "https://www.financialafrik.com/2026/10/05/senegal-nsia-banque-benin-fait-condamner-africa-business-services-a-111-millions-fcfa/"
-    },
-    {
-     "date": "2026-10-01",
-     "texte": "Edmond Koukou Adjikpè prend la direction générale ; Nina-Armelle Vignon Guendehou est reconduite comme directrice générale adjointe.",
-     "source": "Financial Afrik",
-     "url": "https://www.financialafrik.com/2026/10/06/nsia-banque-benin-edmond-koukou-adjikpe-et-nina-armelle-vignon-guendehou-un-duo-pour-accelerer/"
     }
    ]
   },
@@ -714,6 +727,12 @@
    "resume": "Service de mobile money de Moov Africa Bénin.",
    "actus": [
     {
+     "date": "2026-11-20",
+     "texte": "Lance avec NSIA Asset Management l'offre NSIA Invest : souscription à des fonds communs de placement dès 1 000 FCFA depuis le portefeuille Moov Money, par application ou code USSD.",
+     "source": "Matin Libre",
+     "url": "https://matinlibre.com/2026/11/28/moov-money-et-nsia-asset-management-rendent-linvestissement-accessible-des-1-000-fcfa/"
+    },
+    {
      "date": "2026-11-09",
      "texte": "Moov Africa Bénin passe 3e opérateur derrière Celtiis selon les données ARCEP 2025 : chiffre d'affaires de 82,3 milliards FCFA (−15,6 %) et 29,1 % des abonnés.",
      "source": "Bénin Web TV",
@@ -789,6 +808,21 @@
   }
  ],
  "reglementation": [
+  {
+   "date": "2026-11-29",
+   "organisme": "Banque du Ghana (BoG)",
+   "titre": "Ghana : après des cyberattaques, plafonds de retrait réduits et détection de fraude en temps réel obligatoire",
+   "resume": "Après la coupure des applications et de l'USSD de cinq banques le 27 novembre, la banque centrale abaisse temporairement les limites journalières des comptes et portefeuilles mobile money, exige des outils qui bloquent immédiatement les transactions suspectes et autorise l'ouverture des agences le week-end.",
+   "implication": "Une attaque coordonnée a suffi à couper les canaux numériques de plusieurs banques d'un pays voisin : c'est un test grandeur nature de ce que la BCEAO et la Commission bancaire pourraient exiger demain des banques béninoises.",
+   "pistes": [
+    "Vérifier avec les équipes sécurité que le blocage en temps réel des transactions suspectes couvre l'application, l'USSD, les cartes et les transferts PI-SPI.",
+    "Préparer un plan de continuité « canaux numériques coupés » : horaires d'agence élargis, plafonds temporaires, message clients prêt à diffuser.",
+    "Échanger avec Ecobank Ghana et le groupe sur les modes d'attaque observés pour renforcer les défenses de la filiale."
+   ],
+   "vigilance": "Les détails techniques de l'attaque ne sont pas publics ; une coupure de quelques heures suffit à faire basculer des clients vers le mobile money ou la concurrence.",
+   "source": "Graphic Online ; MyJoyOnline ; GhanaWeb",
+   "url": "https://www.graphic.com.gh/business/business-news/deposits-not-compromised-bank-of-ghana-moves-to-calm-fears-after-banks-suffer-cyber-attacks.html"
+  },
   {
    "date": "2026-11-28",
    "organisme": "Banque centrale du Nigeria (CBN)",
@@ -1383,6 +1417,13 @@
   ],
   "actus": [
    {
+    "date": "2026-11-29",
+    "titre": "Coton : objectif de 724 281 tonnes pour la campagne 2027-2028 (+6 %)",
+    "resume": "Après trois campagnes en baisse, l'État mise sur l'irrigation d'appoint de 10 000 hectares et six unités de semences ; il vise aussi 4,1 millions de tonnes de céréales.",
+    "source": "Africa24",
+    "url": "https://africa24tv.com/benin-724-281-tonnes-de-coton-attendues-en-2027-2028/"
+   },
+   {
     "date": "2026-11-28",
     "titre": "Nigeria : objectif de doubler le crédit au secteur privé d'ici 2030",
     "resume": "La banque centrale vise environ 24 % du PIB contre 12 % en 2025 ; l'inflation est tombée à 14,06 % en octobre et le naira est remonté à 1 376 pour un dollar le 27 novembre.",
@@ -1654,13 +1695,6 @@
     "resume": "Le comité ministériel de la Task Force se réunit à Abidjan les 20 et 21 novembre ; gouvernance de la banque centrale, système de paiement et fonds de stabilisation restent à trancher.",
     "source": "Koaci",
     "url": "https://www.koaci.com/article/2026/11/20/cote-divoire/economie/cote-divoire-eco-2027-abidjan-les-etats-membres-sactivent-a-faire-sauter-les-derniers-verrous-politiques-et-institutionnels-pour-concretiser-la-monnaie-unique-ouest-africaine_202860.html"
-   },
-   {
-    "date": "2026-11-19",
-    "titre": "Budget 2027 : 38 milliards FCFA pour le Tourisme, dont 29 milliards pour trois grands projets",
-    "resume": "L'ARENA (10,8 Md), la cité lacustre de Ganvié (10,4 Md) et Ouidah (8,2 Md) concentrent l'essentiel d'un budget en hausse de 74,5 %.",
-    "source": "Bénin Web TV",
-    "url": "https://beninwebtv.bj/budget-2027-au-benin-2933-milliards-de-fcfa-prevus-pour-larena-ganvie-et-ouidah/"
    }
   ]
  },
@@ -2834,6 +2868,20 @@
  },
  "opportunites": [
   {
+   "date": "2026-11-28",
+   "titre": "Épargne mobile : Moov Money distribue des fonds de placement NSIA dès 1 000 FCFA",
+   "resume": "Avec NSIA Invest, les clients Moov Money peuvent placer de petites sommes dans des fonds communs de placement actions, obligataires ou diversifiés, depuis une application ou un code USSD.",
+   "implication": "Les opérateurs mobiles commencent à capter l'épargne de la clientèle de masse, un terrain où les banques et leurs sociétés de gestion restent peu présentes au Bénin.",
+   "pistes": [
+    "Étudier une offre d'épargne programmée Ecobank à petit ticket (à partir de 1 000 FCFA) accessible depuis l'application et l'USSD.",
+    "Approcher une société de gestion régionale ou EDC Investment Corporation pour distribuer des fonds dans le réseau et l'application Ecobank.",
+    "Proposer aux clients salariés un virement automatique mensuel vers un produit d'épargne ou de placement."
+   ],
+   "vigilance": "Les fonds ne garantissent pas le capital : toute offre de placement doit être expliquée clairement pour éviter les litiges avec une clientèle peu familière des marchés.",
+   "source": "Matin Libre",
+   "url": "https://matinlibre.com/2026/11/28/moov-money-et-nsia-asset-management-rendent-linvestissement-accessible-des-1-000-fcfa/"
+  },
+  {
    "date": "2026-11-26",
    "titre": "Cartes virtuelles : MTN et Orabank ouvrent au grand public le paiement en ligne sans compte bancaire",
    "resume": "La carte prépayée virtuelle MoMo Mastercard, émise par Orabank Bénin, se crée en quelques secondes depuis le portefeuille MTN et sert à payer sur internet (abonnements, achats en ligne) dans la limite de 2 millions FCFA de solde.",
@@ -3377,20 +3425,6 @@
    "vigilance": "Ce sont des recommandations, pas des décisions adoptées.",
    "source": "La Marina",
    "url": "https://lamarina.bj/2026/11/10/electricite-au-benin-une-quinzaine-de-mesures-pour-ameliorer-loffre-la-gestion-et-lacces-au-service/"
-  },
-  {
-   "date": "2026-11-08",
-   "titre": "Obligations titrisées de la BIDC : 63 milliards FCFA à placer d'ici le 4 décembre",
-   "resume": "La BIDC, banque d'investissement de la CEDEAO, émet des obligations de 10 000 FCFA via un fonds de titrisation visé par l'AMF-UMOA, avec des coupons de 6,20 % à 6,65 % pour les tranches senior ; son total bilan est passé de 1 168 à 1 415 milliards FCFA entre 2024 et 2025.",
-   "implication": "Un placement régional à taux fixe s'ouvre pour notre trésorerie et pour l'épargne de nos clients patrimoniaux et institutionnels, dans un marché où les titres publics restent la référence.",
-   "pistes": [
-    "Comparer le rendement et le risque des tranches senior avec les derniers titres publics béninois avant de décider d'une souscription pour compte propre.",
-    "Proposer l'émission aux caisses de retraite, assureurs et mutuelles clients, avec le relais de la société de bourse partenaire du groupe.",
-    "Observer le montage (fonds de titrisation, tranches, garanties) comme modèle pour refinancer à terme nos propres crédits."
-   ],
-   "vigilance": "La qualité des créances titrisées et la liquidité des titres sur le marché secondaire sont à analyser dans la note d'information.",
-   "source": "Le Jecos",
-   "url": "https://www.lejecos.com/TITRISATION-La-BIDC-sollicite-63-milliards-de-FCFA-en-obligations_a31805.html"
   }
  ],
  "historique": {
@@ -4156,13 +4190,63 @@
   "CNSS": "Caisse nationale de sécurité sociale du Bénin, qui collecte les cotisations sociales des employeurs et des salariés du privé et verse les prestations (retraites, allocations).",
   "Système de Ponzi": "Escroquerie où les gains promis aux premiers investisseurs sont payés avec l'argent des nouveaux, jusqu'à l'effondrement du système.",
   "Registre partagé (blockchain)": "Base de données tenue en commun par plusieurs participants, où chaque opération est enregistrée de façon infalsifiable et visible par tous.",
-  "Sukuk": "Titre de financement conforme à la finance islamique, adossé à un actif réel, qui verse aux investisseurs une part des revenus de cet actif au lieu d'un intérêt."
+  "Sukuk": "Titre de financement conforme à la finance islamique, adossé à un actif réel, qui verse aux investisseurs une part des revenus de cet actif au lieu d'un intérêt.",
+  "FCP": "Fonds commun de placement : panier de titres (actions, obligations) géré par une société de gestion, dont chaque épargnant détient des parts.",
+  "BoG": "Bank of Ghana, la banque centrale du Ghana, qui fixe la politique monétaire et supervise les banques et le mobile money du pays."
  },
  "journal": [
   {
    "date": "2026-11-29",
-   "synthese": "Week-end calme, marqué au Bénin par le lancement commercial de la carte virtuelle MoMo Mastercard de MTN, émise par Orabank, et par les chiffres du paiement instantané de la BCEAO ; au Nigeria, la banque centrale prépare un marché interbancaire et vise un doublement du crédit, tandis qu'Ecobank Ghana s'allie à MTN MoMo pour les transferts transfrontaliers.",
+   "synthese": "Week-end dominé par les cyberattaques qui ont paralysé les services numériques de cinq banques au Ghana, poussant la banque centrale à abaisser les plafonds et à imposer la détection de fraude en temps réel ; au Bénin, MTN lance sa carte virtuelle avec Orabank, Moov Money ouvre les fonds de NSIA dès 1 000 FCFA et le coton vise 724 281 tonnes en 2027-2028.",
    "articles": [
+    {
+     "theme": "Afrique",
+     "date": "2026-11-29",
+     "titre": "Ghana : cyberattaques contre cinq banques, la banque centrale réduit les plafonds de retrait numérique",
+     "resume": "Applications et USSD ont été coupés le 27 novembre chez Access Bank, GCB, First Atlantic, Fidelity et Stanbic ; la Banque du Ghana assure que les dépôts ne sont pas touchés mais abaisse temporairement les limites journalières des comptes et portefeuilles mobile money.",
+     "source": "Graphic Online",
+     "url": "https://www.graphic.com.gh/business/business-news/deposits-not-compromised-bank-of-ghana-moves-to-calm-fears-after-banks-suffer-cyber-attacks.html"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-11-29",
+     "titre": "Ghana : les banques doivent bloquer en temps réel les transactions suspectes et peuvent ouvrir le week-end",
+     "resume": "Le gouverneur Johnson Asiama impose des outils de détection immédiate de la fraude, crée une cellule d'urgence cyber ouverte jour et nuit et autorise les agences à ouvrir samedi et dimanche pour les clients dépassant les nouveaux plafonds.",
+     "source": "MyJoyOnline ; GhanaWeb",
+     "url": "https://www.myjoyonline.com/bog-directs-banks-others-to-roll-out-smart-fraud-monitoring-tools-to-address-swarm-of-cyber-attacks/"
+    },
+    {
+     "theme": "Banques et concurrents",
+     "date": "2026-11-28",
+     "titre": "Moov Money et NSIA Asset Management : placer son épargne en fonds dès 1 000 FCFA depuis le téléphone",
+     "resume": "L'offre NSIA Invest, présentée à Cotonou le 20 novembre, permet de souscrire à des fonds communs de placement actions, obligataires ou diversifiés depuis le portefeuille Moov Money, y compris sans smartphone par code USSD.",
+     "source": "Matin Libre",
+     "url": "https://matinlibre.com/2026/11/28/moov-money-et-nsia-asset-management-rendent-linvestissement-accessible-des-1-000-fcfa/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-11-29",
+     "titre": "Coton : le Bénin vise 724 281 tonnes pour la campagne 2027-2028",
+     "resume": "Après trois campagnes de recul, l'objectif est une hausse d'environ 6 %, soutenue par l'irrigation d'appoint de 10 000 hectares et six unités de semences ; l'État vise aussi 4,1 millions de tonnes de céréales et un million de tonnes de soja.",
+     "source": "Africa24",
+     "url": "https://africa24tv.com/benin-724-281-tonnes-de-coton-attendues-en-2027-2028/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-11-28",
+     "titre": "Port de Cotonou : les entreprises ont jusqu'au 11 décembre pour se positionner sur les futurs travaux",
+     "resume": "Le Port autonome repousse la remise des questionnaires de la consultation menée avec la BERD, qui envisage un prêt allant jusqu'à 20 millions d'euros ; premiers appels d'offres au 1er trimestre 2027 et travaux possibles fin 2027.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/port-cotonou-consultation-entreprises-11-decembre-2026/"
+    },
+    {
+     "theme": "Banques et concurrents",
+     "date": "2026-11-26",
+     "titre": "Nigeria : environ 70 % des fraudes bancaires traitées par la police impliquent des complicités internes",
+     "resume": "Lors de la semaine anti-fraude d'UBA à Lagos, un responsable policier a estimé la part des dossiers avec compromission interne à 70 % ; les pertes déclarées de fraude au paiement numérique ont toutefois baissé de 51 % en 2025.",
+     "source": "The Rio Times",
+     "url": "https://riotimesonline.com/uba-fraud-awareness-week-insider-fraud-2026"
+    },
     {
      "theme": "Banques et concurrents",
      "date": "2026-11-27",
@@ -4194,14 +4278,6 @@
      "resume": "Les attestations d'immatriculation et de paiement des cotisations sociales ne seront plus délivrées au guichet : les entreprises devront les demander sur service-public.bj.",
      "source": "La Nouvelle Tribune ; Bénin Web TV",
      "url": "https://lanouvelletribune.info/2026/11/benin-des-le-1er-decembre-la-cnss-abandonne-les-demandes-physiques/"
-    },
-    {
-     "theme": "Bénin",
-     "date": "2026-11-28",
-     "titre": "Assurance des installations de la SBEE : l'autorité des marchés publics confirme l'Africaine des Assurances",
-     "resume": "L'ARMP a rejeté le recours de SUNU Assurances en comparant les offres hors taxes (348 contre 365 millions FCFA), la taxe sur les assurances variant selon le type de risque.",
-     "source": "Bénin Web TV",
-     "url": "https://beninwebtv.bj/assurance-de-la-sbee-pourquoi-larmp-a-valide-une-offre-plus-chere-toutes-taxes-comprises/"
     },
     {
      "theme": "Ecobank",
@@ -4238,34 +4314,10 @@
     {
      "theme": "Afrique",
      "date": "2026-11-27",
-     "titre": "Nigeria : la banque centrale change le directeur général de Keystone Bank",
-     "resume": "Murtala Mohammed prend l'intérim depuis le 26 novembre ; la banque, sous contrôle de l'État depuis 2024, reste ouverte et ses dépôts sont garantis selon la CBN.",
-     "source": "Premium Times",
-     "url": "https://www.premiumtimesng.com/business/business-news/928348-cbn-appoints-acting-managing-director-for-keystone-bank.html"
-    },
-    {
-     "theme": "Afrique",
-     "date": "2026-11-28",
-     "titre": "Ghana : rachat anticipé de 1,1 milliard de dollars de dette intérieure",
-     "resume": "L'État a remboursé par avance 44 % d'une obligation issue de sa restructuration de dette qui arrive à échéance en février 2027, et prévoit une nouvelle opération d'ici deux semaines.",
-     "source": "The Rio Times",
-     "url": "https://www.riotimesonline.com/ghana-ddep-bond-buyback-12-9-billion-february-2027/"
-    },
-    {
-     "theme": "Afrique",
-     "date": "2026-11-27",
      "titre": "Banques africaines : près d'un quart de leurs actifs placés en dette publique",
      "resume": "Selon l'Union africaine et l'OCDE, la part des titres d'État dans les bilans bancaires est passée de 16 % en 2010 à 23 % en 2023, et dépasse 25 % dans douze pays.",
      "source": "Agence Ecofin",
      "url": "https://www.ecofinagency.com/news-finances/2711-61251-african-banks-have-nearly-a-quarter-of-their-assets-in-government-debt-ghana-showed-can-be-cut"
-    },
-    {
-     "theme": "Afrique",
-     "date": "2026-11-28",
-     "titre": "Sénégal : les députés veulent enquêter sur la dette publique de 2012 à 2026",
-     "resume": "Le bureau de l'Assemblée a validé quatre projets de commissions d'enquête, dont un sur la gestion de la dette et un sur des financements impliquant Banco Santander.",
-     "source": "Bénin Web TV",
-     "url": "https://beninwebtv.bj/senegal-dette-publique-2012-2026-enquete-parlementaire/"
     },
     {
      "theme": "Régulation et marchés",
@@ -4284,14 +4336,6 @@
      "url": "https://www.togofirst.com/fr/justice/2711-20782-affaire-cbc-au-togo-sept-suspects-interpelles-l-enquete-se-poursuit-sur-les-pertes-des-souscripteurs"
     },
     {
-     "theme": "Afrique",
-     "date": "2026-11-28",
-     "titre": "Nigeria et Togo s'allient pour deux parcs de centres de données régionaux",
-     "resume": "Un protocole signé à Lagos prévoit un site principal au Nigeria et un site de secours au Togo, pour une première phase estimée entre 30 et 50 millions de dollars.",
-     "source": "Bénin Web TV",
-     "url": "https://beninwebtv.bj/nigeria-togo-deux-parcs-centres-donnees-afrique-ouest/"
-    },
-    {
      "theme": "Monde",
      "date": "2026-11-26",
      "titre": "Royaume-Uni : la Banque d'Angleterre allège les exigences de fonds propres des banques",
@@ -4306,14 +4350,6 @@
      "resume": "BNP Paribas, Citi, HSBC ou Standard Chartered testent jusqu'en décembre ce registre de type blockchain ; un paiement en dollars a été réglé en quelques minutes un week-end.",
      "source": "Daily Star",
      "url": "https://dailystar.co.za/2026/11/26/swift-spotlights-chainlink-as-17-banks-adopt-its-ledger-technology/"
-    },
-    {
-     "theme": "Monde",
-     "date": "2026-11-26",
-     "titre": "Asie : 14 pays coordonnent paiements numériques et règles sur les stablecoins",
-     "resume": "L'ASEAN, la Chine, le Japon et la Corée du Sud lancent un programme commun de paiements de détail transfrontaliers (transferts, tourisme, commerce en ligne).",
-     "source": "crypto.news",
-     "url": "https://crypto.news/asean-china-japan-south-korea-digital-payments/"
     },
     {
      "theme": "Afrique",
