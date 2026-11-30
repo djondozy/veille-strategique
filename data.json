@@ -1,91 +1,78 @@
 {
- "derniereMaj": "2026-11-29T12:13:07Z",
+ "derniereMaj": "2026-11-30T05:13:45Z",
  "brief": {
-  "periode": "Semaine du 23 novembre 2026",
-  "titre": "Coris ouvre son capital au public, le budget 2027 entre dans sa dernière ligne droite et les fintechs se donnent rendez-vous à Cotonou",
-  "intro": "Les cinq informations publiques qui comptent le plus pour la banque au Bénin en ce début de semaine, classées par importance.",
+  "periode": "Semaine du 30 novembre 2026",
+  "titre": "Taux directeur de la BCEAO le 2 décembre, Coris en Bourse et nouvelles obligations en ligne au 1er décembre",
+  "intro": "Les cinq informations publiques qui comptent le plus pour la banque au Bénin cette semaine, classées par importance.",
   "points": [
    {
-    "titre": "Coris Bank Côte d'Ivoire ouvre 20 % de son capital le 30 novembre, avant sa filiale béninoise",
-    "texte": "Du 30 novembre au 4 décembre, le groupe Coris vend 8,16 millions d'actions de sa filiale ivoirienne à 7 720 FCFA (62,7 milliards FCFA au total), avec un prix réduit pour son personnel. Cette opération sert de test avant l'entrée en Bourse de Coris Bank Bénin, annoncée pour janvier 2027 avec 19 milliards FCFA à lever.",
-    "implication": "Le succès ou non de cette offre donnera le ton de celle de Coris Bank Bénin, qui sollicitera directement l'épargne de nos clients et renforcera un concurrent déjà mieux classé que nous.",
+    "titre": "La BCEAO fixe son taux directeur le 2 décembre",
+    "texte": "Le Comité de politique monétaire de la BCEAO tient à Dakar le 2 décembre sa dernière réunion de l'année ; le taux directeur est à 3 % depuis mars 2026. La décision intervient après dix séances de baisse de la Bourse régionale et un fort recours des États au marché des titres publics.",
+    "implication": "Toute variation du taux change immédiatement notre coût de refinancement et la marge de nos crédits et dépôts à terme.",
     "pistes": [
-     "Suivre le taux de souscription et la répartition par pays à la clôture du 4 décembre pour estimer l'appétit des épargnants béninois.",
-     "Proposer à nos clients patrimoniaux un service de souscription et de conservation de titres BRVM, avec un crédit adossé aux titres si besoin.",
-     "Préparer des arguments commerciaux pour les entreprises clientes que Coris pourrait démarcher avec ses nouveaux fonds propres."
+     "Préparer deux grilles de taux (statu quo et hausse de 0,25 point) prêtes à appliquer dès le 3 décembre.",
+     "Contacter les grandes entreprises clientes avant la décision pour leur proposer de fixer le taux de leurs crédits en cours de négociation.",
+     "Ajuster la stratégie de souscription aux titres publics UMOA-Titres selon la décision."
     ],
-    "vigilance": "Une forte souscription pourrait entraîner des retraits de dépôts à terme au profit des actions en décembre et janvier.",
-    "source": "Financial Afrik",
-    "url": "https://www.financialafrik.com/2026/11/21/guide-pratique-ou-et-comment-souscrire-a-lopv-de-coris-bank-cote-divoire/"
+    "vigilance": "Un communiqué qui insisterait sur l'inflation pourrait annoncer un resserrement en 2027 même en cas de statu quo.",
+    "source": "Leral (annonce BCEAO)",
+    "url": "https://www.leral.net/La-BCEAO-annonce-une-reunion-ordinaire-de-son-Comite-de-Politique-Monetaire_a411483.html"
    },
    {
-    "titre": "Budget 2027 : fin de l'examen en commission le 30 novembre, vote prévu le 8 décembre",
-    "texte": "Les auditions des ministères se poursuivent cette semaine sur un projet de 4 757 milliards FCFA (+14,7 %), avec un déficit visé à 2,8 % du PIB et 1 597 milliards FCFA de dépenses sociales. Le gouvernement a en parallèle présenté le PAG 2026-2033, qui table sur 7,7 % de croissance moyenne et fait de la fin de l'extrême pauvreté sa priorité.",
-    "implication": "Les lignes budgétaires désormais connues (cantines, santé, numérique, tourisme) désignent les fournisseurs de l'État qui auront besoin de préfinancement et de cautions en 2027.",
+    "titre": "Coris Bank : souscription ivoirienne ouverte, la béninoise suit le 7 décembre",
+    "texte": "Du 30 novembre au 4 décembre, le groupe Coris vend 20 % de sa filiale ivoirienne à 7 720 FCFA l'action, pour une cotation le 15 janvier 2027. Coris Bank Bénin ouvrira à son tour 20 % de son capital du 7 au 11 décembre, à 4 700 FCFA l'action, pour environ 19,2 milliards FCFA.",
+    "implication": "Un concurrent mieux classé que nous va solliciter directement l'épargne des Béninois et gagner en visibilité auprès des clients.",
     "pistes": [
-     "Établir, ministère par ministère, la liste des marchés 2027 et des entreprises clientes susceptibles de les remporter.",
-     "Préparer une offre de cautions de soumission et d'avances sur marchés publics prête dès le vote du 8 décembre.",
-     "Rapprocher la cellule secteur public des agences chargées des cantines et des grands projets touristiques (Ganvié, Ouidah)."
+     "Proposer à nos clients patrimoniaux un service de souscription et de conservation de titres BRVM, avec un crédit adossé aux titres si besoin.",
+     "Suivre le taux de souscription à la clôture du 4 décembre pour anticiper l'appétit des épargnants béninois.",
+     "Prévoir une offre de dépôt à terme compétitive en décembre pour retenir l'épargne tentée par les actions."
     ],
-    "vigilance": "Les retards de paiement de l'État restent le principal risque des crédits aux fournisseurs publics.",
+    "vigilance": "Des retraits de dépôts à terme au profit de l'offre Coris sont possibles en décembre.",
+    "source": "allAfrica (Daba Finance) ; Bénin Web TV",
+    "url": "https://allafrica.com/stories/202611270647.html"
+   },
+   {
+    "titre": "Budget 2027 : vote en séance plénière le 8 décembre",
+    "texte": "Après l'examen en commission des budgets de chaque ministère, le projet de budget 2027 doit être voté en séance plénière le 8 décembre. Le gouvernement vise une croissance d'au moins 8 %, avec 1 597 milliards FCFA de dépenses sociales.",
+    "implication": "Les crédits votés orienteront la commande publique 2027 et donc les besoins de cautions, d'avances et de crédits de nos entreprises clientes.",
+    "pistes": [
+     "Recenser les clients titulaires de marchés publics dans les ministères les mieux dotés (agriculture, enseignement technique, infrastructures).",
+     "Préparer une offre de cautions de marché et d'avances sur créances publiques pour janvier 2027.",
+     "Analyser la loi de finances votée pour repérer toute mesure fiscale touchant les banques ou les placements."
+    ],
+    "vigilance": "La part importante de financements extérieurs dans certains budgets peut retarder les décaissements et les paiements aux entreprises.",
     "source": "Le Matinal",
     "url": "https://lematinal.bj/budget-general-de-letat-2027-le-gouvernement-mise-sur-une-croissance-dau-moins-8/"
    },
    {
-    "titre": "Next Fintech Forum à Cotonou les 26 et 27 novembre, en présence de la BCEAO",
-    "texte": "La 8e édition du forum de l'Alliance Fintech UEMOA réunit fintechs, banques, BCEAO, Commission de l'UEMOA, BOAD et autorité des marchés, avec le Nigeria et le Ghana à l'honneur. Dans le même temps, MTN Business élargit son offre aux entreprises béninoises avec un partenariat de cybersécurité conclu avec Kaspersky.",
-    "implication": "Les fintechs et les opérateurs télécoms cherchent à capter la relation avec les entreprises et les particuliers, et le forum sera l'occasion de nouer des partenariats ou de voir des concurrents s'allier.",
+    "titre": "1er décembre : espèces des voyageurs et attestations CNSS passent en ligne",
+    "texte": "Dès le 1er décembre, les voyageurs devront déclarer en ligne à la douane les espèces qu'ils transportent, et la CNSS ne délivrera plus les attestations des employeurs qu'en ligne. Ces deux mesures poursuivent la dématérialisation des démarches au Bénin.",
+    "implication": "Nos clients voyageurs et entreprises auront besoin de justificatifs de retrait et de paiement en ligne, et nos dossiers de crédit devront intégrer les attestations CNSS électroniques.",
     "pistes": [
-     "Envoyer une délégation (digital, PME, conformité) avec une liste de fintechs béninoises et nigérianes à rencontrer en priorité.",
-     "Présenter nos interfaces de paiement (API, PI-SPI) comme socle pour les fintechs qui ont besoin d'une banque partenaire.",
-     "Étudier une offre groupée pour les PME clientes associant compte, paiement marchand et protection contre la fraude."
+     "Informer les clients particuliers qui retirent de grosses sommes en devises des nouvelles règles de déclaration.",
+     "Adapter les listes de pièces des dossiers de crédit et de marchés pour accepter les attestations CNSS en ligne.",
+     "Proposer aux voyageurs fréquents une carte prépayée en devises comme alternative aux espèces."
     ],
-    "vigilance": "Tout partenariat fintech doit respecter les règles BCEAO d'authentification forte et de sécurité des API, généralisées ce mois-ci.",
-    "source": "Digital Mag CI",
-    "url": "https://digitalmag.ci/next-fintech-forum-2026-cotonou-devient-la-capitale-de-la-fintech-en-afrique-de-louest/"
+    "vigilance": "Des clients mal informés pourraient voir leurs espèces retenues à la frontière et reprocher à la banque un manque de conseil.",
+    "source": "Bénin Web TV ; La Nouvelle Tribune",
+    "url": "https://beninwebtv.bj/benin-douane-declaration-argent-liquide-voyageurs-1er-decembre-2026/"
    },
    {
-    "titre": "Bourse régionale en repli avant le comité de politique monétaire de la BCEAO du 2 décembre",
-    "texte": "Le BRVM Composite a perdu 4,5 % en une semaine (492,89 points le 20 novembre), même s'il reste en hausse de 42,6 % depuis janvier. La BCEAO réunit son comité de politique monétaire le 2 décembre, alors que l'inflation béninoise reste sous les 3 % et que le crédit est plus cher au Bénin qu'ailleurs dans l'UEMOA.",
-    "implication": "Le repli des cours réduit la valeur des portefeuilles titres des clients et la décision du 2 décembre fixera le coût de notre refinancement pour le début 2027.",
+    "titre": "Sécurité : cyberattaques au Ghana et fraude interne entre Abidjan et Dakar",
+    "texte": "Au Ghana, la banque centrale a dû abaisser les plafonds de transactions et allonger les horaires des agences après des cyberattaques contre plusieurs banques. Entre Abidjan et Dakar, des employés de banque figurent parmi les suspects d'un réseau de virements frauduleux de plusieurs milliards FCFA.",
+    "implication": "Les attaques et la fraude interne visent désormais des banques de la région : la continuité de nos services numériques et nos contrôles internes sont exposés.",
     "pistes": [
-     "Préparer deux scénarios de tarification des crédits (taux maintenu ou baissé) pour réagir dès le 2 décembre.",
-     "Informer les clients investisseurs de la volatilité actuelle et proposer des placements moins risqués (titres publics, dépôts à terme).",
-     "Suivre l'évolution des valeurs béninoises (BIIC, BOA Bénin) et d'ETI pendant la période de souscription de Coris."
+     "Tester notre plan de continuité d'activité sur un scénario d'arrêt de l'application mobile et des paiements par carte.",
+     "Renforcer la surveillance en temps réel des virements inhabituels et des accès des agents aux comptes clients.",
+     "Préparer un message clients rassurant prêt à diffuser en cas d'incident."
     ],
-    "vigilance": "Une baisse prolongée de la Bourse pourrait peser sur l'appétit pour les introductions en Bourse et sur les garanties en titres.",
-    "source": "Financial Afrik",
-    "url": "https://www.financialafrik.com/2026/11/22/la-quotidienne-des-marches-financiers-africains-8/"
-   },
-   {
-    "titre": "Nigeria : le naira faiblit avant le comité monétaire des 23 et 24 novembre",
-    "texte": "Le naira a reculé de 2,6 % en une semaine, à 1 389,73 pour un dollar, malgré 1,3 milliard de dollars d'intervention de la banque centrale, et les réserves sont tombées à 54,65 milliards de dollars. Les analystes attendent un maintien du taux directeur à 23 %.",
-    "implication": "Un naira plus faible renchérit les produits béninois au Nigeria et modifie les flux de change et de réexportation qui passent par Cotonou.",
-    "pistes": [
-     "Interroger nos clients importateurs-réexportateurs sur l'impact du change et ajuster leurs lignes de crédit si besoin.",
-     "Proposer des opérations de couverture ou de paiement rapide naira-FCFA via le réseau du groupe au Nigeria.",
-     "Surveiller le marché parallèle du change à la frontière pour repérer les risques de blanchiment."
-    ],
-    "vigilance": "La volatilité du naira augmente le risque d'impayés chez les clients exposés au commerce avec le Nigeria.",
-    "source": "The Sun (Nigeria)",
-    "url": "https://thesun.ng/naira-under-pressure-despite-cbns-1-3bn-intervention/"
+    "vigilance": "Un incident au Bénin pourrait conduire la BCEAO à imposer des plafonds ou des contrôles supplémentaires, comme au Ghana.",
+    "source": "MyJoyOnline ; Koaci",
+    "url": "https://www.myjoyonline.com/bog-intensifies-moves-to-protect-customers-funds-after-cyber-attacks/"
    }
   ]
  },
  "echeances": [
-  {
-   "date": "2026-11-22",
-   "titre": "Retraités : la preuve de vie au Fonds national des retraites prolongée jusqu'au 22 novembre",
-   "detail": "Chaque retraité de l'État doit prouver qu'il est en vie pour continuer à toucher sa pension. Le Fonds national des retraites du Bénin (FNRB) propose depuis le 15 octobre une application mobile « Preuve de vie » et des bornes biométriques (il faut son numéro personnel d'identification et son numéro de livret de pension). Le ministère de l'Économie et des Finances a repoussé la date limite du 15 au dimanche 22 novembre 2026.",
-   "pourquoi": "Beaucoup de pensions sont versées sur des comptes bancaires : un retraité qui oublie la démarche risque une suspension de pension, donc des comptes moins alimentés et des remboursements de crédit en retard.",
-   "preparer": [
-    "Relancer par SMS et en agence les clients retraités sur la nouvelle date limite du 22 novembre.",
-    "Proposer en agence une aide simple pour télécharger l'application et faire la démarche.",
-    "Surveiller en décembre les comptes de retraités sans virement de pension pour anticiper les impayés sur prêts."
-   ],
-   "source": "Bénin Web TV",
-   "url": "https://beninwebtv.bj/benin-le-gouvernement-prolonge-jusquau-22-novembre-la-campagne-de-preuve-de-vie-digitalisee-du-fnrb/"
-  },
   {
    "date": "2026-11-23",
    "titre": "Nigeria : réunion de politique monétaire de la banque centrale (23-24 novembre)",
@@ -212,6 +199,19 @@
    ],
    "source": "La Nouvelle Tribune",
    "url": "https://lanouvelletribune.info/2026/11/benin-des-le-1er-decembre-la-cnss-abandonne-les-demandes-physiques/"
+  },
+  {
+   "date": "2026-12-01",
+   "titre": "Nigeria : entrée en Bourse de la raffinerie Dangote",
+   "detail": "La raffinerie Dangote (650 000 barils par jour), la plus grande d'Afrique, est cotée à la Bourse nigériane (NGX) le 1er décembre 2026, au prix de 525 nairas l'action. Environ 3,8 millions d'épargnants dans 121 pays ont souscrit. Exemple : la raffinerie a déjà baissé plusieurs fois son prix de l'essence, ce qui pèse sur le prix du carburant vendu de façon informelle (kpayo) au Bénin.",
+   "pourquoi": "Cette cotation et la baisse du prix du carburant nigérian modifient les flux commerciaux et la trésorerie de nos clients importateurs, distributeurs et transporteurs.",
+   "preparer": [
+    "Suivre le premier cours et l'évolution des prix de l'essence au Nigeria pendant la semaine.",
+    "Identifier les clients distributeurs et transporteurs exposés à une baisse des prix ou à la contrebande.",
+    "Préparer une offre de préfinancement pour les importateurs agréés de produits pétroliers."
+   ],
+   "source": "Daily Trust",
+   "url": "https://dailytrust.com/dangote-others-cut-petrol-prices-as-refinery-lists-on-ngx-tomorrow/"
   },
   {
    "date": "2026-12-02",
@@ -808,6 +808,21 @@
   }
  ],
  "reglementation": [
+  {
+   "date": "2026-11-24",
+   "organisme": "Banque centrale du Nigeria (CBN)",
+   "titre": "Nigeria : les bureaux de change peuvent acheter jusqu'à 1 million de dollars en espèces par semaine",
+   "resume": "Depuis le 25 novembre, le plafond hebdomadaire d'achat de dollars en espèces des bureaux de change passe de 150 000 à 1 million de dollars ; le naira a fini la semaine à 1 367 pour un dollar.",
+   "implication": "Un marché des changes nigérian plus fluide facilite les règlements de nos clients commerçants actifs avec le Nigeria, mais modifie aussi les circuits informels de change à la frontière.",
+   "pistes": [
+    "Proposer aux commerçants de Cotonou et de Sèmè des solutions de règlement en naira via le réseau Ecobank Nigeria.",
+    "Suivre l'écart entre taux officiel et marché parallèle pour ajuster nos cotations aux clients.",
+    "Rappeler aux agences frontalières les règles de déclaration des espèces en vigueur au Bénin dès le 1er décembre."
+   ],
+   "vigilance": "L'écart de plus de 90 nairas avec le marché parallèle reste un signal de fragilité du naira.",
+   "source": "Within Nigeria",
+   "url": "https://www.withinnigeria.com/2026/11/29/dollar-to-naira-today-november-29-2026-nfem-cbn-and-black-market-rates-as-naira-ends-week-stronger/"
+  },
   {
    "date": "2026-11-29",
    "organisme": "Banque du Ghana (BoG)",
@@ -1417,6 +1432,13 @@
   ],
   "actus": [
    {
+    "date": "2026-11-30",
+    "titre": "Togo : 45 milliards FCFA de la BOAD pour le programme agricole PROMAI III",
+    "resume": "Le prêt, signé le 27 novembre, finance 530 hectares irrigués et six centres de mécanisation, avec un objectif de 100 000 tonnes de riz supplémentaires par an.",
+    "source": "Togo First",
+    "url": "https://www.togofirst.com/fr/investissement/3011-20798-togo-45-milliards-fcfa-pour-le-promai-iii-six-centres-regionaux-en-perspective"
+   },
+   {
     "date": "2026-11-29",
     "titre": "Coton : objectif de 724 281 tonnes pour la campagne 2027-2028 (+6 %)",
     "resume": "Après trois campagnes en baisse, l'État mise sur l'irrigation d'appoint de 10 000 hectares et six unités de semences ; il vise aussi 4,1 millions de tonnes de céréales.",
@@ -1431,18 +1453,18 @@
     "url": "https://businessday.ng/business-economy/article/cbn-plans-doubling-credit-to-private-sector-in-growth-push"
    },
    {
-    "date": "2026-11-27",
-    "titre": "Banques africaines : 23 % de leurs actifs en titres d'État",
-    "resume": "Selon l'Union africaine et l'OCDE, cette part était de 16 % en 2010 et dépasse 25 % dans douze pays, ce qui lie fortement la santé des banques à celle des États.",
-    "source": "Agence Ecofin",
-    "url": "https://www.ecofinagency.com/news-finances/2711-61251-african-banks-have-nearly-a-quarter-of-their-assets-in-government-debt-ghana-showed-can-be-cut"
-   },
-   {
     "date": "2026-11-28",
     "titre": "Ghana : rachat anticipé de 1,1 milliard de dollars de dette intérieure",
     "resume": "L'État a remboursé 44 % d'une obligation à échéance de février 2027 et prévoit une nouvelle opération d'ici deux semaines.",
     "source": "The Rio Times",
     "url": "https://www.riotimesonline.com/ghana-ddep-bond-buyback-12-9-billion-february-2027/"
+   },
+   {
+    "date": "2026-11-27",
+    "titre": "Banques africaines : 23 % de leurs actifs en titres d'État",
+    "resume": "Selon l'Union africaine et l'OCDE, cette part était de 16 % en 2010 et dépasse 25 % dans douze pays, ce qui lie fortement la santé des banques à celle des États.",
+    "source": "Agence Ecofin",
+    "url": "https://www.ecofinagency.com/news-finances/2711-61251-african-banks-have-nearly-a-quarter-of-their-assets-in-government-debt-ghana-showed-can-be-cut"
    },
    {
     "date": "2026-11-27",
@@ -1649,6 +1671,13 @@
    },
    {
     "date": "2026-11-21",
+    "titre": "Niger : le FMI achève la 9e revue de son programme et prévoit 7 % de croissance en 2026",
+    "resume": "Cette revue débloque environ 19 milliards FCFA ; le FMI note une inflation négative (−1,9 %) et cite la fermeture prolongée de la frontière avec le Bénin parmi les difficultés.",
+    "source": "PressAfrik",
+    "url": "https://www.pressafrik.com/%E2%80%8BNiger-le-FMI-projette-une-croissance-du-PIB-reel-de-70-en-2026-et-un-deficit-budgetaire-global-de-34_a314917.html"
+   },
+   {
+    "date": "2026-11-21",
     "titre": "Gabon : 1,5 milliard de dollars levés à près de 13 %, un accord FMI visé en décembre",
     "resume": "Le spread souverain gabonais atteint 824 points de base, le deuxième d'Afrique après le Sénégal.",
     "source": "Sika Finance",
@@ -1681,20 +1710,6 @@
     "resume": "Ses opérations d'open market ont plus que doublé sur un an pour contenir l'inflation et soutenir le naira.",
     "source": "Parrot Nigeria",
     "url": "https://parrotnigeria.com/2026/11/20/cbns-cash-mop-up-more-than-doubles-ahead-of-2027/"
-   },
-   {
-    "date": "2026-11-20",
-    "titre": "Sénégal : 55 milliards FCFA levés sur le marché régional à 7,24-8,33 %",
-    "resume": "Le Trésor a obtenu 110 milliards de soumissions pour 50 milliards recherchés, sur des titres à 3 et 5 ans.",
-    "source": "Le Jecos",
-    "url": "https://www.lejecos.com/Senegal-La-DGFD-leve-55-milliards-FCFA-au-niveau-du-marche-financier-de-l-UEMOA_a31885.html"
-   },
-   {
-    "date": "2026-11-20",
-    "titre": "ECO : la CEDEAO tente de lever les derniers verrous avant un lancement progressif en 2027",
-    "resume": "Le comité ministériel de la Task Force se réunit à Abidjan les 20 et 21 novembre ; gouvernance de la banque centrale, système de paiement et fonds de stabilisation restent à trancher.",
-    "source": "Koaci",
-    "url": "https://www.koaci.com/article/2026/11/20/cote-divoire/economie/cote-divoire-eco-2027-abidjan-les-etats-membres-sactivent-a-faire-sauter-les-derniers-verrous-politiques-et-institutionnels-pour-concretiser-la-monnaie-unique-ouest-africaine_202860.html"
    }
   ]
  },
@@ -1918,6 +1933,34 @@
   }
  ],
  "tendances": [
+  {
+   "date": "2026-11-29",
+   "titre": "Fraude bancaire : des employés de banque soupçonnés dans un réseau Abidjan-Dakar",
+   "resume": "La justice ivoirienne enquête sur des virements frauduleux de plusieurs milliards FCFA réalisés d'août à septembre 2026 entre la Côte d'Ivoire et le Sénégal ; des employés de banque figurent parmi les suspects interpellés.",
+   "implication": "La fraude interne, déjà signalée au Nigeria, touche désormais l'UEMOA : nos contrôles sur les virements sortants et les accès des agents sont un enjeu direct de réputation.",
+   "pistes": [
+    "Renforcer la double validation et les alertes automatiques sur les virements inhabituels vers d'autres pays de l'UEMOA.",
+    "Revoir les droits d'accès des agents aux comptes clients et tracer chaque consultation sensible.",
+    "Organiser avec l'APBEF Bénin un partage d'alertes entre banques sur les comptes bénéficiaires suspects."
+   ],
+   "vigilance": "Une affaire de ce type au Bénin pourrait entraîner des sanctions de la Commission bancaire et une perte de confiance des clients entreprises.",
+   "source": "Koaci",
+   "url": "https://www.koaci.com/article/2026/11/29/cote-divoire/societe/cote-divoire-senegal-un-vaste-reseau-de-fraude-bancaire-demantele-des-milliards-de-fcfa-detournes-entre-abidjan-et-dakar-des-suspects-ivoiriens-et-nigerians-interpelles_203156.html"
+  },
+  {
+   "date": "2026-11-29",
+   "titre": "Stablecoins : l'encours mondial recule de 17 milliards de dollars en un mois",
+   "resume": "L'offre de stablecoins en dollars est passée de 298 à 281 milliards de dollars entre fin octobre et fin novembre 2026, une baisse attribuée surtout à des retraits vers la monnaie classique.",
+   "implication": "L'engouement pour les stablecoins n'est pas linéaire : la banque a le temps de construire une offre encadrée plutôt que de réagir dans l'urgence.",
+   "pistes": [
+    "Suivre avec le groupe Ecobank l'usage réel des stablecoins dans les paiements transfrontaliers de nos clients importateurs.",
+    "Mettre en avant auprès des clients la sécurité des virements internationaux classiques et du paiement instantané PI-SPI.",
+    "Former les équipes conformité à repérer les flux liés aux plateformes de cryptoactifs."
+   ],
+   "vigilance": "La volatilité de l'encours peut masquer une adoption croissante dans les transferts informels, hors du radar bancaire.",
+   "source": "Startup Fortune (données DefiLlama)",
+   "url": "https://startupfortune.com/stablecoin-supply-sheds-17-billion-in-a-month-as-money-heads-back-to-cash/"
+  },
   {
    "date": "2026-11-26",
    "titre": "Swift : 17 grandes banques passent aux opérations réelles sur son registre partagé",
@@ -2449,34 +2492,6 @@
    "vigilance": "La BCEAO n'a pas de cadre pour les stablecoins : toute initiative doit attendre une position claire du régulateur.",
    "source": "Forbes",
    "url": "https://www.forbes.com/sites/digital-assets/2026/11/16/taiwans-draft-stablecoin-rules-would-put-a-bank-in-control-of-every-issuer-following-a-path-already-visible-in-hong-kong-and-korea/"
-  },
-  {
-   "date": "2026-11-16",
-   "titre": "Fraude bancaire industrialisée : virements géants détournés et centres d'escroquerie",
-   "resume": "En trois mois, des fraudes au virement d'environ 95 et 100 millions d'euros ont frappé Fideuram (Italie) et Crédit Mutuel Arkéa (France) ; le GAFI (Groupe d'action financière) a publié le 10 novembre un rapport sur les centres d'escroquerie organisés, et la faille du logiciel Marquis a touché 80 banques américaines.",
-   "implication": "Les attaques visent désormais les virements de grande valeur et les prestataires informatiques des banques, pas seulement les clients particuliers.",
-   "pistes": [
-    "Renforcer la double validation hors ligne (rappel téléphonique) des virements importants des entreprises.",
-    "Auditer la sécurité des prestataires et logiciels tiers qui accèdent à nos données clients.",
-    "Lancer une campagne de sensibilisation des trésoriers d'entreprise aux arnaques au faux dirigeant et aux voix clonées par IA."
-   ],
-   "vigilance": "Une panne ou une fraude chez un fournisseur informatique mondial peut bloquer nos services sans faute de notre part.",
-   "source": "FinanceX Magazine ; Science Times",
-   "url": "https://www.financexmagazine.com/post/a-95-million-phone-call-fatf-s-scam-compound-reckoning-a-day-without-microsoft-and-672-000-ban"
-  },
-  {
-   "date": "2026-11-16",
-   "titre": "Nigeria : des banques plus rentables grâce à des provisions en forte baisse",
-   "resume": "Huit grandes banques nigérianes, dont Access, Zenith et GTCO, voient leurs charges de dépréciation de crédits chuter de 46,9 % sur neuf mois et leur bénéfice avant impôt progresser de 12,2 % à 4 800 milliards de nairas.",
-   "implication": "Les groupes nigérians présents au Bénin (UBA, Access) disposent de marges accrues pour financer leur expansion régionale.",
-   "pistes": [
-    "Surveiller les offres agressives de UBA Bénin et des banques nigérianes sur les grandes entreprises et les corridors Bénin-Nigeria.",
-    "Valoriser notre réseau panafricain et notre offre PI-SPI auprès des importateurs qui commercent avec le Nigeria.",
-    "Comparer nos taux de provisionnement à ceux des concurrents pour mesurer notre marge de manœuvre commerciale."
-   ],
-   "vigilance": "Une baisse des provisions peut refléter des reprises ponctuelles plutôt qu'une amélioration durable de la qualité des crédits.",
-   "source": "ThisDay (via allAfrica)",
-   "url": "https://allafrica.com/stories/202611160824.html"
   }
  ],
  "marche": {
@@ -2867,6 +2882,20 @@
   "url": "https://brvmdata.com/actions/"
  },
  "opportunites": [
+  {
+   "date": "2026-11-30",
+   "titre": "Nigeria : l'essence moins chère et l'entrée en Bourse de la raffinerie Dangote",
+   "resume": "La raffinerie Dangote est cotée à la Bourse de Lagos le 1er décembre et baisse encore son prix de gros de l'essence (1 035 nairas le litre à Lagos), alors qu'Aliko Dangote promeut un projet régional d'électricité, « Power ECOWAS ».",
+   "implication": "Un carburant nigérian moins cher et plus abondant renforce les flux commerciaux et logistiques entre le Nigeria et le Bénin, à financer.",
+   "pistes": [
+    "Étudier des lignes de préfinancement pour les importateurs et distributeurs agréés de produits pétroliers au Bénin.",
+    "Proposer aux transporteurs du corridor Lagos-Cotonou des crédits d'équipement et des paiements de carburant par carte.",
+    "Suivre avec Ecobank Nigeria les besoins de financement des fournisseurs de la raffinerie basés au Bénin."
+   ],
+   "vigilance": "La baisse des prix nigérians peut relancer la contrebande de carburant (kpayo) et peser sur les distributeurs formels clients de la banque.",
+   "source": "Daily Trust",
+   "url": "https://dailytrust.com/dangote-others-cut-petrol-prices-as-refinery-lists-on-ngx-tomorrow/"
+  },
   {
    "date": "2026-11-28",
    "titre": "Épargne mobile : Moov Money distribue des fonds de placement NSIA dès 1 000 FCFA",
@@ -3412,19 +3441,6 @@
    "vigilance": "Sur ces montants, la rentabilité dépend de coûts très bas et la fraude au paiement instantané doit être surveillée.",
    "source": "Bénin Web TV",
    "url": "https://beninwebtv.bj/mobile-money-le-benin-champion-des-petits-paiements-de-luemoa/"
-  },
-  {
-   "date": "2026-11-10",
-   "titre": "Électricité : 2,36 milliards d'euros d'investissements à financer d'ici 2030",
-   "resume": "La Banque mondiale estime les besoins du secteur électrique à 2,36 milliards d'euros sur 2025-2030, dont 938 millions attendus du privé, et recommande une quinzaine de mesures pour réduire les pertes du réseau (24,6 %).",
-   "implication": "Producteurs privés, installateurs et grands consommateurs d'énergie auront besoin de financements, notamment pour l'autoproduction solaire.",
-   "pistes": [
-    "Créer une offre de crédit pour l'autoproduction solaire des entreprises clientes touchées par les coupures.",
-    "Suivre les appels d'offres de production indépendante pour accompagner les sponsors."
-   ],
-   "vigilance": "Ce sont des recommandations, pas des décisions adoptées.",
-   "source": "La Marina",
-   "url": "https://lamarina.bj/2026/11/10/electricite-au-benin-une-quinzaine-de-mesures-pour-ameliorer-loffre-la-gestion-et-lacces-au-service/"
   }
  ],
  "historique": {
@@ -3971,6 +3987,77 @@
      "url": "https://lematinal.bj/tensions-autour-du-carburant-au-benin-le-formel-a-lheure-du-grand-tournant/"
     }
    ]
+  },
+  {
+   "periode": "Semaine du 23 novembre 2026",
+   "titre": "Coris ouvre son capital au public, le budget 2027 entre dans sa dernière ligne droite et les fintechs se donnent rendez-vous à Cotonou",
+   "points": [
+    {
+     "titre": "Coris Bank Côte d'Ivoire ouvre 20 % de son capital le 30 novembre, avant sa filiale béninoise",
+     "texte": "Du 30 novembre au 4 décembre, le groupe Coris vend 8,16 millions d'actions de sa filiale ivoirienne à 7 720 FCFA (62,7 milliards FCFA au total), avec un prix réduit pour son personnel. Cette opération sert de test avant l'entrée en Bourse de Coris Bank Bénin, annoncée pour janvier 2027 avec 19 milliards FCFA à lever.",
+     "implication": "Le succès ou non de cette offre donnera le ton de celle de Coris Bank Bénin, qui sollicitera directement l'épargne de nos clients et renforcera un concurrent déjà mieux classé que nous.",
+     "pistes": [
+      "Suivre le taux de souscription et la répartition par pays à la clôture du 4 décembre pour estimer l'appétit des épargnants béninois.",
+      "Proposer à nos clients patrimoniaux un service de souscription et de conservation de titres BRVM, avec un crédit adossé aux titres si besoin.",
+      "Préparer des arguments commerciaux pour les entreprises clientes que Coris pourrait démarcher avec ses nouveaux fonds propres."
+     ],
+     "vigilance": "Une forte souscription pourrait entraîner des retraits de dépôts à terme au profit des actions en décembre et janvier.",
+     "source": "Financial Afrik",
+     "url": "https://www.financialafrik.com/2026/11/21/guide-pratique-ou-et-comment-souscrire-a-lopv-de-coris-bank-cote-divoire/"
+    },
+    {
+     "titre": "Budget 2027 : fin de l'examen en commission le 30 novembre, vote prévu le 8 décembre",
+     "texte": "Les auditions des ministères se poursuivent cette semaine sur un projet de 4 757 milliards FCFA (+14,7 %), avec un déficit visé à 2,8 % du PIB et 1 597 milliards FCFA de dépenses sociales. Le gouvernement a en parallèle présenté le PAG 2026-2033, qui table sur 7,7 % de croissance moyenne et fait de la fin de l'extrême pauvreté sa priorité.",
+     "implication": "Les lignes budgétaires désormais connues (cantines, santé, numérique, tourisme) désignent les fournisseurs de l'État qui auront besoin de préfinancement et de cautions en 2027.",
+     "pistes": [
+      "Établir, ministère par ministère, la liste des marchés 2027 et des entreprises clientes susceptibles de les remporter.",
+      "Préparer une offre de cautions de soumission et d'avances sur marchés publics prête dès le vote du 8 décembre.",
+      "Rapprocher la cellule secteur public des agences chargées des cantines et des grands projets touristiques (Ganvié, Ouidah)."
+     ],
+     "vigilance": "Les retards de paiement de l'État restent le principal risque des crédits aux fournisseurs publics.",
+     "source": "Le Matinal",
+     "url": "https://lematinal.bj/budget-general-de-letat-2027-le-gouvernement-mise-sur-une-croissance-dau-moins-8/"
+    },
+    {
+     "titre": "Next Fintech Forum à Cotonou les 26 et 27 novembre, en présence de la BCEAO",
+     "texte": "La 8e édition du forum de l'Alliance Fintech UEMOA réunit fintechs, banques, BCEAO, Commission de l'UEMOA, BOAD et autorité des marchés, avec le Nigeria et le Ghana à l'honneur. Dans le même temps, MTN Business élargit son offre aux entreprises béninoises avec un partenariat de cybersécurité conclu avec Kaspersky.",
+     "implication": "Les fintechs et les opérateurs télécoms cherchent à capter la relation avec les entreprises et les particuliers, et le forum sera l'occasion de nouer des partenariats ou de voir des concurrents s'allier.",
+     "pistes": [
+      "Envoyer une délégation (digital, PME, conformité) avec une liste de fintechs béninoises et nigérianes à rencontrer en priorité.",
+      "Présenter nos interfaces de paiement (API, PI-SPI) comme socle pour les fintechs qui ont besoin d'une banque partenaire.",
+      "Étudier une offre groupée pour les PME clientes associant compte, paiement marchand et protection contre la fraude."
+     ],
+     "vigilance": "Tout partenariat fintech doit respecter les règles BCEAO d'authentification forte et de sécurité des API, généralisées ce mois-ci.",
+     "source": "Digital Mag CI",
+     "url": "https://digitalmag.ci/next-fintech-forum-2026-cotonou-devient-la-capitale-de-la-fintech-en-afrique-de-louest/"
+    },
+    {
+     "titre": "Bourse régionale en repli avant le comité de politique monétaire de la BCEAO du 2 décembre",
+     "texte": "Le BRVM Composite a perdu 4,5 % en une semaine (492,89 points le 20 novembre), même s'il reste en hausse de 42,6 % depuis janvier. La BCEAO réunit son comité de politique monétaire le 2 décembre, alors que l'inflation béninoise reste sous les 3 % et que le crédit est plus cher au Bénin qu'ailleurs dans l'UEMOA.",
+     "implication": "Le repli des cours réduit la valeur des portefeuilles titres des clients et la décision du 2 décembre fixera le coût de notre refinancement pour le début 2027.",
+     "pistes": [
+      "Préparer deux scénarios de tarification des crédits (taux maintenu ou baissé) pour réagir dès le 2 décembre.",
+      "Informer les clients investisseurs de la volatilité actuelle et proposer des placements moins risqués (titres publics, dépôts à terme).",
+      "Suivre l'évolution des valeurs béninoises (BIIC, BOA Bénin) et d'ETI pendant la période de souscription de Coris."
+     ],
+     "vigilance": "Une baisse prolongée de la Bourse pourrait peser sur l'appétit pour les introductions en Bourse et sur les garanties en titres.",
+     "source": "Financial Afrik",
+     "url": "https://www.financialafrik.com/2026/11/22/la-quotidienne-des-marches-financiers-africains-8/"
+    },
+    {
+     "titre": "Nigeria : le naira faiblit avant le comité monétaire des 23 et 24 novembre",
+     "texte": "Le naira a reculé de 2,6 % en une semaine, à 1 389,73 pour un dollar, malgré 1,3 milliard de dollars d'intervention de la banque centrale, et les réserves sont tombées à 54,65 milliards de dollars. Les analystes attendent un maintien du taux directeur à 23 %.",
+     "implication": "Un naira plus faible renchérit les produits béninois au Nigeria et modifie les flux de change et de réexportation qui passent par Cotonou.",
+     "pistes": [
+      "Interroger nos clients importateurs-réexportateurs sur l'impact du change et ajuster leurs lignes de crédit si besoin.",
+      "Proposer des opérations de couverture ou de paiement rapide naira-FCFA via le réseau du groupe au Nigeria.",
+      "Surveiller le marché parallèle du change à la frontière pour repérer les risques de blanchiment."
+     ],
+     "vigilance": "La volatilité du naira augmente le risque d'impayés chez les clients exposés au commerce avec le Nigeria.",
+     "source": "The Sun (Nigeria)",
+     "url": "https://thesun.ng/naira-under-pressure-despite-cbns-1-3bn-intervention/"
+    }
+   ]
   }
  ],
  "alerte": null,
@@ -4192,9 +4279,90 @@
   "Registre partagé (blockchain)": "Base de données tenue en commun par plusieurs participants, où chaque opération est enregistrée de façon infalsifiable et visible par tous.",
   "Sukuk": "Titre de financement conforme à la finance islamique, adossé à un actif réel, qui verse aux investisseurs une part des revenus de cet actif au lieu d'un intérêt.",
   "FCP": "Fonds commun de placement : panier de titres (actions, obligations) géré par une société de gestion, dont chaque épargnant détient des parts.",
-  "BoG": "Bank of Ghana, la banque centrale du Ghana, qui fixe la politique monétaire et supervise les banques et le mobile money du pays."
+  "BoG": "Bank of Ghana, la banque centrale du Ghana, qui fixe la politique monétaire et supervise les banques et le mobile money du pays.",
+  "NGX": "Nigerian Exchange : la Bourse de Lagos, où sont cotées les grandes entreprises nigérianes.",
+  "Fraude interne": "Fraude commise ou facilitée par un employé de l'établissement, par exemple en validant des virements frauduleux ou en divulguant des données de clients.",
+  "PROMAI": "Programme d'aménagement agricole du Togo qui finance des terres irriguées et des centres de mécanisation."
  },
  "journal": [
+  {
+   "date": "2026-11-30",
+   "synthese": "Début de semaine marqué par l'ouverture de la souscription à l'entrée en Bourse de Coris Bank Côte d'Ivoire, prélude à celle de Coris Bank Bénin le 7 décembre, et par l'attente du comité de politique monétaire de la BCEAO du 2 décembre ; au Nigeria, la raffinerie Dangote entre en Bourse le 1er décembre, tandis que la fraude bancaire impliquant des employés et les suites des cyberattaques au Ghana rappellent l'urgence de la sécurité.",
+   "articles": [
+    {
+     "theme": "Banques et concurrents",
+     "date": "2026-11-27",
+     "titre": "Coris Bank Côte d'Ivoire : la souscription à son entrée en Bourse est ouverte du 30 novembre au 4 décembre",
+     "resume": "Le groupe Coris cède 20 % de sa filiale ivoirienne au prix de 7 720 FCFA l'action, avant une cotation prévue le 15 janvier 2027 ; l'argent va au vendeur, pas à la banque. La filiale affiche 1 323 milliards FCFA de bilan et 24,5 milliards FCFA de bénéfice en 2025.",
+     "source": "allAfrica (Daba Finance)",
+     "url": "https://allafrica.com/stories/202611270647.html"
+    },
+    {
+     "theme": "Banques et concurrents",
+     "date": "2026-11-29",
+     "titre": "RDC : BGFIBank prête 45 millions de dollars à un sous-traitant minier local",
+     "resume": "La filiale congolaise du groupe BGFI, maison mère de BGFI Bank Bénin, finance l'entreprise CMD et plaide pour des capitaux longs au service des entreprises locales du secteur minier.",
+     "source": "Financial Afrik",
+     "url": "https://www.financialafrik.com/2026/11/29/rdc-bgfibank-mise-sur-les-champions-locaux-pour-financer-la-prochaine-decennie-miniere/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-11-30",
+     "titre": "Togo : la BOAD prête 45 milliards FCFA pour un programme d'aménagement agricole",
+     "resume": "Signé le 27 novembre à Lomé, le prêt finance en partie le PROMAI III : 530 hectares irrigués à Dankpen, une centrale solaire de 6 MW et six centres de mécanisation gérés avec le privé, pour 100 000 tonnes de riz de plus par an.",
+     "source": "Togo First",
+     "url": "https://www.togofirst.com/fr/investissement/3011-20798-togo-45-milliards-fcfa-pour-le-promai-iii-six-centres-regionaux-en-perspective"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-11-30",
+     "titre": "Nigeria : la raffinerie Dangote entre en Bourse le 1er décembre et l'essence baisse encore",
+     "resume": "La raffinerie sera cotée à 525 nairas l'action (environ 65 870 milliards de nairas de capitalisation) ; à Lagos, son prix de gros de l'essence passe de 1 059 à 1 035 nairas le litre.",
+     "source": "Daily Trust",
+     "url": "https://dailytrust.com/dangote-others-cut-petrol-prices-as-refinery-lists-on-ngx-tomorrow/"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-11-29",
+     "titre": "Naira : 1 367 pour un dollar en fin de semaine, après l'assouplissement des bureaux de change",
+     "resume": "La banque centrale du Nigeria autorise depuis le 25 novembre les bureaux de change à acheter jusqu'à 1 million de dollars en espèces par semaine (contre 150 000) ; l'écart avec le marché parallèle reste supérieur à 90 nairas.",
+     "source": "Within Nigeria",
+     "url": "https://www.withinnigeria.com/2026/11/29/dollar-to-naira-today-november-29-2026-nfem-cbn-and-black-market-rates-as-naira-ends-week-stronger/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-11-29",
+     "titre": "Côte d'Ivoire-Sénégal : un réseau de fraude bancaire présumé, avec des employés de banque, visé par la justice",
+     "resume": "Des virements frauduleux de plusieurs milliards FCFA auraient circulé entre Abidjan et Dakar d'août à septembre 2026 ; des suspects ivoiriens et nigérians, dont des employés de banque, ont été interpellés et l'enquête se poursuit.",
+     "source": "Koaci",
+     "url": "https://www.koaci.com/article/2026/11/29/cote-divoire/societe/cote-divoire-senegal-un-vaste-reseau-de-fraude-bancaire-demantele-des-milliards-de-fcfa-detournes-entre-abidjan-et-dakar-des-suspects-ivoiriens-et-nigerians-interpelles_203156.html"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-11-29",
+     "titre": "Ghana : la banque centrale assure que les dépôts sont intacts et allonge les horaires des agences",
+     "resume": "Dans un communiqué du 29 novembre, elle annonce aussi des plafonds pour les agents mobile money et une baisse temporaire des plafonds journaliers, en coordination avec l'autorité de cybersécurité.",
+     "source": "MyJoyOnline",
+     "url": "https://www.myjoyonline.com/bog-intensifies-moves-to-protect-customers-funds-after-cyber-attacks/"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-11-29",
+     "titre": "Stablecoins : 17 milliards de dollars de moins en circulation en un mois",
+     "resume": "L'encours des stablecoins en dollars est tombé à 281 milliards de dollars le 29 novembre (−5,7 % en un mois), surtout parce que des détenteurs reviennent vers la monnaie classique.",
+     "source": "Startup Fortune (données DefiLlama)",
+     "url": "https://startupfortune.com/stablecoin-supply-sheds-17-billion-in-a-month-as-money-heads-back-to-cash/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-11-29",
+     "titre": "Rwanda : la banque centrale déclare environ une tonne d'or dans ses réserves",
+     "resume": "Cette réserve, évaluée à près de 200 millions de dollars à fin juin 2026, illustre la tendance des banques centrales africaines à diversifier leurs réserves de change.",
+     "source": "Financial Afrik",
+     "url": "https://www.financialafrik.com/2026/11/29/rwanda-la-bnr-declare-une-reserve-dor-denviron-200-millions-usd-a-fin-juin-2026/"
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "synthese": "Week-end dominé par les cyberattaques qui ont paralysé les services numériques de cinq banques au Ghana, poussant la banque centrale à abaisser les plafonds et à imposer la détection de fraude en temps réel ; au Bénin, MTN lance sa carte virtuelle avec Orabank, Moov Money ouvre les fonds de NSIA dès 1 000 FCFA et le coton vise 724 281 tonnes en 2027-2028.",
