@@ -1,5 +1,5 @@
 {
- "derniereMaj": "2026-12-01T05:17:53Z",
+ "derniereMaj": "2026-12-01T12:12:11Z",
  "brief": {
   "periode": "Semaine du 30 novembre 2026",
   "titre": "Taux directeur de la BCEAO le 2 décembre, Coris en Bourse et nouvelles obligations en ligne au 1er décembre",
@@ -1472,11 +1472,25 @@
   ],
   "actus": [
    {
-    "date": "2026-11-30",
-    "titre": "Togo-Inde : 3,36 milliards de dollars d'échanges en 2025-2026",
-    "resume": "Les échanges reculent légèrement ; la transformation locale du cajou, du soja et du karité a été discutée à la Foire de Lomé.",
-    "source": "Togo First",
-    "url": "https://www.togofirst.com/fr/gouvernance-economique/3011-20802-togo-inde-plus-de-3-milliards-d-echanges-commerciaux-la-transformation-locale-au-centre-des-discussions"
+    "date": "2026-12-01",
+    "titre": "UEMOA : la Commission cherche des financements pour le coton, les engrais et le riz",
+    "resume": "Rencontre annuelle avec les bailleurs à Ouagadougou autour des premières filières du plan IMPACT 2030 ; aucun montant n'est encore annoncé.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.com/uemoa-financement-coton-engrais-riz-partenaires-ouagadougou/"
+   },
+   {
+    "date": "2026-12-01",
+    "titre": "Bénin : 117 revendeurs de gaz sanctionnés pour non-respect des prix",
+    "resume": "Leur approvisionnement est suspendu jusqu'à nouvel ordre et les contrôles de prix vont s'intensifier.",
+    "source": "Le Matinal",
+    "url": "https://lematinal.bj/benin-lapprovisionnement-de-117-points-de-vente-de-gaz-suspendu/"
+   },
+   {
+    "date": "2026-12-01",
+    "titre": "Nigeria : le naira perd 34 nairas face au dollar en novembre",
+    "resume": "Il termine à 1 380 nairas pour un dollar, sa plus forte baisse mensuelle de 2026, et les réserves de change reculent à 53,99 milliards de dollars ; un naira plus faible renchérit les achats nigérians au Bénin.",
+    "source": "The News Chronicle",
+    "url": "https://thenews-chronicle.com/naira-suffers-biggest-monthly-loss-of-2026-despite-17-56bn-fx-turnover/"
    },
    {
     "date": "2026-12-01",
@@ -1484,6 +1498,13 @@
     "resume": "Les cinq États membres (dont le Bénin) cherchent à financer l'institution, dont le programme 2026 était équilibré à 7,7 milliards FCFA.",
     "source": "Bénin Web TV",
     "url": "https://beninwebtv.bj/conseil-entente-lome-cinq-etats-financement-2027/"
+   },
+   {
+    "date": "2026-11-30",
+    "titre": "Togo-Inde : 3,36 milliards de dollars d'échanges en 2025-2026",
+    "resume": "Les échanges reculent légèrement ; la transformation locale du cajou, du soja et du karité a été discutée à la Foire de Lomé.",
+    "source": "Togo First",
+    "url": "https://www.togofirst.com/fr/gouvernance-economique/3011-20802-togo-inde-plus-de-3-milliards-d-echanges-commerciaux-la-transformation-locale-au-centre-des-discussions"
    },
    {
     "date": "2026-11-30",
@@ -1729,31 +1750,17 @@
     "resume": "Le gouverneur de la banque centrale nigériane demande une gouvernance proportionnelle aux contributions, l'ECO devant être introduit par étapes à partir de 2027.",
     "source": "Nairametrics",
     "url": "https://nairametrics.com/2026/11/23/cbn-seeks-larger-stake-for-nigeria-in-ecowas-single-currency-governance"
-   },
-   {
-    "date": "2026-11-23",
-    "titre": "Gaz domestique : retour à la normale annoncé d'ici deux semaines",
-    "resume": "Après une pénurie de bouteilles de 6 kg depuis le 6 novembre, le gouvernement annonce une stabilisation vers début décembre grâce à un navire arrivé au port de Cotonou.",
-    "source": "La Nouvelle Tribune",
-    "url": "https://lanouvelletribune.info/2026/11/gaz-au-benin-leandre-houngbedji-prevoit-une-stabilisation-de-la-situation-dici-deux-semaines/"
-   },
-   {
-    "date": "2026-11-23",
-    "titre": "Burkina Faso : PIB en hausse de 1,6 % au deuxième trimestre 2026",
-    "resume": "Rebond après −1,4 % au premier trimestre ; +7,7 % sur un an grâce aux industries extractives (+30,5 %).",
-    "source": "Burkina24",
-    "url": "https://burkina24.com/2026/11/23/burkina-faso-lactivite-economique-rebondit-de-16-au-deuxieme-trimestre-2026/"
-   },
-   {
-    "date": "2026-11-23",
-    "titre": "Sénégal : coupon de 31,25 millions de dollars payé sur l'eurobond 2033",
-    "resume": "874 milliards FCFA d'intérêts sur neuf mois ; programme FMI de 2,2 milliards de dollars toujours en attente.",
-    "source": "Bénin Web TV",
-    "url": "https://beninwebtv.com/dette-senegal-coupon-obligations-2033-novembre-2026/"
    }
   ]
  },
  "groupe": [
+  {
+   "date": "2026-12-01",
+   "titre": "Ecobank Togo élue meilleure banque de transactions du Togo aux Euromoney Awards 2026",
+   "resume": "Récompense annoncée le 30 novembre : sur Omni Plus, les clients entreprises ont progressé de 163 % en 2025 et les transactions de 21 % ; le groupe reçoit aussi les prix de meilleure banque de transactions et de meilleure opération de gestion de trésorerie en Afrique.",
+   "source": "Togo First",
+   "url": "https://www.togofirst.com/fr/banque/0112-20817-ecobank-togo-sacree-meilleure-banque-de-transactions-aux-euromoney-awards-2026"
+  },
   {
    "date": "2026-11-27",
    "titre": "Ecobank Ghana et MTN MoMo lancent « Ecobank Rapid Transfer » entre la Côte d'Ivoire et le Ghana",
@@ -1973,6 +1980,20 @@
   }
  ],
  "tendances": [
+  {
+   "date": "2026-12-01",
+   "titre": "Cartes commerciales virtuelles : Visa et la fintech Miden visent les entreprises africaines",
+   "resume": "Visa et Miden étendent, via des banques partenaires, des cartes virtuelles pour entreprises dont les plafonds et usages se règlent à distance, en promettant moins de frais et plus de paiements acceptés.",
+   "implication": "Les cartes de dépenses professionnelles pilotables en ligne deviennent un produit standard que les grandes entreprises et les PME béninoises vont attendre de leur banque.",
+   "pistes": [
+    "Étudier une offre de cartes virtuelles entreprises (déplacements, achats en ligne, abonnements) gérées depuis notre banque en ligne, avec plafonds par collaborateur.",
+    "Cibler en priorité les entreprises de la GDIZ, les ONG et les filiales de groupes étrangers qui paient beaucoup de fournisseurs à l'international.",
+    "Évaluer un partenariat avec une fintech émettrice plutôt qu'un développement interne, pour aller plus vite."
+   ],
+   "vigilance": "Ces cartes élargissent les possibilités de fraude interne si les contrôles de dépenses et la connaissance du client ne suivent pas.",
+   "source": "TechAfrica News",
+   "url": "https://techafricanews.com/2026/12/01/miden-and-visa-partner-to-expand-virtual-commercial-cards-for-african-businesses/"
+  },
   {
    "date": "2026-11-30",
    "titre": "Les introductions en Bourse de banques s'arrachent à la BRVM",
@@ -2518,20 +2539,6 @@
    "vigilance": "L'UEMOA n'autorise pas aujourd'hui l'usage des stablecoins comme moyen de paiement : toute anticipation doit rester dans le cadre réglementaire de la BCEAO.",
    "source": "Banque mondiale",
    "url": "https://www.worldbank.org/en/news/press-release/2026/11/17/world-bank-group-explores-regulated-stablecoins-to-modernize-payments-redirect-res"
-  },
-  {
-   "date": "2026-11-17",
-   "titre": "Agents d'IA et ruées bancaires : la Fed tire la sonnette d'alarme",
-   "resume": "Michael Barr, gouverneur de la Réserve fédérale américaine, juge que des assistants d'IA autorisés à gérer l'argent des clients pourraient retirer des dépôts en masse en quelques minutes ; plusieurs grandes banques bloquent déjà ces agents externes.",
-   "implication": "Les dépôts à vue, base du financement d'Ecobank Bénin, pourraient devenir plus volatils à mesure que les clients confient leurs opérations à des applications automatisées.",
-   "pistes": [
-    "Recenser les accès automatisés (robots, agrégateurs, API) déjà utilisés par nos clients entreprises et fixer des règles d'authentification claires.",
-    "Tester des scénarios de retraits rapides pilotés par l'IA dans nos exercices de résistance de liquidité.",
-    "Proposer aux grandes entreprises un service de trésorerie automatisé maison, encadré par la banque, plutôt que de laisser des outils externes s'interposer."
-   ],
-   "vigilance": "Aucune règle BCEAO n'encadre encore les agents d'IA : la banque doit fixer ses propres limites sans freiner les usages légitimes.",
-   "source": "The Daily Hodl",
-   "url": "https://dailyhodl.com/2026/11/17/federal-reserve-official-warns-ai-agents-could-speed-up-future-bank-runs/"
   }
  ],
  "marche": {
@@ -2923,6 +2930,20 @@
  },
  "opportunites": [
   {
+   "date": "2026-12-01",
+   "titre": "Crédit logement : AFINHAB lève 40 milliards FCFA et s'ouvre aux investisseurs internationaux",
+   "resume": "L'organisme régional de refinancement hypothécaire (ex-CRRH-UEMOA) fait coter le 1er décembre son obligation sociale « 6 % 2026-2041 » à la fois à la BRVM et à la Bourse de Luxembourg ; il a déjà refinancé environ 26 milliards FCFA de prêts immobiliers de banques béninoises en 2024-2025.",
+   "implication": "Les banques actionnaires d'AFINHAB peuvent y refinancer à long terme leurs prêts immobiliers, ce qui permet d'allonger les durées et de rendre l'offre logement plus compétitive au Bénin.",
+   "pistes": [
+    "Vérifier nos conditions d'accès au refinancement d'AFINHAB (actionnariat, éligibilité des dossiers) et chiffrer le volume de prêts immobiliers refinançables.",
+    "Lancer un prêt immobilier long (15 à 20 ans) pour salariés et fonctionnaires, adossé à ce refinancement, en lien avec les programmes de logements sociaux de l'État.",
+    "Proposer l'obligation AFINHAB à nos clients institutionnels et patrimoniaux en quête de placements longs notés AAA régional."
+   ],
+   "vigilance": "Les concurrents déjà actionnaires, dont la BIIC entrée au capital en 2026, peuvent prendre de l'avance sur le crédit immobilier à long terme.",
+   "source": "Financial Afrik ; Finances AO",
+   "url": "https://www.financialafrik.com/2026/12/01/brvm-afinhab-inaugure-une-double-cotation-historique-avec-la-bourse-de-luxembourg/"
+  },
+  {
    "date": "2026-11-30",
    "titre": "Forum d'affaires Bénin-France : 23 entreprises françaises et Bpifrance à Cotonou",
    "resume": "Du 30 novembre au 2 décembre, une délégation de 23 entreprises françaises conduite par Bpifrance (la banque publique d'investissement française) rencontre près de 400 décideurs à Cotonou ; une convention de 5,4 millions d'euros doit financer le projet PRIAM.",
@@ -2965,20 +2986,6 @@
    "url": "https://matinlibre.com/2026/11/28/moov-money-et-nsia-asset-management-rendent-linvestissement-accessible-des-1-000-fcfa/"
   },
   {
-   "date": "2026-11-26",
-   "titre": "Cartes virtuelles : MTN et Orabank ouvrent au grand public le paiement en ligne sans compte bancaire",
-   "resume": "La carte prépayée virtuelle MoMo Mastercard, émise par Orabank Bénin, se crée en quelques secondes depuis le portefeuille MTN et sert à payer sur internet (abonnements, achats en ligne) dans la limite de 2 millions FCFA de solde.",
-   "implication": "Le mobile money entre sur le terrain des cartes prépayées bancaires, où Ecobank Bénin est présente, avec un parcours entièrement sur téléphone et une base de clients bien plus large.",
-   "pistes": [
-    "Comparer en détail les frais et plafonds de la carte prépayée Ecobank avec ceux de la carte MoMo (500 FCFA, 0,5 % au rechargement, 1,5 % par paiement) et ajuster l'offre si besoin.",
-    "Étudier l'émission d'une carte virtuelle Ecobank instantanée dans l'application mobile, rechargeable depuis un compte ou un portefeuille mobile money via PI-SPI.",
-    "Proposer à d'autres émetteurs de monnaie électronique (Moov Money, Celtiis) un partenariat d'émission de cartes, sur le modèle Orabank-MTN."
-   ],
-   "vigilance": "Les chiffres d'adoption sont annoncés par MTN et non vérifiés ; la fraude aux paiements en ligne augmente avec ce type de carte.",
-   "source": "Banouto ; Bénin Web TV",
-   "url": "https://www.banouto.bj/economie/article/20261127-inclusion-financiere-au-benin-mtn-mobile-money-lance-sa-carte-virtuelle-momo-mastercard-pour-faciliter-le-paiement-en-ligne"
-  },
-  {
    "date": "2026-11-28",
    "titre": "Épargne de la diaspora : la BAD lance une initiative pour l'orienter vers des placements africains",
    "resume": "Présentée à Paris avec le soutien du Bénin, l'Initiative Diaspora de la BAD veut canaliser une partie des plus de 124 milliards de dollars envoyés vers l'Afrique en 2025 vers l'investissement ; le Nigeria annonce de son côté 1 milliard de dollars de transferts par mois.",
@@ -3005,6 +3012,20 @@
    "vigilance": "La récolte 2025-2026 a reculé de 16 % ; un aléa climatique ou de prix peut fragiliser les remboursements des crédits agricoles.",
    "source": "Bénin Web TV",
    "url": "https://beninwebtv.bj/benin-budget-2027-agriculture-123-milliards-investissements/"
+  },
+  {
+   "date": "2026-11-26",
+   "titre": "Cartes virtuelles : MTN et Orabank ouvrent au grand public le paiement en ligne sans compte bancaire",
+   "resume": "La carte prépayée virtuelle MoMo Mastercard, émise par Orabank Bénin, se crée en quelques secondes depuis le portefeuille MTN et sert à payer sur internet (abonnements, achats en ligne) dans la limite de 2 millions FCFA de solde.",
+   "implication": "Le mobile money entre sur le terrain des cartes prépayées bancaires, où Ecobank Bénin est présente, avec un parcours entièrement sur téléphone et une base de clients bien plus large.",
+   "pistes": [
+    "Comparer en détail les frais et plafonds de la carte prépayée Ecobank avec ceux de la carte MoMo (500 FCFA, 0,5 % au rechargement, 1,5 % par paiement) et ajuster l'offre si besoin.",
+    "Étudier l'émission d'une carte virtuelle Ecobank instantanée dans l'application mobile, rechargeable depuis un compte ou un portefeuille mobile money via PI-SPI.",
+    "Proposer à d'autres émetteurs de monnaie électronique (Moov Money, Celtiis) un partenariat d'émission de cartes, sur le modèle Orabank-MTN."
+   ],
+   "vigilance": "Les chiffres d'adoption sont annoncés par MTN et non vérifiés ; la fraude aux paiements en ligne augmente avec ce type de carte.",
+   "source": "Banouto ; Bénin Web TV",
+   "url": "https://www.banouto.bj/economie/article/20261127-inclusion-financiere-au-benin-mtn-mobile-money-lance-sa-carte-virtuelle-momo-mastercard-pour-faciliter-le-paiement-en-ligne"
   },
   {
    "date": "2026-11-26",
@@ -3467,20 +3488,6 @@
    "vigilance": "Les conditions définitives ne sont pas arrêtées : rendement, garanties et calendrier restent à confirmer avant tout engagement.",
    "source": "La Nouvelle Tribune",
    "url": "https://lanouvelletribune.info/2026/11/uemoa-la-cdc-benin-prepare-une-premiere-emission-obligataire-pouvant-atteindre-30-millions/"
-  },
-  {
-   "date": "2026-11-11",
-   "titre": "Fonds de développement industriel de 100 milliards FCFA, avec une garantie partagée avec les banques",
-   "resume": "Le Conseil des ministres du 4 novembre a créé un fonds en trois guichets (apports en capital « Bénin Industrial Invest », facilité de garantie industrielle, usines clés en main) ; le 11 novembre, le gouvernement a précisé qu'aucun fonds ne serait versé directement : l'État donnera des contre-garanties aux banques et prendra en charge une partie des intérêts, sur le modèle du FNDA.",
-   "implication": "Les crédits industriels passeront par les banques, avec une partie du risque et des intérêts pris en charge par l'État : les banques conventionnées capteront ce flux de projets.",
-   "pistes": [
-    "Demander au ministère des Finances les critères de conventionnement de la facilité de garantie pour être parmi les premières banques partenaires.",
-    "Repérer dans la zone de Glo-Djigbé et chez nos clients industriels les projets d'équipement finançables en crédit-bail garanti et bonifié.",
-    "Reprendre l'expérience acquise avec le FNDA (fonds agricole) pour proposer un circuit d'instruction rapide des dossiers industriels."
-   ],
-   "vigilance": "Taux de garantie, délai d'indemnisation et calendrier de mise en service ne sont pas publiés ; une garantie mal calibrée peut laisser l'essentiel du risque à la banque.",
-   "source": "Bénin Web TV ; Ecofin Agency",
-   "url": "https://beninwebtv.bj/financement-des-projets-industriels-le-gouvernement-beninois-clarifie-le-mecanisme-des-100-milliards-de-fcfa/"
   }
  ],
  "historique": {
@@ -4335,12 +4342,16 @@
   "Bpifrance": "Banque publique d'investissement française : elle finance et garantit les entreprises françaises, y compris pour leurs exportations et implantations à l'étranger.",
   "Engagements hors bilan": "Promesses d'une banque qui ne figurent pas encore dans son bilan (garanties, cautions, lettres de crédit) mais qui peuvent devenir des décaissements si le client fait défaut.",
   "Conseil de l'Entente": "Organisation régionale créée en 1959 qui réunit le Bénin, la Côte d'Ivoire, le Togo, le Niger et le Burkina Faso pour des projets communs de développement.",
-  "DTS": "Droits de tirage spéciaux : unité de compte du FMI, fondée sur un panier de grandes devises, dans laquelle sont exprimés ses prêts."
+  "DTS": "Droits de tirage spéciaux : unité de compte du FMI, fondée sur un panier de grandes devises, dans laquelle sont exprimés ses prêts.",
+  "AFINHAB": "Nouveau nom de la CRRH-UEMOA, la Caisse régionale de refinancement hypothécaire : elle emprunte sur les marchés pour refinancer à long terme les prêts immobiliers accordés par les banques de l'UEMOA.",
+  "Carte commerciale virtuelle": "Carte de paiement d'entreprise sans support physique, créée en ligne pour un usage ou un collaborateur, avec des plafonds réglables à distance.",
+  "Double cotation": "Inscription d'un même titre sur deux Bourses à la fois, pour toucher plus d'investisseurs.",
+  "FDIC": "Federal Deposit Insurance Corporation : l'organisme américain qui garantit les dépôts bancaires et gère la liquidation des banques en faillite."
  },
  "journal": [
   {
    "date": "2026-12-01",
-   "synthese": "La journée est marquée par la ruée sur l'action Coris Bank Côte d'Ivoire, vendue en deux heures et demie, six jours avant l'ouverture de l'offre de Coris Bank Bénin, et par le forum d'affaires Bénin-France à Cotonou ; à surveiller aussi, le bras de fer pétrolier entre le Niger et la CNPC, et la Banque du Ghana qui serre la vis sur les créances douteuses après les cyberattaques.",
+   "synthese": "La journée reste dominée par la ruée sur les introductions en Bourse bancaires (Coris Bank Côte d'Ivoire close en deux heures et demie, avant l'offre de Coris Bank Bénin du 7 au 11 décembre) et par le forum d'affaires Bénin-France à Cotonou ; l'après-midi ajoute la double cotation Abidjan-Luxembourg de l'obligation logement d'AFINHAB, l'augmentation de capital réussie de BGFI, la chute du naira en novembre et le durcissement des contrôles de prix sur le gaz au Bénin.",
    "articles": [
     {
      "theme": "Banques et concurrents",
@@ -4437,6 +4448,94 @@
      "resume": "La banque paraguayenne, mise en résolution le 3 novembre avec un trou estimé entre 1 et 1,5 milliard de dollars, sert d'exemple pour rappeler que la gouvernance et la supervision comptent autant que les ratios.",
      "source": "Financial Afrik",
      "url": "https://www.financialafrik.com/2026/11/28/du-paraguay-a-lafrique-bale-iii-et-les-nouvelles-normes-peuvent-ils-prevenir-les-crises-bancaires/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-01",
+     "titre": "Gaz domestique : 117 points de vente privés d'approvisionnement pour prix non conformes",
+     "resume": "Après des contrôles, le ministère du Commerce a suspendu jusqu'à nouvel ordre l'approvisionnement de 117 revendeurs qui n'affichaient pas ou ne respectaient pas les prix réglementés ; d'autres contrôles sont annoncés.",
+     "source": "Le Matinal",
+     "url": "https://lematinal.bj/benin-lapprovisionnement-de-117-points-de-vente-de-gaz-suspendu/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-01",
+     "titre": "UEMOA : coton, engrais et riz au cœur de la rencontre avec les bailleurs à Ouagadougou",
+     "resume": "La Commission de l'UEMOA réunit ses partenaires techniques et financiers pour financer les filières coton-textile, phosphates-engrais et riz, premières priorités de son plan IMPACT 2030 ; aucun montant n'a encore été annoncé.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.com/uemoa-financement-coton-engrais-riz-partenaires-ouagadougou/"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-01",
+     "titre": "AFINHAB : une obligation sociale de 40 milliards FCFA cotée à la fois à Abidjan et à Luxembourg",
+     "resume": "L'ex-CRRH-UEMOA, qui refinance les crédits immobiliers des banques, fait coter le 1er décembre son emprunt « 6 % 2026-2041 » simultanément à la BRVM et à la Bourse de Luxembourg, ce qui l'ouvre aux investisseurs internationaux.",
+     "source": "Financial Afrik",
+     "url": "https://www.financialafrik.com/2026/12/01/brvm-afinhab-inaugure-une-double-cotation-historique-avec-la-bourse-de-luxembourg/"
+    },
+    {
+     "theme": "Banques et concurrents",
+     "date": "2026-11-30",
+     "titre": "BGFI Holding valide une augmentation de capital de 100,8 milliards FCFA",
+     "resume": "La maison mère de BGFI Bank (présente au Bénin) a levé 100,8 milliards FCFA auprès de 1 604 souscripteurs de 19 pays, avec une demande couvrant 125 % de l'offre ; elle compte désormais plus de 9 000 actionnaires et vise trois nouveaux marchés d'ici 2030.",
+     "source": "Financial Afrik (communiqué)",
+     "url": "https://www.financialafrik.com/2026/11/30/lassemblee-generale-extraordinaire-de-bgfi-holding-corporation-approuve-la-prise-en-compte-de-lintegralite-des-souscriptions-pour-un-montant-de-1008-milliards-fcfa/"
+    },
+    {
+     "theme": "Ecobank",
+     "date": "2026-12-01",
+     "titre": "Ecobank Togo élue meilleure banque de transactions du pays par Euromoney",
+     "resume": "La filiale togolaise est récompensée pour la croissance de ses plateformes Omni Plus (+163 % de clients entreprises en 2025) et Omni Lite ; le groupe est aussi primé meilleure banque de transactions en Afrique.",
+     "source": "Togo First",
+     "url": "https://www.togofirst.com/fr/banque/0112-20817-ecobank-togo-sacree-meilleure-banque-de-transactions-aux-euromoney-awards-2026"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-01",
+     "titre": "Nigeria : le naira enregistre en novembre sa plus forte baisse mensuelle de l'année",
+     "resume": "La monnaie nigériane a fini le mois à 1 380 nairas pour un dollar contre 1 346 fin octobre, et les réserves de change ont reculé d'environ 1,2 milliard de dollars à 53,99 milliards.",
+     "source": "The News Chronicle (données CBN)",
+     "url": "https://thenews-chronicle.com/naira-suffers-biggest-monthly-loss-of-2026-despite-17-56bn-fx-turnover/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-11-30",
+     "titre": "Ghana : de nouveaux billets de banque en circulation dès le 1er décembre",
+     "resume": "La Banque du Ghana a achevé la distribution de sa nouvelle série de billets aux banques commerciales et lance une campagne sur les grands marchés pour aider le public à les authentifier.",
+     "source": "Graphic Online",
+     "url": "https://www.graphic.com.gh/business/business-news/new-ghana-banknotes-ready-for-december-1-launch-as-bog-completes-distribution.html"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-01",
+     "titre": "Afreximbank finance une usine d'engrais de 1,45 milliard de dollars en Angola",
+     "resume": "Signé le 30 novembre à Luanda, le financement (dont 1,3 milliard souscrit ferme par Afreximbank) doit permettre à l'Angola de produire son urée d'ici quatre ans.",
+     "source": "BusinessDay",
+     "url": "https://businessday.ng/news/article/afreximbank-commits-1-45bn-to-africas-fertiliser-self-sufficiency-drive"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-01",
+     "titre": "Togo-Belgique : un commerce doublé à 750 millions de dollars grâce aux produits pétroliers",
+     "resume": "Selon les données de l'ONU, les échanges ont bondi de 107 % en 2025, portés par 631 millions de dollars de produits pétroliers belges ; le ministre belge a évoqué à Lomé une coopération portuaire avec Anvers.",
+     "source": "Togo First",
+     "url": "https://www.togofirst.com/fr/gouvernance-economique/0112-20818-entre-la-belgique-et-le-togo-un-commerce-de-750-millions-de-dollars-dope-par-le-petrole"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-12-01",
+     "titre": "Visa et la fintech Miden étendent les cartes commerciales virtuelles aux entreprises africaines",
+     "resume": "Distribuées par des banques partenaires, ces cartes permettent aux entreprises de fixer à distance des règles de dépense par carte ; Miden promet des frais plus bas et davantage de paiements acceptés.",
+     "source": "TechAfrica News",
+     "url": "https://techafricanews.com/2026/12/01/miden-and-visa-partner-to-expand-virtual-commercial-cards-for-african-businesses/"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-12-01",
+     "titre": "États-Unis : le régulateur des dépôts demande comment gérer la faillite d'un émetteur de stablecoins",
+     "resume": "Le président de la FDIC, l'organisme américain de garantie des dépôts, demande au Congrès de préciser les règles de résolution des émetteurs de stablecoins non assurés, que la loi GENIUS lui confie sans financement prévu.",
+     "source": "Wisevoter",
+     "url": "https://wisevoter.com/world/us/2026/12/01/fdic-chair-urges-congress-clarify-stablecoin-resolution"
     }
    ]
   },
