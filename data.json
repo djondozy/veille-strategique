@@ -1,5 +1,5 @@
 {
- "derniereMaj": "2026-12-01T12:12:11Z",
+ "derniereMaj": "2026-12-02T05:19:19Z",
  "brief": {
   "periode": "Semaine du 30 novembre 2026",
   "titre": "Taux directeur de la BCEAO le 2 décembre, Coris en Bourse et nouvelles obligations en ligne au 1er décembre",
@@ -420,6 +420,20 @@
    ],
    "source": "Financial Afrik",
    "url": "https://www.financialafrik.com/2026/11/12/notation-financiere-lafcra-prepare-ses-premieres-evaluations-souveraines-pour-mars-2027/"
+  },
+  {
+   "date": "2027-03-01",
+   "dateApprox": true,
+   "titre": "Distributeurs partagés Koriva : test en Côte d'Ivoire",
+   "detail": "OMOA Pay, filiale du groupe OMOA (logistique de fonds et automates, 11 pays), doit tester fin du 1er trimestre 2027 en Côte d'Ivoire son réseau Koriva de distributeurs automatiques (GAB) partagés, ouverts à toutes les banques, au mobile money et aux microfinances. Il vise environ 200 appareils ivoiriens fin 2027 avant d'autres pays de l'UEMOA, dont le Bénin. Exemple : un client d'une petite banque pourrait retirer ou déposer des espèces à Parakou sur un GAB qui n'appartient à aucune banque.",
+   "pourquoi": "Un réseau partagé changerait l'économie du cash au Bénin : il réduirait l'avantage d'un grand parc de GAB propres, mais pourrait étendre notre couverture à moindre coût.",
+   "preparer": [
+    "Calculer le coût complet de nos retraits et dépôts sur GAB pour pouvoir comparer.",
+    "Suivre les résultats du test ivoirien et les banques qui y adhèrent.",
+    "Préparer une position (adhérer ou non) avant l'arrivée annoncée au Bénin."
+   ],
+   "source": "La Nation",
+   "url": "https://lanation.bj/economie/innovation-et-systeme-de-paiement-en-afrique-de-louest-omoa-groupe-veut-deployer-son-reseau-de-guichets-automatiques-koriva"
   },
   {
    "date": "2027-06-01",
@@ -1473,6 +1487,34 @@
   "actus": [
    {
     "date": "2026-12-01",
+    "titre": "Bénin : objectif de 16 % de pression fiscale en 2029",
+    "resume": "Le cadrage budgétaire 2027-2029 prévoit des recettes fiscales passant de 14,5 % à 16 % du PIB et un déficit ramené à 2,8 % du PIB dès 2027.",
+    "source": "La Nation",
+    "url": "https://lanation.bj/economie/finances-publiques-a-lhorizon-2029-le-benin-vise-des-recettes-fiscales-a-16-du-pib"
+   },
+   {
+    "date": "2026-12-02",
+    "titre": "Ghana : taux de référence des crédits à 8,77 % en décembre",
+    "resume": "Le taux de base des prêts bancaires perd 1,24 point en un mois après la baisse du taux directeur de la Banque du Ghana.",
+    "source": "MyJoyOnline",
+    "url": "https://www.myjoyonline.com/ghana-reference-rate-plunges-to-8-77-boosting-prospects-for-cheaper-loans/"
+   },
+   {
+    "date": "2026-11-30",
+    "titre": "ECO : négociations encore ouvertes sur la gouvernance de la future monnaie de la CEDEAO",
+    "resume": "Le calendrier 2027-2030, le siège de la future banque centrale et le partage des infrastructures de paiement restent à trancher.",
+    "source": "La Nation",
+    "url": "https://lanation.bj/economie/monnaie-eco-le-partage-du-pouvoir-au-coeur-des-negociations"
+   },
+   {
+    "date": "2026-12-01",
+    "titre": "Bénin-Algérie : accords signés après 38 ans sans commission mixte",
+    "resume": "Services aériens, visas officiels, coopération universitaire et formation ; énergie, agriculture et pharmacie désignées comme priorités.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.com/benin-algerie-commission-mixte-38-ans-nouveaux-accords/"
+   },
+   {
+    "date": "2026-12-01",
     "titre": "UEMOA : la Commission cherche des financements pour le coton, les engrais et le riz",
     "resume": "Rencontre annuelle avec les bailleurs à Ouagadougou autour des premières filières du plan IMPACT 2030 ; aucun montant n'est encore annoncé.",
     "source": "Bénin Web TV",
@@ -1722,38 +1764,17 @@
     "resume": "Examen des contributions et du budget régional 2027 jusqu'au 24 novembre, avant la 95e session de la Commission de politique générale de l'OMD du 1er au 3 décembre.",
     "source": "Bénin Web TV",
     "url": "https://beninwebtv.bj/benin-douanes-cotonou-budget-regional-2027-contributions-etats/"
-   },
-   {
-    "date": "2026-11-24",
-    "titre": "Nigeria : statu quo attendu sur le taux directeur à 23 %",
-    "resume": "Inflation à 14,06 % en octobre mais naira à environ 1 389 pour un dollar et réserves en léger recul à 54,6 milliards de dollars.",
-    "source": "ThisDay",
-    "url": "https://www.thisdaylive.com/2026/11/24/uwaleke-explains-why-cbn-may-not-change-policy-rates/"
-   },
-   {
-    "date": "2026-11-23",
-    "titre": "Togo : la cinquième revue du programme FMI n'est pas encore conclue",
-    "resume": "Les discussions sur le programme de 390 millions de dollars se poursuivent sans calendrier ; le prochain décaissement en dépend.",
-    "source": "Togonews via allAfrica",
-    "url": "https://fr.allafrica.com/stories/202611230461.html"
-   },
-   {
-    "date": "2026-11-23",
-    "titre": "Burkina Faso : S&P relève la note souveraine à B-",
-    "resume": "Relèvement de CCC+ à B- avec perspective stable ; déficit public de 1,8 % du PIB en 2025 et croissance attendue de 4,5 % par an sur 2026-2029.",
-    "source": "L'Économiste du Faso",
-    "url": "https://leconomistedufaso.com/2026/11/23/notation-pays-la-signature-financiere-du-burkina-se-raffermit/"
-   },
-   {
-    "date": "2026-11-23",
-    "titre": "Monnaie unique ECO : le Nigeria veut plus de poids",
-    "resume": "Le gouverneur de la banque centrale nigériane demande une gouvernance proportionnelle aux contributions, l'ECO devant être introduit par étapes à partir de 2027.",
-    "source": "Nairametrics",
-    "url": "https://nairametrics.com/2026/11/23/cbn-seeks-larger-stake-for-nigeria-in-ecowas-single-currency-governance"
    }
   ]
  },
  "groupe": [
+  {
+   "date": "2026-11-30",
+   "titre": "Ecobank Transnational : le vote sur la révocation d'administrateurs toujours en suspens",
+   "resume": "Après les trois départs du conseil annoncés le 24 novembre, la presse souligne que le différend de gouvernance continue et que le vote de révocation reporté en octobre n'a pas encore eu lieu.",
+   "source": "Financial Afrik ; Asaase Radio",
+   "url": "https://www.financialafrik.com/en/2026/11/30/ecobank-three-directors-leave-the-board-governance-battle-continues/"
+  },
   {
    "date": "2026-12-01",
    "titre": "Ecobank Togo élue meilleure banque de transactions du Togo aux Euromoney Awards 2026",
@@ -1980,6 +2001,20 @@
   }
  ],
  "tendances": [
+  {
+   "date": "2026-11-30",
+   "titre": "Distributeurs automatiques partagés : OMOA Pay prépare le réseau Koriva",
+   "resume": "OMOA Groupe (11 pays) lance via OMOA Pay un réseau indépendant de distributeurs, ouvert aux banques, au mobile money et aux microfinances pour le retrait et le dépôt d'espèces ; pilote en Côte d'Ivoire fin du 1er trimestre 2027, puis extension dans l'UEMOA, le Bénin étant cité parmi les marchés visés.",
+   "implication": "Un réseau partagé pourrait réduire l'avantage d'un grand parc de distributeurs propres, mais aussi nous offrir des points de cash supplémentaires sans investissement.",
+   "pistes": [
+    "Chiffrer le coût complet d'un retrait sur nos propres distributeurs pour comparer avec un modèle mutualisé.",
+    "Prendre contact avec OMOA Pay pour connaître les conditions d'adhésion avant son arrivée au Bénin.",
+    "Étudier le dépôt d'espèces sur distributeur pour les commerçants, utile en zones mal couvertes par nos agences."
+   ],
+   "vigilance": "Vérifier la sécurité, la conformité et le partage des responsabilités en cas de fraude sur un réseau tiers.",
+   "source": "La Nation",
+   "url": "https://lanation.bj/economie/innovation-et-systeme-de-paiement-en-afrique-de-louest-omoa-groupe-veut-deployer-son-reseau-de-guichets-automatiques-koriva"
+  },
   {
    "date": "2026-12-01",
    "titre": "Cartes commerciales virtuelles : Visa et la fintech Miden visent les entreprises africaines",
@@ -2525,20 +2560,6 @@
    "vigilance": "Une fuite chez un prestataire peut toucher nos clients sans faille chez nous : prévoir les clauses de responsabilité et un plan de réémission rapide des cartes.",
    "source": "Visa (communiqué)",
    "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22981.html"
-  },
-  {
-   "date": "2026-11-17",
-   "titre": "La Banque mondiale teste les stablecoins pour verser ses financements",
-   "resume": "Avec Citi et Circle, le Groupe de la Banque mondiale va étudier l'usage de l'USDC, jeton numérique adossé au dollar, pour décaisser plus vite les fonds de projets aujourd'hui transférés par banques correspondantes ; le test démarre dans des pays qui autorisent les actifs numériques.",
-   "implication": "Si le modèle se généralise, une partie des flux des bailleurs vers les projets au Bénin pourrait contourner les circuits de correspondance bancaire classiques dont vivent les banques de comptes de projets.",
-   "pistes": [
-    "Recenser les comptes de projets financés par la Banque mondiale que nous tenons au Bénin et le volume de commissions associé.",
-    "Suivre avec le groupe Ecobank les travaux de la BCEAO sur les actifs numériques pour être prêts à recevoir ou convertir de tels flux si le cadre l'autorise.",
-    "Proposer aux unités de gestion de projets une offre de décaissement rapide via PI-SPI pour garder l'avantage du service."
-   ],
-   "vigilance": "L'UEMOA n'autorise pas aujourd'hui l'usage des stablecoins comme moyen de paiement : toute anticipation doit rester dans le cadre réglementaire de la BCEAO.",
-   "source": "Banque mondiale",
-   "url": "https://www.worldbank.org/en/news/press-release/2026/11/17/world-bank-group-explores-regulated-stablecoins-to-modernize-payments-redirect-res"
   }
  ],
  "marche": {
@@ -2929,6 +2950,20 @@
   "url": "https://www.brvm.org/en/cours-actions/officiel"
  },
  "opportunites": [
+  {
+   "date": "2026-12-01",
+   "titre": "Budget 2027 : 594 milliards FCFA d'investissements pour le cadre de vie et les transports",
+   "resume": "Le ministère du Cadre de vie et des Transports disposera en 2027 de 594 milliards FCFA (+16,5 %), dont 97,4 % en investissements, avec 56,4 milliards pour la mobilité urbaine du Grand Nokoué (Cotonou, Abomey-Calavi, Porto-Novo…).",
+   "implication": "Les entreprises de BTP et leurs sous-traitants qui gagneront ces marchés auront besoin de cautions, de préfinancement et de lignes de trésorerie dès le vote du budget le 8 décembre.",
+   "pistes": [
+    "Recenser les attributaires probables des marchés routiers et urbains de 2027 et leur proposer cautions de soumission et de bonne fin.",
+    "Monter une offre d'affacturage des créances sur l'État pour les PME sous-traitantes du Grand Nokoué.",
+    "Proposer aux transporteurs urbains un crédit-bail pour le renouvellement de leurs véhicules."
+   ],
+   "vigilance": "Surveiller les délais de paiement de l'État aux entreprises avant d'augmenter l'exposition sur des sous-traitants fragiles.",
+   "source": "La Nation",
+   "url": "https://lanation.bj/actualites/travaux-budgetaires-a-lassemblee-nationale-59407-milliards-f-cfa-pour-le-cadre-de-vie-et-les-transports-974-du-budget-tourne-vers-linvestissement"
+  },
   {
    "date": "2026-12-01",
    "titre": "Crédit logement : AFINHAB lève 40 milliards FCFA et s'ouvre aux investisseurs internationaux",
@@ -3474,20 +3509,6 @@
    "vigilance": "La production reste modeste et dépend des prix du pétrole et de la performance technique d'un champ ancien : les engagements doivent rester proportionnés.",
    "source": "gCaptain (dépêche Bloomberg)",
    "url": "https://gcaptain.com/benin-ships-first-crude-cargo-for-decades-from-revived-oil-field/"
-  },
-  {
-   "date": "2026-11-12",
-   "titre": "Caisse des dépôts du Bénin : un premier emprunt obligataire pour financer les PME de femmes",
-   "resume": "La CDC Bénin prépare une émission sur cinq ans pouvant atteindre 30 millions de dollars (environ 17 milliards FCFA) sur le marché de l'UEMOA, avec l'appui du GGGI et de la BRVM ; les fonds iront à des PME dirigées par des femmes dans le cadre d'un programme soutenu par la Banque mondiale, et au moins 60 % des titres devront être souscrits par des investisseurs privés.",
-   "implication": "Un nouvel émetteur public béninois arrive sur le marché avec un besoin d'investisseurs privés et de banques pour distribuer les fonds aux PME, deux rôles accessibles à une banque locale.",
-   "pistes": [
-    "Se positionner auprès de la CDC comme banque partenaire pour rétrocéder les fonds aux PME de femmes, en s'appuyant sur notre réseau d'agences.",
-    "Étudier une souscription pour compte propre ou pour nos clients patrimoniaux, si le rendement et la notation de l'émission conviennent.",
-    "Préparer un parcours de crédit simplifié (dossier, garantie, compte PI-SPI) pour les entrepreneuses éligibles afin d'être prêts dès le décaissement."
-   ],
-   "vigilance": "Les conditions définitives ne sont pas arrêtées : rendement, garanties et calendrier restent à confirmer avant tout engagement.",
-   "source": "La Nouvelle Tribune",
-   "url": "https://lanouvelletribune.info/2026/11/uemoa-la-cdc-benin-prepare-une-premiere-emission-obligataire-pouvant-atteindre-30-millions/"
   }
  ],
  "historique": {
@@ -4346,9 +4367,125 @@
   "AFINHAB": "Nouveau nom de la CRRH-UEMOA, la Caisse régionale de refinancement hypothécaire : elle emprunte sur les marchés pour refinancer à long terme les prêts immobiliers accordés par les banques de l'UEMOA.",
   "Carte commerciale virtuelle": "Carte de paiement d'entreprise sans support physique, créée en ligne pour un usage ou un collaborateur, avec des plafonds réglables à distance.",
   "Double cotation": "Inscription d'un même titre sur deux Bourses à la fois, pour toucher plus d'investisseurs.",
-  "FDIC": "Federal Deposit Insurance Corporation : l'organisme américain qui garantit les dépôts bancaires et gère la liquidation des banques en faillite."
+  "FDIC": "Federal Deposit Insurance Corporation : l'organisme américain qui garantit les dépôts bancaires et gère la liquidation des banques en faillite.",
+  "GAB": "Guichet automatique bancaire : appareil qui permet de retirer, et parfois de déposer, des espèces avec une carte ou un téléphone.",
+  "DPBEP": "Document de programmation budgétaire et économique pluriannuelle : texte qui fixe pour trois ans les objectifs de recettes, de dépenses et de déficit de l'État.",
+  "pression fiscale": "Part de la richesse produite dans un pays (PIB) prélevée sous forme d'impôts et de taxes.",
+  "Ghana Reference Rate (GRR)": "Taux de référence publié chaque mois par les banques ghanéennes, sur lequel elles fixent le taux de leurs nouveaux crédits.",
+  "BEI": "Banque européenne d'investissement : banque de l'Union européenne qui prête pour des projets d'infrastructures, y compris en Afrique.",
+  "CEDEAO": "Communauté économique des États de l'Afrique de l'Ouest : 12 pays dont le Bénin et le Nigeria, qui prépare la monnaie commune ECO."
  },
  "journal": [
+  {
+   "date": "2026-12-02",
+   "synthese": "La journée s'ouvre sur la décision de taux attendue ce soir du Comité de politique monétaire de la BCEAO, alors que la banque centrale reste le premier prêteur des banques (6 425 milliards FCFA proposés cette semaine) ; au Bénin, les débats budgétaires montrent un État qui vise 16 % de pression fiscale en 2029 et un budget 2027 très tourné vers l'investissement, et un projet de distributeurs automatiques partagés (Koriva) annonce une concurrence nouvelle sur le cash.",
+   "articles": [
+    {
+     "theme": "Bénin",
+     "date": "2026-12-01",
+     "titre": "Finances publiques : le Bénin vise des recettes fiscales à 16 % du PIB en 2029",
+     "resume": "Le document de programmation budgétaire 2027-2029 prévoit de porter la pression fiscale de 14,5 % du PIB en 2026 à 16 % en 2029 et de ramener le déficit à 2,8 % du PIB dès 2027 ; les recettes des régies ont atteint 2 193,2 milliards FCFA en 2025 (+28,9 %).",
+     "source": "La Nation",
+     "url": "https://lanation.bj/economie/finances-publiques-a-lhorizon-2029-le-benin-vise-des-recettes-fiscales-a-16-du-pib"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-01",
+     "titre": "Budget 2027 : 594 milliards FCFA pour le Cadre de vie et les Transports, presque tout en investissement",
+     "resume": "Le budget du ministère progresse de 16,5 % par rapport à 2026 et 97,4 % des crédits vont à l'investissement ; la mobilité urbaine du Grand Nokoué reçoit 56,4 milliards FCFA de crédits de paiement.",
+     "source": "La Nation",
+     "url": "https://lanation.bj/actualites/travaux-budgetaires-a-lassemblee-nationale-59407-milliards-f-cfa-pour-le-cadre-de-vie-et-les-transports-974-du-budget-tourne-vers-linvestissement"
+    },
+    {
+     "theme": "Banques et concurrents",
+     "date": "2026-11-30",
+     "titre": "OMOA Groupe veut créer un réseau de distributeurs automatiques partagés en Afrique de l'Ouest",
+     "resume": "Sa filiale OMOA Pay lance Koriva, un réseau indépendant de distributeurs (retrait et dépôt d'espèces) ouvert aux banques, opérateurs de mobile money et microfinances ; pilote en Côte d'Ivoire fin du 1er trimestre 2027, le Bénin cité parmi les marchés visés ensuite.",
+     "source": "La Nation",
+     "url": "https://lanation.bj/economie/innovation-et-systeme-de-paiement-en-afrique-de-louest-omoa-groupe-veut-deployer-son-reseau-de-guichets-automatiques-koriva"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-11-30",
+     "titre": "BCEAO : 6 425 milliards FCFA proposés aux banques pour la semaine du 1er décembre",
+     "resume": "Le 48e appel d'offres hebdomadaire, à taux variables avec un plancher de 3 %, couvre la semaine du 1er au 7 décembre ; la semaine précédente, les banques avaient demandé 6 325,4 milliards à un taux moyen de 3,28 %.",
+     "source": "PressAfrik",
+     "url": "https://www.pressafrik.com/%E2%80%8BMarche-monetaire-de-l-UMOA-la-BCEAO-lance-son-48e-appel-d-offres-hebdomadaire-de-6-425-milliards-de-FCFA_a315330.html"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-02",
+     "titre": "Ghana : le taux de référence des crédits tombe à 8,77 % en décembre",
+     "resume": "Le taux qui sert de base aux prêts bancaires recule de 1,24 point par rapport à novembre (10,01 %), dans le sillage de la baisse de 3 points du taux directeur de la Banque du Ghana.",
+     "source": "MyJoyOnline",
+     "url": "https://www.myjoyonline.com/ghana-reference-rate-plunges-to-8-77-boosting-prospects-for-cheaper-loans/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-11-30",
+     "titre": "Monnaie ECO : la répartition des pouvoirs bloque encore les négociations",
+     "resume": "Réunis à Abidjan le 20 novembre, ministres et gouverneurs de la CEDEAO doivent encore trancher le calendrier 2027-2030, le siège de la future banque centrale et le partage des infrastructures de paiement ; le Nigeria réclame une représentation proportionnelle.",
+     "source": "La Nation",
+     "url": "https://lanation.bj/economie/monnaie-eco-le-partage-du-pouvoir-au-coeur-des-negociations"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-01",
+     "titre": "Douanes mondiales : une centaine de délégués à Cotonou jusqu'au 3 décembre",
+     "resume": "La 95e session de la Commission de politique générale de l'Organisation mondiale des douanes examine le plan stratégique 2025-2028 ; le Bénin y met en avant ses opérations de contrôle conjointes avec le Nigeria.",
+     "source": "La Nation",
+     "url": "https://lanation.bj/economie/gouvernance-douaniere-cotonou-au-coeur-des-orientations-strategiques-des-douanes-mondiales"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-01",
+     "titre": "Bénin-Algérie : la commission mixte relancée après 38 ans",
+     "resume": "Close le 30 novembre à Alger, la session a produit des accords sur les services aériens, les visas officiels, l'université et la formation ; l'énergie, l'agriculture, la pharmacie et le numérique sont les priorités, sans montant annoncé.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.com/benin-algerie-commission-mixte-38-ans-nouveaux-accords/"
+    },
+    {
+     "theme": "Ecobank",
+     "date": "2026-11-30",
+     "titre": "Ecobank Transnational : le différend de gouvernance se prolonge après trois départs du conseil",
+     "resume": "Après les départs annoncés le 24 novembre, la presse note que le vote sur la révocation d'autres administrateurs, reporté en octobre, n'a toujours pas eu lieu.",
+     "source": "Financial Afrik ; Asaase Radio",
+     "url": "https://www.financialafrik.com/en/2026/11/30/ecobank-three-directors-leave-the-board-governance-battle-continues/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-01",
+     "titre": "Nigeria : la raffinerie Dangote entre à la Bourse de Lagos",
+     "resume": "Présentée comme la plus grosse introduction en Bourse d'Afrique (1,6 à 2 milliards de dollars), l'opération a démarré le 1er décembre avec une souscription jugée timide chez les petits porteurs.",
+     "source": "Impact.sn",
+     "url": "https://www.impact.sn/Les-actualites-du-1er-decembre-2026-en-region-ouest-africaine_a60011.html"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-01",
+     "titre": "Côte d'Ivoire : prix des carburants inchangés en décembre",
+     "resume": "Le barème de décembre maintient les prix à la pompe et du gaz, tandis que certains combustibles industriels baissent.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.com/cote-ivoire-carburants-decembre-2026-combustibles-industriels/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-01",
+     "titre": "Télécoms : 433 millions d'euros de l'Europe pour Vodafone dans cinq pays africains",
+     "resume": "Un prêt de 350 millions d'euros de la BEI et une subvention de 83 millions financeront environ 5 500 sites mobiles en Égypte, Éthiopie, Afrique du Sud, Mozambique et Tanzanie ; le Bénin n'est pas concerné.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/afrique-vodafone-financement-europeen-433-millions-telecommunications/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-01",
+     "titre": "Nigeria : le naira repasse à 1 380 nairas pour un dollar, volumes divisés par deux",
+     "resume": "Le naira a perdu 4 nairas le 30 novembre et le volume interbancaire est tombé à 52,5 millions de dollars ; le marché parallèle cote 1 456 nairas.",
+     "source": "Nairametrics",
+     "url": "https://nairametrics.com/2026/12/01/naira-snaps-two-day-rally-slips-to-n1380-as-interbank-turnover-halves-to-52-5-million/"
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "synthese": "La journée reste dominée par la ruée sur les introductions en Bourse bancaires (Coris Bank Côte d'Ivoire close en deux heures et demie, avant l'offre de Coris Bank Bénin du 7 au 11 décembre) et par le forum d'affaires Bénin-France à Cotonou ; l'après-midi ajoute la double cotation Abidjan-Luxembourg de l'obligation logement d'AFINHAB, l'augmentation de capital réussie de BGFI, la chute du naira en novembre et le durcissement des contrôles de prix sur le gaz au Bénin.",
