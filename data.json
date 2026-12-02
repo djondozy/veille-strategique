@@ -1,5 +1,5 @@
 {
- "derniereMaj": "2026-12-02T05:19:19Z",
+ "derniereMaj": "2026-12-02T12:14:33Z",
  "brief": {
   "periode": "Semaine du 30 novembre 2026",
   "titre": "Taux directeur de la BCEAO le 2 décembre, Coris en Bourse et nouvelles obligations en ligne au 1er décembre",
@@ -640,6 +640,12 @@
    "resume": "Premier opérateur de mobile money au Bénin.",
    "actus": [
     {
+     "date": "2026-12-02",
+     "texte": "Le groupe MTN cherche des licences de crédit au Nigeria, au Ghana et au Rwanda pour faire de MoMo un prêteur ; 4,2 milliards de dollars de prêts facilités et 70,3 millions d'utilisateurs actifs à fin septembre 2026.",
+     "source": "Techpoint Africa",
+     "url": "https://techpoint.africa/insight/mtn-new-lending-business/"
+    },
+    {
      "date": "2026-11-26",
      "texte": "Lancement commercial à Cotonou de la carte prépayée virtuelle MoMo Mastercard, créée depuis l'application MoMo ou le *880# : 500 FCFA à l'émission, 0,5 % par rechargement, 1,5 % par paiement, solde plafonné à 2 millions FCFA ; MTN revendique plus de 200 000 cartes en phase pilote et vise un million.",
      "source": "Banouto ; Bénin Web TV",
@@ -668,12 +674,6 @@
      "texte": "MTN MoMo Bénin bascule sur PI-SPI au 2 novembre : transferts gratuits jusqu'à 8 000 FCFA par jour, puis 0,5 % au-delà ; plafond par transfert interopérable porté de 0,5 à 2 millions FCFA.",
      "source": "Bénin Web TV",
      "url": "https://beninwebtv.bj/benin-mtn-momo-annonce-un-tarif-de-05-au-dela-du-seuil-gratuit-sur-pi-spi/"
-    },
-    {
-     "date": "2026-07-31",
-     "texte": "MTN figure, avec Moov Money, sur la liste BCEAO des participants autorisés à ouvrir PI-SPI au public au Bénin ; Celtiis Cash n'y apparaît pas.",
-     "source": "BCEAO / La Marina",
-     "url": "https://lamarina.bj/2026/08/14/marche-beninois-du-pi-spi-qui-manque-encore-a-lappel-du-paiement-instantane-de-la-bceao/"
     }
    ]
   },
@@ -848,34 +848,34 @@
  ],
  "reglementation": [
   {
-   "date": "2026-11-28",
-   "organisme": "Banque du Ghana (BoG)",
-   "titre": "Ghana : créances douteuses sous 10 % exigées d'ici fin décembre et contrôles antifraude renforcés",
-   "resume": "Le gouverneur a fixé à fin décembre 2026 l'échéance pour ramener les créances douteuses sous le plafond de 10 % (14 % aujourd'hui, 22,6 % en février 2025) et impose une surveillance antifraude et des plafonds mobile money selon le niveau d'identification du client (KYC) après les cyberattaques.",
-   "implication": "Les filiales du groupe au Ghana sont directement visées, et ce durcissement après des attaques informatiques préfigure ce qu'un régulateur de l'UEMOA pourrait exiger en cas d'incident.",
+   "date": "2026-12-02",
+   "organisme": "Gouvernement du Bénin (Conseil des ministres)",
+   "titre": "Anti-blanchiment : révision de la loi de 2024 et mise en conformité des sanctions financières ciblées",
+   "resume": "Le Conseil des ministres a transmis à l'Assemblée un projet modifiant la loi n°2024-01 sur la lutte contre le blanchiment et le financement du terrorisme, précisé le rôle du Comité national de coordination et aligné le décret sur le gel des avoirs sur les exigences du GIABA.",
+   "implication": "Nos procédures de connaissance client, de filtrage des listes de sanctions et de déclaration à la CENTIF devront suivre le nouveau texte dès son adoption.",
    "pistes": [
-    "Vérifier que nos plafonds d'opérations numériques sont déjà modulés selon le niveau d'identification du client, comme le demande désormais Accra.",
-    "Mettre à jour notre plan de réduction des créances douteuses avec des cibles trimestrielles chiffrées, pour devancer une exigence similaire.",
-    "Partager avec Ecobank Ghana les retours d'expérience sur les outils antifraude imposés, pour les tester au Bénin."
+    "Mettre en place une veille sur le texte voté pour adapter rapidement le manuel conformité et les paramètres de filtrage.",
+    "Tester la rapidité de notre gel des avoirs sur une liste de sanctions mise à jour, pour mesurer le délai réel entre publication et blocage.",
+    "Proposer aux clients entreprises et fintechs partenaires une note simple sur leurs nouvelles obligations, comme service à valeur ajoutée."
    ],
-   "vigilance": "Une injonction de délai court sur les créances douteuses peut pousser à des cessions ou des passages en pertes rapides qui pèsent sur les résultats.",
-   "source": "3News",
-   "url": "https://3news.com/business/banking/bog-bad-loans-cyber-attacks"
+   "vigilance": "Un calendrier d'application court ou des sanctions plus lourdes pourraient exposer les banques dont les systèmes de filtrage ne sont pas automatisés.",
+   "source": "La Nouvelle Tribune",
+   "url": "https://lanouvelletribune.info/2026/12/conseil-des-ministres-du-2-decembre-2026-de-grandes-decisions-pour-les-ame-et-le-foncier-une-vague-de-nominations/"
   },
   {
-   "date": "2026-11-24",
-   "organisme": "Banque centrale du Nigeria (CBN)",
-   "titre": "Nigeria : les bureaux de change peuvent acheter jusqu'à 1 million de dollars en espèces par semaine",
-   "resume": "Depuis le 25 novembre, le plafond hebdomadaire d'achat de dollars en espèces des bureaux de change passe de 150 000 à 1 million de dollars ; le naira a fini la semaine à 1 367 pour un dollar.",
-   "implication": "Un marché des changes nigérian plus fluide facilite les règlements de nos clients commerçants actifs avec le Nigeria, mais modifie aussi les circuits informels de change à la frontière.",
+   "date": "2026-12-02",
+   "organisme": "Banque du Ghana (BoG)",
+   "titre": "Ghana : agences et canaux numériques accessibles aux personnes handicapées avant le 31 décembre",
+   "resume": "La banque centrale donne un mois aux banques pour appliquer ses règles d'inclusion des personnes handicapées (au moins une agence pleinement accessible par zone, applications adaptées, rapports annuels), sous peine d'amendes d'au moins 24 000 cedis.",
+   "implication": "Ecobank Ghana est concernée, et ce type d'exigence pourrait inspirer d'autres régulateurs de la région, dont la BCEAO.",
    "pistes": [
-    "Proposer aux commerçants de Cotonou et de Sèmè des solutions de règlement en naira via le réseau Ecobank Nigeria.",
-    "Suivre l'écart entre taux officiel et marché parallèle pour ajuster nos cotations aux clients.",
-    "Rappeler aux agences frontalières les règles de déclaration des espèces en vigueur au Bénin dès le 1er décembre."
+    "Recenser nos agences et notre application mobile au regard de critères d'accessibilité simples (rampes, guichets bas, lecteur d'écran).",
+    "Étudier une offre ou un parcours dédié aux personnes handicapées avec des associations béninoises, comme marqueur d'image.",
+    "S'appuyer sur l'expérience d'Ecobank Ghana pour chiffrer une mise à niveau progressive."
    ],
-   "vigilance": "L'écart de plus de 90 nairas avec le marché parallèle reste un signal de fragilité du naira.",
-   "source": "Within Nigeria",
-   "url": "https://www.withinnigeria.com/2026/11/29/dollar-to-naira-today-november-29-2026-nfem-cbn-and-black-market-rates-as-naira-ends-week-stronger/"
+   "vigilance": "Une obligation imposée à court délai peut entraîner des travaux coûteux en agence s'ils n'ont pas été anticipés.",
+   "source": "GhanaWeb",
+   "url": "https://www.ghanaweb.com/GhanaHomePage/business/BoG-gives-banks-one-month-to-meet-disability-inclusion-rules-2064060"
   },
   {
    "date": "2026-11-29",
@@ -891,6 +891,21 @@
    "vigilance": "Les détails techniques de l'attaque ne sont pas publics ; une coupure de quelques heures suffit à faire basculer des clients vers le mobile money ou la concurrence.",
    "source": "Graphic Online ; MyJoyOnline ; GhanaWeb",
    "url": "https://www.graphic.com.gh/business/business-news/deposits-not-compromised-bank-of-ghana-moves-to-calm-fears-after-banks-suffer-cyber-attacks.html"
+  },
+  {
+   "date": "2026-11-28",
+   "organisme": "Banque du Ghana (BoG)",
+   "titre": "Ghana : créances douteuses sous 10 % exigées d'ici fin décembre et contrôles antifraude renforcés",
+   "resume": "Le gouverneur a fixé à fin décembre 2026 l'échéance pour ramener les créances douteuses sous le plafond de 10 % (14 % aujourd'hui, 22,6 % en février 2025) et impose une surveillance antifraude et des plafonds mobile money selon le niveau d'identification du client (KYC) après les cyberattaques.",
+   "implication": "Les filiales du groupe au Ghana sont directement visées, et ce durcissement après des attaques informatiques préfigure ce qu'un régulateur de l'UEMOA pourrait exiger en cas d'incident.",
+   "pistes": [
+    "Vérifier que nos plafonds d'opérations numériques sont déjà modulés selon le niveau d'identification du client, comme le demande désormais Accra.",
+    "Mettre à jour notre plan de réduction des créances douteuses avec des cibles trimestrielles chiffrées, pour devancer une exigence similaire.",
+    "Partager avec Ecobank Ghana les retours d'expérience sur les outils antifraude imposés, pour les tester au Bénin."
+   ],
+   "vigilance": "Une injonction de délai court sur les créances douteuses peut pousser à des cessions ou des passages en pertes rapides qui pèsent sur les résultats.",
+   "source": "3News",
+   "url": "https://3news.com/business/banking/bog-bad-loans-cyber-attacks"
   },
   {
    "date": "2026-11-28",
@@ -939,6 +954,21 @@
   },
   {
    "date": "2026-11-24",
+   "organisme": "Banque centrale du Nigeria (CBN)",
+   "titre": "Nigeria : les bureaux de change peuvent acheter jusqu'à 1 million de dollars en espèces par semaine",
+   "resume": "Depuis le 25 novembre, le plafond hebdomadaire d'achat de dollars en espèces des bureaux de change passe de 150 000 à 1 million de dollars ; le naira a fini la semaine à 1 367 pour un dollar.",
+   "implication": "Un marché des changes nigérian plus fluide facilite les règlements de nos clients commerçants actifs avec le Nigeria, mais modifie aussi les circuits informels de change à la frontière.",
+   "pistes": [
+    "Proposer aux commerçants de Cotonou et de Sèmè des solutions de règlement en naira via le réseau Ecobank Nigeria.",
+    "Suivre l'écart entre taux officiel et marché parallèle pour ajuster nos cotations aux clients.",
+    "Rappeler aux agences frontalières les règles de déclaration des espèces en vigueur au Bénin dès le 1er décembre."
+   ],
+   "vigilance": "L'écart de plus de 90 nairas avec le marché parallèle reste un signal de fragilité du naira.",
+   "source": "Within Nigeria",
+   "url": "https://www.withinnigeria.com/2026/11/29/dollar-to-naira-today-november-29-2026-nfem-cbn-and-black-market-rates-as-naira-ends-week-stronger/"
+  },
+  {
+   "date": "2026-11-24",
    "organisme": "BCEAO",
    "titre": "Conditions de banque du premier semestre 2026 : crédits plafonnés à 14 % dans neuf banques béninoises",
    "resume": "La BCEAO a publié fin octobre les conditions déclarées par les banques au 30 juin 2026 ; au Bénin, les taux de base vont de 6,13 % à 9,50 %, le taux débiteur maximum est de 14 % dans neuf banques sur quatorze (12 à 13 % ailleurs) et les dépôts à terme sont rémunérés jusqu'à 7 %.",
@@ -968,21 +998,6 @@
    "url": "https://riotimesonline.com/nigeria-cbn-stablecoin-capital-floor-nov-2026"
   },
   {
-   "date": "2026-11-17",
-   "organisme": "BCEAO",
-   "titre": "Paiements : la BCEAO généralise l'authentification forte et sécurise API et USSD",
-   "resume": "Annoncé au 9e Salon monétique régional de Dakar : l'authentification forte (deux facteurs de vérification) devient la règle et les interfaces de programmation (API) et le canal USSD doivent être sécurisés, alors que PI-SPI est obligatoire depuis le 2 novembre.",
-   "implication": "Nos canaux carte, mobile et USSD devront appliquer la double vérification sur toutes les opérations sensibles, avec un coût de mise en conformité mais moins de fraude.",
-   "pistes": [
-    "Cartographier dès maintenant nos parcours (carte en ligne, appli, USSD, API partenaires) qui n'ont pas encore de double vérification",
-    "Proposer aux clients une validation simple par appli ou biométrie pour éviter que la sécurité ne fasse fuir les paiements",
-    "Faire de la sécurité un argument commercial auprès des entreprises et fintechs connectées à nos API"
-   ],
-   "vigilance": "Attendre le texte officiel et son calendrier avant d'engager de gros investissements, et surveiller le taux d'abandon des paiements après mise en place.",
-   "source": "Le Jecos",
-   "url": "https://www.lejecos.com/9E-SALON-MONETIQUE-REGIONAL-L-UEMOA-mise-sur-l-interoperabilite-l-innovation-et-la-cybersecurite-pour-batir-des_a31883.html"
-  },
-  {
    "date": "2026-11-18",
    "organisme": "Banques centrales de la CEDEAO",
    "titre": "CEDEAO : répartition proposée pour le futur système de paiement régional",
@@ -996,6 +1011,21 @@
    "vigilance": "Projet encore au stade des propositions, sans date ni monnaie de règlement : ne pas engager de dépenses avant des textes officiels.",
    "source": "Nairametrics",
    "url": "https://nairametrics.com/2026/11/18/nigeria-ghana-proposed-as-hosts-for-ecowas-regional-payment-system/"
+  },
+  {
+   "date": "2026-11-17",
+   "organisme": "BCEAO",
+   "titre": "Paiements : la BCEAO généralise l'authentification forte et sécurise API et USSD",
+   "resume": "Annoncé au 9e Salon monétique régional de Dakar : l'authentification forte (deux facteurs de vérification) devient la règle et les interfaces de programmation (API) et le canal USSD doivent être sécurisés, alors que PI-SPI est obligatoire depuis le 2 novembre.",
+   "implication": "Nos canaux carte, mobile et USSD devront appliquer la double vérification sur toutes les opérations sensibles, avec un coût de mise en conformité mais moins de fraude.",
+   "pistes": [
+    "Cartographier dès maintenant nos parcours (carte en ligne, appli, USSD, API partenaires) qui n'ont pas encore de double vérification",
+    "Proposer aux clients une validation simple par appli ou biométrie pour éviter que la sécurité ne fasse fuir les paiements",
+    "Faire de la sécurité un argument commercial auprès des entreprises et fintechs connectées à nos API"
+   ],
+   "vigilance": "Attendre le texte officiel et son calendrier avant d'engager de gros investissements, et surveiller le taux d'abandon des paiements après mise en place.",
+   "source": "Le Jecos",
+   "url": "https://www.lejecos.com/9E-SALON-MONETIQUE-REGIONAL-L-UEMOA-mise-sur-l-interoperabilite-l-innovation-et-la-cybersecurite-pour-batir-des_a31883.html"
   },
   {
    "date": "2026-11-17",
@@ -1482,15 +1512,36 @@
     "detail": "Taux moyen à une semaine du 3 au 9 novembre 2026 selon la BCEAO (3,73 % en moyenne en septembre)",
     "source": "Bénin Web TV",
     "url": "https://beninwebtv.com/uemoa-bceao-6425-milliards-liquidites-banques-16-novembre-2026/"
+   },
+   {
+    "label": "Croissance de l'UEMOA (3e trimestre 2026)",
+    "valeur": "5,8 %",
+    "detail": "En rythme annuel, après 6 % au 2e trimestre ; prévision BCEAO de 6 % pour 2026",
+    "source": "Financial Afrik",
+    "url": "https://www.financialafrik.com/2026/12/02/bceao-le-comite-de-politique-monetaire-examine-les-perspectives-economiques-de-luemoa-pour-2026-2031/"
    }
   ],
   "actus": [
    {
-    "date": "2026-12-01",
-    "titre": "Bénin : objectif de 16 % de pression fiscale en 2029",
-    "resume": "Le cadrage budgétaire 2027-2029 prévoit des recettes fiscales passant de 14,5 % à 16 % du PIB et un déficit ramené à 2,8 % du PIB dès 2027.",
-    "source": "La Nation",
-    "url": "https://lanation.bj/economie/finances-publiques-a-lhorizon-2029-le-benin-vise-des-recettes-fiscales-a-16-du-pib"
+    "date": "2026-12-02",
+    "titre": "Niger : budget 2027 à 3 429 milliards FCFA (+15 %)",
+    "resume": "Adopté le 1er décembre en Conseil des ministres, contre 2 981 milliards FCFA pour le budget révisé 2026.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/niger-budget-2027-hausse-3429-milliards-fcfa/"
+   },
+   {
+    "date": "2026-12-02",
+    "titre": "UEMOA : croissance de 5,8 % au troisième trimestre, inflation à 1,5 %",
+    "resume": "Chiffres présentés au Comité de politique monétaire réuni à Dakar ; la BCEAO table sur 6 % de croissance en 2026.",
+    "source": "Financial Afrik",
+    "url": "https://www.financialafrik.com/2026/12/02/bceao-le-comite-de-politique-monetaire-examine-les-perspectives-economiques-de-luemoa-pour-2026-2031/"
+   },
+   {
+    "date": "2026-12-02",
+    "titre": "Bénin : seulement 8,14 % des crédits d'investissement communaux dépensés à mi-2026",
+    "resume": "14,8 milliards FCFA dépensés sur 182 milliards disponibles au premier semestre, avec 122 milliards de reports ; l'exécution se concentre traditionnellement en fin d'année.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/benin-execution-investissements-communaux-premier-semestre-2026/"
    },
    {
     "date": "2026-12-02",
@@ -1500,11 +1551,18 @@
     "url": "https://www.myjoyonline.com/ghana-reference-rate-plunges-to-8-77-boosting-prospects-for-cheaper-loans/"
    },
    {
-    "date": "2026-11-30",
-    "titre": "ECO : négociations encore ouvertes sur la gouvernance de la future monnaie de la CEDEAO",
-    "resume": "Le calendrier 2027-2030, le siège de la future banque centrale et le partage des infrastructures de paiement restent à trancher.",
+    "date": "2026-12-01",
+    "titre": "Burkina Faso : 290 milliards FCFA de recettes en novembre",
+    "resume": "Soit 10 milliards de plus que prévu ; prévisions 2026 relevées à 3 728,5 milliards FCFA.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/burkina-faso-recettes-publiques-novembre-2026/"
+   },
+   {
+    "date": "2026-12-01",
+    "titre": "Bénin : objectif de 16 % de pression fiscale en 2029",
+    "resume": "Le cadrage budgétaire 2027-2029 prévoit des recettes fiscales passant de 14,5 % à 16 % du PIB et un déficit ramené à 2,8 % du PIB dès 2027.",
     "source": "La Nation",
-    "url": "https://lanation.bj/economie/monnaie-eco-le-partage-du-pouvoir-au-coeur-des-negociations"
+    "url": "https://lanation.bj/economie/finances-publiques-a-lhorizon-2029-le-benin-vise-des-recettes-fiscales-a-16-du-pib"
    },
    {
     "date": "2026-12-01",
@@ -1540,6 +1598,13 @@
     "resume": "Les cinq États membres (dont le Bénin) cherchent à financer l'institution, dont le programme 2026 était équilibré à 7,7 milliards FCFA.",
     "source": "Bénin Web TV",
     "url": "https://beninwebtv.bj/conseil-entente-lome-cinq-etats-financement-2027/"
+   },
+   {
+    "date": "2026-11-30",
+    "titre": "ECO : négociations encore ouvertes sur la gouvernance de la future monnaie de la CEDEAO",
+    "resume": "Le calendrier 2027-2030, le siège de la future banque centrale et le partage des infrastructures de paiement restent à trancher.",
+    "source": "La Nation",
+    "url": "https://lanation.bj/economie/monnaie-eco-le-partage-du-pouvoir-au-coeur-des-negociations"
    },
    {
     "date": "2026-11-30",
@@ -1736,51 +1801,23 @@
     "resume": "L'euro est tombé vers 1,09 dollar et les marchés anticipent une hausse des taux de la Fed en décembre, ce qui renchérit pour la zone franc CFA les achats et dettes en dollars.",
     "source": "Business Recorder (Reuters)",
     "url": "https://www.brecorder.com/news/40450476/dollar-climbs-as-renewed-ai-euphoria-fuels-fed-hike-bets?v=1ZmX-utI1CTjbZ61Pc1COgJV"
-   },
-   {
-    "date": "2026-11-24",
-    "titre": "Nigeria : budget 2026 réduit de 3 147 milliards de nairas",
-    "resume": "Le président demande de ramener les dépenses à 65 176 milliards de nairas, avec une forte baisse de l'investissement et plus de moyens pour le service de la dette.",
-    "source": "Bénin Web TV",
-    "url": "https://beninwebtv.bj/nigeria-tinubu-reduction-budget-2026-3147-milliards-nairas/"
-   },
-   {
-    "date": "2026-11-24",
-    "titre": "Nigeria : taux directeur maintenu à 23 %",
-    "resume": "La banque centrale nigériane marque une pause après sa baisse de septembre ; réserves obligatoires inchangées à 45 % et inflation à 14,06 % en octobre, avec le risque des dépenses électorales de janvier 2027.",
-    "source": "Bénin Web TV",
-    "url": "https://beninwebtv.bj/nigeria-banque-centrale-maintient-taux-directeur-23-novembre-2026/"
-   },
-   {
-    "date": "2026-11-24",
-    "titre": "Or : les capacités de raffinage en Afrique de l'Ouest dépassent la production",
-    "resume": "Plus de 1 000 tonnes par an de capacités annoncées depuis 2024 (Ghana, Guinée, Mali, Burkina) pour environ 585 tonnes produites, selon Reuters.",
-    "source": "Bénin Web TV",
-    "url": "https://beninwebtv.bj/afrique-ouest-or-capacites-raffinage-production-miniere/"
-   },
-   {
-    "date": "2026-11-24",
-    "titre": "Douanes : Cotonou accueille les réunions financières de l'OMD pour l'Afrique de l'Ouest et du Centre",
-    "resume": "Examen des contributions et du budget régional 2027 jusqu'au 24 novembre, avant la 95e session de la Commission de politique générale de l'OMD du 1er au 3 décembre.",
-    "source": "Bénin Web TV",
-    "url": "https://beninwebtv.bj/benin-douanes-cotonou-budget-regional-2027-contributions-etats/"
    }
   ]
  },
  "groupe": [
-  {
-   "date": "2026-11-30",
-   "titre": "Ecobank Transnational : le vote sur la révocation d'administrateurs toujours en suspens",
-   "resume": "Après les trois départs du conseil annoncés le 24 novembre, la presse souligne que le différend de gouvernance continue et que le vote de révocation reporté en octobre n'a pas encore eu lieu.",
-   "source": "Financial Afrik ; Asaase Radio",
-   "url": "https://www.financialafrik.com/en/2026/11/30/ecobank-three-directors-leave-the-board-governance-battle-continues/"
-  },
   {
    "date": "2026-12-01",
    "titre": "Ecobank Togo élue meilleure banque de transactions du Togo aux Euromoney Awards 2026",
    "resume": "Récompense annoncée le 30 novembre : sur Omni Plus, les clients entreprises ont progressé de 163 % en 2025 et les transactions de 21 % ; le groupe reçoit aussi les prix de meilleure banque de transactions et de meilleure opération de gestion de trésorerie en Afrique.",
    "source": "Togo First",
    "url": "https://www.togofirst.com/fr/banque/0112-20817-ecobank-togo-sacree-meilleure-banque-de-transactions-aux-euromoney-awards-2026"
+  },
+  {
+   "date": "2026-11-30",
+   "titre": "Ecobank Transnational : le vote sur la révocation d'administrateurs toujours en suspens",
+   "resume": "Après les trois départs du conseil annoncés le 24 novembre, la presse souligne que le différend de gouvernance continue et que le vote de révocation reporté en octobre n'a pas encore eu lieu.",
+   "source": "Financial Afrik ; Asaase Radio",
+   "url": "https://www.financialafrik.com/en/2026/11/30/ecobank-three-directors-leave-the-board-governance-battle-continues/"
   },
   {
    "date": "2026-11-27",
@@ -2002,18 +2039,46 @@
  ],
  "tendances": [
   {
-   "date": "2026-11-30",
-   "titre": "Distributeurs automatiques partagés : OMOA Pay prépare le réseau Koriva",
-   "resume": "OMOA Groupe (11 pays) lance via OMOA Pay un réseau indépendant de distributeurs, ouvert aux banques, au mobile money et aux microfinances pour le retrait et le dépôt d'espèces ; pilote en Côte d'Ivoire fin du 1er trimestre 2027, puis extension dans l'UEMOA, le Bénin étant cité parmi les marchés visés.",
-   "implication": "Un réseau partagé pourrait réduire l'avantage d'un grand parc de distributeurs propres, mais aussi nous offrir des points de cash supplémentaires sans investissement.",
+   "date": "2026-12-02",
+   "titre": "Mobile money : MTN veut devenir un prêteur à part entière",
+   "resume": "MTN cherche des licences de crédit au Nigeria, au Ghana et au Rwanda après avoir facilité 4,2 milliards de dollars de prêts via MoMo en neuf mois.",
+   "implication": "Le principal opérateur de mobile money au Bénin renforce sa stratégie de crédit, ce qui menace à terme le crédit de petit montant des banques.",
    "pistes": [
-    "Chiffrer le coût complet d'un retrait sur nos propres distributeurs pour comparer avec un modèle mutualisé.",
-    "Prendre contact avec OMOA Pay pour connaître les conditions d'adhésion avant son arrivée au Bénin.",
-    "Étudier le dépôt d'espèces sur distributeur pour les commerçants, utile en zones mal couvertes par nos agences."
+    "Proposer à MTN MoMo Bénin un partenariat où la banque porte le risque de crédit et l'opérateur la distribution.",
+    "Lancer un micro-crédit 100 % digital adossé à l'historique de flux des clients ayant domicilié leur salaire.",
+    "Suivre les demandes d'agrément des opérateurs auprès de la BCEAO pour anticiper leur arrivée sur le crédit au Bénin."
    ],
-   "vigilance": "Vérifier la sécurité, la conformité et le partage des responsabilités en cas de fraude sur un réseau tiers.",
-   "source": "La Nation",
-   "url": "https://lanation.bj/economie/innovation-et-systeme-de-paiement-en-afrique-de-louest-omoa-groupe-veut-deployer-son-reseau-de-guichets-automatiques-koriva"
+   "vigilance": "Sans partenariat, la banque risque de perdre la relation de crédit avec la clientèle de masse au profit des opérateurs.",
+   "source": "Techpoint Africa",
+   "url": "https://techpoint.africa/insight/mtn-new-lending-business/"
+  },
+  {
+   "date": "2026-12-01",
+   "titre": "Nigeria : une carte de crédit liée à l'identité nationale",
+   "resume": "Le gouvernement prépare une carte de crédit adossée au numéro d'identité national, avec jusqu'à 50 prêteurs (banques, microfinances, fintechs), dans le prolongement du programme CREDICORP.",
+   "implication": "L'identité numérique devient un outil de crédit à la consommation, une évolution possible au Bénin où l'identification est déjà numérisée.",
+   "pistes": [
+    "Étudier un crédit à la consommation qui s'appuie sur la vérification d'identité numérique béninoise pour accélérer l'octroi.",
+    "Explorer avec les autorités un rôle de la banque dans d'éventuels programmes publics de crédit aux ménages.",
+    "Surveiller le taux de défaut de ce dispositif nigérian pour calibrer nos propres offres."
+   ],
+   "vigilance": "Un crédit trop facile à obtenir peut faire monter le surendettement et les impayés.",
+   "source": "Techpoint Africa",
+   "url": "https://techpoint.africa/news/national-id-credit-card/"
+  },
+  {
+   "date": "2026-12-01",
+   "titre": "Cartes : le régulateur britannique impose la transparence financière à Visa et Mastercard",
+   "resume": "Le Payment Systems Regulator britannique oblige pour la première fois les deux réseaux à publier chaque année des comptes détaillés sur leurs services au Royaume-Uni, faute de concurrence effective.",
+   "implication": "La pression mondiale sur les frais des réseaux de cartes peut, à terme, peser sur les commissions que nous payons et facturons.",
+   "pistes": [
+    "Analyser la part des frais de réseau dans le coût de notre activité cartes pour préparer les prochaines négociations.",
+    "Pousser les paiements via le GIM-UEMOA et le paiement instantané pour les usages domestiques, moins coûteux.",
+    "Surveiller toute évolution des barèmes Visa et Mastercard pour la zone UEMOA."
+   ],
+   "vigilance": "Une hausse compensatoire des frais par les réseaux dans les marchés moins régulés reste possible.",
+   "source": "PYMNTS",
+   "url": "https://pymnts.com/legal/bank-regulation/2026/uk-wants-more-financial-data-from-visa-and-mastercard"
   },
   {
    "date": "2026-12-01",
@@ -2028,6 +2093,20 @@
    "vigilance": "Ces cartes élargissent les possibilités de fraude interne si les contrôles de dépenses et la connaissance du client ne suivent pas.",
    "source": "TechAfrica News",
    "url": "https://techafricanews.com/2026/12/01/miden-and-visa-partner-to-expand-virtual-commercial-cards-for-african-businesses/"
+  },
+  {
+   "date": "2026-11-30",
+   "titre": "Distributeurs automatiques partagés : OMOA Pay prépare le réseau Koriva",
+   "resume": "OMOA Groupe (11 pays) lance via OMOA Pay un réseau indépendant de distributeurs, ouvert aux banques, au mobile money et aux microfinances pour le retrait et le dépôt d'espèces ; pilote en Côte d'Ivoire fin du 1er trimestre 2027, puis extension dans l'UEMOA, le Bénin étant cité parmi les marchés visés.",
+   "implication": "Un réseau partagé pourrait réduire l'avantage d'un grand parc de distributeurs propres, mais aussi nous offrir des points de cash supplémentaires sans investissement.",
+   "pistes": [
+    "Chiffrer le coût complet d'un retrait sur nos propres distributeurs pour comparer avec un modèle mutualisé.",
+    "Prendre contact avec OMOA Pay pour connaître les conditions d'adhésion avant son arrivée au Bénin.",
+    "Étudier le dépôt d'espèces sur distributeur pour les commerçants, utile en zones mal couvertes par nos agences."
+   ],
+   "vigilance": "Vérifier la sécurité, la conformité et le partage des responsabilités en cas de fraude sur un réseau tiers.",
+   "source": "La Nation",
+   "url": "https://lanation.bj/economie/innovation-et-systeme-de-paiement-en-afrique-de-louest-omoa-groupe-veut-deployer-son-reseau-de-guichets-automatiques-koriva"
   },
   {
    "date": "2026-11-30",
@@ -2518,48 +2597,6 @@
    "vigilance": "Dans l'UEMOA, les cryptoactifs et stablecoins n'ont pas de cadre autorisé : tout usage par des clients doit être surveillé au titre de la lutte anti-blanchiment.",
    "source": "The Block",
    "url": "https://www.theblock.co/news/business/2026-11-18-visa-direct-extend-stablecoin-prefunding-cross-border-payouts-asia-pacific-443457"
-  },
-  {
-   "date": "2026-11-18",
-   "titre": "Agents d'IA et API de paiement : les banques centrales serrent la vis",
-   "resume": "La banque centrale du Nigeria met en garde contre les droits trop larges donnés aux agents d'IA, et celle de l'Inde impose des contrôles renforcés sur les interfaces de virement (limites de débit, listes blanches, vérification du bénéficiaire, alerte sous six heures).",
-   "implication": "Avec PI-SPI, l'ouverture des comptes aux fintechs et l'usage croissant de l'IA, la BCEAO devrait à son tour durcir ses exigences sur la sécurité de nos API et de nos outils automatisés.",
-   "pistes": [
-    "Faire l'inventaire des API exposées (PI-SPI, agrégateurs comme FedaPay ou KkiaPay, partenaires) et des limites de débit appliquées à chacune.",
-    "Mettre en place la vérification du nom du bénéficiaire avant validation des virements instantanés pour réduire les fraudes par usurpation.",
-    "Définir une règle interne sur les droits accordés aux outils d'IA (lecture seule par défaut, validation humaine pour les opérations)."
-   ],
-   "vigilance": "Une API mal protégée peut permettre des virements frauduleux en rafale en quelques minutes, sans possibilité de retour avec le paiement instantané.",
-   "source": "BusinessDay ; Business Standard",
-   "url": "https://businessday.ng/news/article/ai-agents-pose-new-risks-to-nigerian-banks-cbn-warns/"
-  },
-  {
-   "date": "2026-11-18",
-   "titre": "Les régulateurs passent à l'IA « agentique » contre la criminalité financière",
-   "resume": "L'autorité monétaire de Hong Kong teste des agents d'IA capables de croiser opérations sur la blockchain et transactions bancaires des clients pour repérer le blanchiment, alors que 84 % des fonds illicites de 2025 ont transité en stablecoins.",
-   "implication": "Les attentes de la BCEAO et de la CENTIF en matière de détection automatisée des flux suspects, y compris ceux liés aux cryptoactifs, devraient monter, notre dispositif de lutte anti-blanchiment devra suivre.",
-   "pistes": [
-    "Recenser les flux de nos clients vers des plateformes de cryptoactifs connues (cartes, virements) pour bâtir des règles d'alerte dédiées.",
-    "Tester avec le groupe un outil d'IA d'aide à l'analyse des alertes de conformité pour réduire les faux positifs.",
-    "Former l'équipe conformité aux typologies de blanchiment via stablecoins présentées dans le plan national 2026-2030."
-   ],
-   "vigilance": "Un outil d'IA mal paramétré peut multiplier les faux positifs ou laisser passer des schémas nouveaux : la décision finale doit rester humaine et traçable.",
-   "source": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-11-18-hong-kong-agentic-ai-crypto-crime-442959"
-  },
-  {
-   "date": "2026-11-17",
-   "titre": "Fraude aux paiements : l'IA et les prestataires tiers en première ligne",
-   "resume": "Selon le rapport semestriel de Visa (janvier-juin 2026), les tentatives automatisées de deviner des numéros de cartes ont augmenté de 35 % et les incidents chez des prestataires tiers de 62 % ; ces derniers sont liés à 56 % des données de paiement volées.",
-   "implication": "Nos cartes et nos canaux digitaux sont exposés via nos sous-traitants (processeurs, agrégateurs, centres d'appel) autant que via nos propres systèmes.",
-   "pistes": [
-    "Recenser les prestataires qui manipulent des données cartes et exiger d'eux des tests de sécurité réguliers",
-    "Activer des règles anti-« devinette » de numéros (blocage des rafales de petites transactions) sur le e-commerce",
-    "Lancer une campagne client sur les faux appels et SMS avant les fêtes de fin d'année"
-   ],
-   "vigilance": "Une fuite chez un prestataire peut toucher nos clients sans faille chez nous : prévoir les clauses de responsabilité et un plan de réémission rapide des cartes.",
-   "source": "Visa (communiqué)",
-   "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22981.html"
   }
  ],
  "marche": {
@@ -2922,34 +2959,62 @@
   "lecture": "Sur la liste PI-SPI du 31 juillet 2026, onze établissements béninois sont autorisés, dont NSIA Banque et MTN ; la BIIC et Société Générale Bénin n'y figurent pas. Selon la presse, la seule API PI-SPI Business approuvée au Bénin est celle d'Ecobank. En dehors d'UBA, aucune communication publique d'une banque béninoise sur le paiement par téléphone ou un crédit 100 % numérique : deux terrains encore peu occupés."
  },
  "bourse": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "titres": [
    {
     "nom": "BIIC",
     "code": "BICB",
-    "cours": "7 055",
-    "detail": "+0,07 % sur la séance du 30 novembre (7 050 FCFA le 27 novembre) ; bénéfice de 21,2 milliards FCFA sur neuf mois (+64 %).",
+    "cours": "7 555",
+    "detail": "+7,09 % sur la séance du 1er décembre (7 055 FCFA le 30 novembre), parmi les cinq plus fortes hausses ; bénéfice de 21,2 milliards FCFA sur neuf mois (+64 %).",
     "url": "https://www.brvm.org/en/cours-actions/officiel"
    },
    {
     "nom": "Bank of Africa Bénin",
     "code": "BOAB",
-    "cours": "8 170",
-    "detail": "+0,25 % sur la séance du 30 novembre (8 150 FCFA le 27 novembre) ; résultat net d'environ 15 milliards FCFA sur neuf mois.",
+    "cours": "8 400",
+    "detail": "+2,8 % sur la séance du 1er décembre (8 170 FCFA le 30 novembre) ; résultat net d'environ 15 milliards FCFA sur neuf mois.",
     "url": "https://www.brvm.org/en/cours-actions/officiel"
    },
    {
     "nom": "Ecobank Transnational (groupe)",
     "code": "ETIT",
     "cours": "50",
-    "detail": "Stable sur la séance du 30 novembre ; bénéfice avant impôt sur neuf mois de 737 millions de dollars (+12 %).",
+    "detail": "Stable sur la séance du 1er décembre ; bénéfice avant impôt sur neuf mois de 737 millions de dollars (+12 %).",
     "url": "https://www.brvm.org/en/cours-actions/officiel"
    }
   ],
-  "source": "BRVM, séance du 30 novembre 2026 (cours officiels) ; Le Jecos (BRVM Composite 456,03 points, +0,59 %)",
+  "source": "BRVM, séance du 1er décembre 2026 ; Le Jecos (BIIC, BRVM Composite 468,75 points, +2,79 %) ; Sika Finance (clôture BOAB) ; brvm.org (cours de référence ETIT)",
   "url": "https://www.brvm.org/en/cours-actions/officiel"
  },
  "opportunites": [
+  {
+   "date": "2026-12-02",
+   "titre": "Foncier : 16 250 titres fonciers bloqués vont être accélérés",
+   "resume": "Le gouvernement a pris des mesures pour débloquer 16 250 dossiers en attente à l'Agence nationale du domaine et du foncier (ANDF) et crée un comité de supervision du cadastre national.",
+   "implication": "Davantage de titres fonciers délivrés, c'est davantage de garanties hypothécaires solides pour le crédit immobilier et le crédit aux PME.",
+   "pistes": [
+    "Préparer une offre de crédit immobilier ou de prêt adossé à un titre foncier fraîchement délivré, communiquée dès la sortie des titres.",
+    "Approcher l'ANDF et les notaires pour fluidifier l'inscription des hypothèques au profit de la banque.",
+    "Revoir les dossiers de crédit refusés faute de titre définitif pour les relancer une fois le titre obtenu."
+   ],
+   "vigilance": "Les délais réels de délivrance et la qualité des titres restent à vérifier avant d'assouplir nos critères de garantie.",
+   "source": "La Nouvelle Tribune",
+   "url": "https://lanouvelletribune.info/2026/12/conseil-des-ministres-du-2-decembre-2026-de-grandes-decisions-pour-les-ame-et-le-foncier-une-vague-de-nominations/"
+  },
+  {
+   "date": "2026-12-01",
+   "titre": "Budget 2027 : 923 milliards FCFA à lever sur le marché intérieur",
+   "resume": "Pour financer 1 545 milliards FCFA de crédits d'investissement (+17,8 %), l'État prévoit 923 milliards FCFA de financement intérieur contre 749 milliards en 2026.",
+   "implication": "Les émissions de titres publics béninois devraient augmenter en 2027, ce qui ouvre des volumes de souscription et de placement pour la banque et ses clients.",
+   "pistes": [
+    "Préparer notre plan de souscription 2027 aux bons et obligations du Trésor béninois, en tenant compte de notre liquidité.",
+    "Proposer aux clients institutionnels et particuliers aisés un service de placement en titres publics béninois.",
+    "Se positionner tôt comme partenaire des entreprises qui remporteront les marchés d'investissement (cautions, préfinancement)."
+   ],
+   "vigilance": "Une forte demande de l'État sur le marché local peut renchérir le coût des ressources et limiter le crédit au secteur privé.",
+   "source": "Bénin Web TV",
+   "url": "https://beninwebtv.bj/benin-budget-2027-financement-hausse-investissements-publics/"
+  },
   {
    "date": "2026-12-01",
    "titre": "Budget 2027 : 594 milliards FCFA d'investissements pour le cadre de vie et les transports",
@@ -3481,34 +3546,6 @@
    "vigilance": "Ce n'est qu'un pilote : la fermeture de la frontière avec le Niger et les changements de politique nigériane peuvent freiner l'effet attendu.",
    "source": "PRNigeria",
    "url": "https://prnigeria.com/2026/11/12/nigeria-benin-cameroon-pilot/"
-  },
-  {
-   "date": "2026-11-12",
-   "titre": "BAD et AFD : un nouveau cadre de cofinancement jusqu'en 2031",
-   "resume": "La Banque africaine de développement et l'Agence française de développement ont renouvelé le 10 novembre leur accord de cofinancement ; l'énergie pèse près de la moitié des projets communs depuis 2021, et l'AFD promet 1 milliard d'euros à Mission 300.",
-   "implication": "Des projets d'énergie et d'infrastructures cofinancés au Bénin pourraient chercher des banques locales pour les comptes, les garanties, les paiements aux sous-traitants et le préfinancement.",
-   "pistes": [
-    "Recenser les projets béninois financés par la BAD ou l'AFD et proposer nos services de compte projet et de paiement des fournisseurs.",
-    "Proposer des cautions et des avances sur marchés aux entreprises béninoises qui remportent des lots de ces projets.",
-    "Étudier des lignes de refinancement ou de garantie de la BAD et de l'AFD pour nos crédits aux PME de l'énergie solaire."
-   ],
-   "vigilance": "Les procédures des bailleurs sont longues et les décaissements souvent décalés : ne pas engager de préfinancement sans calendrier ferme.",
-   "source": "La Nouvelle Tribune",
-   "url": "https://lanouvelletribune.info/2026/11/afrique-la-bad-et-la-france-scellent-un-accord-de-cinq-ans-pour-cofinancer-des-projets/"
-  },
-  {
-   "date": "2026-11-12",
-   "titre": "Pétrole de Sèmè : un nouveau secteur à accompagner",
-   "resume": "Le Bénin a exporté environ 330 000 barils du champ de Sèmè, relancé en 2026 par Akrake Petroleum après près de 30 ans d'arrêt ; le champ produit environ 3 000 barils par jour et la cargaison part vers Rotterdam.",
-   "implication": "La reprise de la production crée des flux en devises et une chaîne de sous-traitants locaux (logistique, maintenance, services portuaires) qui auront besoin de comptes, de cautions et de financements.",
-   "pistes": [
-    "Recenser les sous-traitants béninois d'Akrake et du terminal pétrolier pour leur proposer comptes, cautions de marché et avances sur contrats.",
-    "Étudier avec le groupe une offre de financement du commerce (lettres de crédit, couverture de change) adaptée aux ventes de brut et aux achats d'équipements.",
-    "Suivre la part de recettes revenant à l'État pour anticiper son effet sur les finances publiques et le marché des titres d'État."
-   ],
-   "vigilance": "La production reste modeste et dépend des prix du pétrole et de la performance technique d'un champ ancien : les engagements doivent rester proportionnés.",
-   "source": "gCaptain (dépêche Bloomberg)",
-   "url": "https://gcaptain.com/benin-ships-first-crude-cargo-for-decades-from-revived-oil-field/"
   }
  ],
  "historique": {
@@ -3702,6 +3739,12 @@
     "date": "2026-11-30",
     "BICB": 7055,
     "BOAB": 8170,
+    "ETIT": 50
+   },
+   {
+    "date": "2026-12-01",
+    "BICB": 7555,
+    "BOAB": 8400,
     "ETIT": 50
    }
   ]
@@ -4373,12 +4416,18 @@
   "pression fiscale": "Part de la richesse produite dans un pays (PIB) prélevée sous forme d'impôts et de taxes.",
   "Ghana Reference Rate (GRR)": "Taux de référence publié chaque mois par les banques ghanéennes, sur lequel elles fixent le taux de leurs nouveaux crédits.",
   "BEI": "Banque européenne d'investissement : banque de l'Union européenne qui prête pour des projets d'infrastructures, y compris en Afrique.",
-  "CEDEAO": "Communauté économique des États de l'Afrique de l'Ouest : 12 pays dont le Bénin et le Nigeria, qui prépare la monnaie commune ECO."
+  "CEDEAO": "Communauté économique des États de l'Afrique de l'Ouest : 12 pays dont le Bénin et le Nigeria, qui prépare la monnaie commune ECO.",
+  "GIABA": "Groupe intergouvernemental d'action contre le blanchiment d'argent en Afrique de l'Ouest : il évalue les pays de la CEDEAO sur leur dispositif anti-blanchiment.",
+  "Sanctions financières ciblées": "Gel immédiat des fonds et interdiction de transactions visant des personnes ou entités inscrites sur des listes officielles (terrorisme, prolifération).",
+  "Titre foncier": "Document officiel qui prouve de façon définitive la propriété d'un terrain ; il permet de l'hypothéquer pour garantir un crédit.",
+  "ANDF": "Agence nationale du domaine et du foncier du Bénin : elle gère le cadastre et délivre les titres de propriété foncière.",
+  "ASIN": "Agence des systèmes d'information et du numérique du Bénin : elle pilote les projets numériques de l'État.",
+  "PSR": "Payment Systems Regulator : autorité britannique qui régule les systèmes de paiement, dont les réseaux de cartes."
  },
  "journal": [
   {
    "date": "2026-12-02",
-   "synthese": "La journée s'ouvre sur la décision de taux attendue ce soir du Comité de politique monétaire de la BCEAO, alors que la banque centrale reste le premier prêteur des banques (6 425 milliards FCFA proposés cette semaine) ; au Bénin, les débats budgétaires montrent un État qui vise 16 % de pression fiscale en 2029 et un budget 2027 très tourné vers l'investissement, et un projet de distributeurs automatiques partagés (Koriva) annonce une concurrence nouvelle sur le cash.",
+   "synthese": "La journée est suspendue à la décision de taux de la BCEAO, dont le comité se réunit à Dakar sur fond d'inflation remontée à 1,5 % ; au Bénin, le Conseil des ministres débloque 16 250 dossiers fonciers et révise la loi anti-blanchiment, tandis que le budget 2027 s'appuiera davantage sur l'emprunt intérieur et que la BRVM a bondi de 2,79 % mardi.",
    "articles": [
     {
      "theme": "Bénin",
@@ -4483,6 +4532,126 @@
      "resume": "Le naira a perdu 4 nairas le 30 novembre et le volume interbancaire est tombé à 52,5 millions de dollars ; le marché parallèle cote 1 456 nairas.",
      "source": "Nairametrics",
      "url": "https://nairametrics.com/2026/12/01/naira-snaps-two-day-rally-slips-to-n1380-as-interbank-turnover-halves-to-52-5-million/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-02",
+     "titre": "Conseil des ministres : 16 250 dossiers fonciers à débloquer et loi anti-blanchiment révisée",
+     "resume": "Le gouvernement accélère la délivrance de titres fonciers bloqués à l'Agence nationale du domaine et du foncier, crée un comité de supervision du cadastre et transmet au Parlement une révision de la loi de 2024 sur le blanchiment et le financement du terrorisme ; il nomme aussi plusieurs responsables au ministère des Finances (dette, ressources extérieures).",
+     "source": "La Nouvelle Tribune",
+     "url": "https://lanouvelletribune.info/2026/12/conseil-des-ministres-du-2-decembre-2026-de-grandes-decisions-pour-les-ame-et-le-foncier-une-vague-de-nominations/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-01",
+     "titre": "Budget 2027 : l'État financera surtout sur le marché intérieur la hausse de ses investissements",
+     "resume": "Les crédits d'investissement passent à 1 545 milliards FCFA (+17,8 %) ; le financement intérieur grimpe à 923 milliards FCFA contre 749 milliards en 2026, les emprunts extérieurs à 576 milliards. Vote prévu le 8 décembre.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/benin-budget-2027-financement-hausse-investissements-publics/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-02",
+     "titre": "Communes : à peine 8 % des crédits d'investissement dépensés au premier semestre",
+     "resume": "Les communes n'ont exécuté que 14,8 milliards FCFA sur 182 milliards disponibles à mi-2026, selon le Trésor ; en 2025, près de 70 % des décaissements avaient eu lieu au dernier trimestre.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/benin-execution-investissements-communaux-premier-semestre-2026/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-02",
+     "titre": "Bpifrance prête 3,54 milliards FCFA au Bénin pour un laboratoire d'analyses ADN",
+     "resume": "Signée le 1er décembre en marge du forum Bénin-France, la convention couvre 90 % du projet PRIAM (6 millions d'euros), prévu pour 30 000 analyses par an.",
+     "source": "La Nouvelle Tribune",
+     "url": "https://lanouvelletribune.info/2026/12/laboratoire-adn-le-benin-obtient-354-milliards-fcfa-de-bpifrance-pour-son-projet/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-02",
+     "titre": "Code du numérique : l'ASIN lance sa relecture, un livre blanc attendu",
+     "resume": "Une centaine d'acteurs ont été consultés depuis août par l'Agence des systèmes d'information et du numérique ; le texte, bientôt vieux de dix ans, doit être adapté (données, IA, services en ligne).",
+     "source": "Matin Libre",
+     "url": "https://matinlibre.com/2026/12/02/code-du-numerique-une-relecture-simpose-face-a-lacceleration-des-mutations-technologiques/"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-01",
+     "titre": "BRVM : forte hausse de 2,79 %, la BIIC gagne 7,09 % à 7 555 FCFA",
+     "resume": "L'indice composite a atteint 468,75 points mardi, porté par Coris Bank Burkina (+7,5 %) ; la BIIC figure parmi les cinq plus fortes hausses de la séance.",
+     "source": "Le Jecos",
+     "url": "https://www.lejecos.com/BRVM-Le-titre-Coris-Bank-International-realise-la-meilleure-performance-du-marche-des-actions-pour-la-seconde-journee_a31943.html"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-02",
+     "titre": "BCEAO : le Comité de politique monétaire se réunit avec une croissance de 5,8 % et une inflation de 1,5 %",
+     "resume": "La 4e réunion de l'année s'est ouverte à Dakar ; la BCEAO table sur 6 % de croissance en 2026 dans l'UEMOA, l'inflation étant remontée à 1,5 % au troisième trimestre contre 0,4 % au deuxième.",
+     "source": "Financial Afrik",
+     "url": "https://www.financialafrik.com/2026/12/02/bceao-le-comite-de-politique-monetaire-examine-les-perspectives-economiques-de-luemoa-pour-2026-2031/"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-02",
+     "titre": "Ghana : un mois aux banques pour rendre agences et applications accessibles aux handicapés",
+     "resume": "La Banque du Ghana exige la mise en conformité d'ici au 31 décembre 2026, avec au moins une agence pleinement accessible par zone et une amende minimale de 24 000 cedis.",
+     "source": "GhanaWeb",
+     "url": "https://www.ghanaweb.com/GhanaHomePage/business/BoG-gives-banks-one-month-to-meet-disability-inclusion-rules-2064060"
+    },
+    {
+     "theme": "Banques et concurrents",
+     "date": "2026-12-02",
+     "titre": "MTN veut faire de MoMo un vrai prêteur",
+     "resume": "Le groupe cherche des licences de crédit au Nigeria, au Ghana et au Rwanda ; MoMo a déjà facilité 4,2 milliards de dollars de prêts en neuf mois et compte 70 millions d'utilisateurs actifs.",
+     "source": "Techpoint Africa",
+     "url": "https://techpoint.africa/insight/mtn-new-lending-business/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-02",
+     "titre": "Niger : budget 2027 en hausse de 15 %, à 3 429 milliards FCFA",
+     "resume": "Adopté en Conseil des ministres le 1er décembre, il dépasse de 449 milliards FCFA le budget révisé de 2026.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/niger-budget-2027-hausse-3429-milliards-fcfa/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-01",
+     "titre": "Burkina Faso : 290 milliards FCFA de recettes en novembre, au-dessus de l'objectif",
+     "resume": "Les régies dépassent de 10 milliards FCFA la prévision mensuelle ; l'avant-projet de budget 2027 vise 4 220 milliards FCFA de recettes.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/burkina-faso-recettes-publiques-novembre-2026/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-02",
+     "titre": "Nigeria : les banques ont placé 109 000 milliards de nairas auprès de la banque centrale en novembre",
+     "resume": "Signe d'un excès de liquidité, ces dépôts reculent de 10,9 % sur un mois mais restent deux fois plus élevés qu'en janvier ; le taux directeur reste à 23 %.",
+     "source": "ThisDay",
+     "url": "https://www.thisdaylive.com/2026/12/02/amid-excess-liquidity-banks-deposited-n109tn-with-cbn-in-november/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-01",
+     "titre": "Nigeria : une carte de crédit liée à l'identité nationale, avec jusqu'à 50 prêteurs",
+     "resume": "Le ministre des Finances a annoncé le projet le 30 novembre ; le programme public de crédit à la consommation CREDICORP compte déjà 351 000 bénéficiaires.",
+     "source": "Techpoint Africa",
+     "url": "https://techpoint.africa/news/national-id-credit-card/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-01",
+     "titre": "Nigeria : après 3,4 milliards de dollars de recapitalisation, les banques prêtent surtout à l'État",
+     "resume": "Les 33 banques ont levé 4 650 milliards de nairas de fonds propres, mais l'exposition à l'État atteint 40 % de leurs actifs et le crédit au privé recule légèrement.",
+     "source": "Parrot Nigeria (The Africa Report)",
+     "url": "https://parrotnigeria.com/2026/12/01/after-a-3-4bn-recapitalisation-where-is-nigerias-bank-capital-actually-going/"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-12-01",
+     "titre": "Royaume-Uni : Visa et Mastercard devront publier des comptes détaillés sur leurs activités",
+     "resume": "Le régulateur des paiements (PSR), qui juge la concurrence insuffisante, impose pour la première fois un reporting financier annuel aux deux réseaux de cartes.",
+     "source": "PYMNTS",
+     "url": "https://pymnts.com/legal/bank-regulation/2026/uk-wants-more-financial-data-from-visa-and-mastercard"
     }
    ]
   },
