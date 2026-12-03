@@ -1,22 +1,22 @@
 {
- "derniereMaj": "2026-12-02T12:14:33Z",
+ "derniereMaj": "2026-12-03T05:14:01Z",
  "brief": {
   "periode": "Semaine du 30 novembre 2026",
-  "titre": "Taux directeur de la BCEAO le 2 décembre, Coris en Bourse et nouvelles obligations en ligne au 1er décembre",
+  "titre": "BCEAO : taux maintenu à 3 %, Coris en Bourse et nouvelles obligations en ligne au 1er décembre",
   "intro": "Les cinq informations publiques qui comptent le plus pour la banque au Bénin cette semaine, classées par importance.",
   "points": [
    {
-    "titre": "La BCEAO fixe son taux directeur le 2 décembre",
-    "texte": "Le Comité de politique monétaire de la BCEAO tient à Dakar le 2 décembre sa dernière réunion de l'année ; le taux directeur est à 3 % depuis mars 2026. La décision intervient après dix séances de baisse de la Bourse régionale et un fort recours des États au marché des titres publics.",
-    "implication": "Toute variation du taux change immédiatement notre coût de refinancement et la marge de nos crédits et dépôts à terme.",
+    "titre": "La BCEAO maintient son taux directeur à 3 %",
+    "texte": "Le 2 décembre à Dakar, le Comité de politique monétaire de la BCEAO a laissé inchangés le taux directeur (3 %), le guichet de prêt marginal (5 %) et les réserves obligatoires (3 %). Il relève toutefois une inflation remontée à 1,5 % au troisième trimestre et se dit prêt à agir si elle accélère.",
+    "implication": "Notre coût de refinancement reste stable pour finir l'année, mais une baisse des taux en 2027 devient moins probable.",
     "pistes": [
-     "Préparer deux grilles de taux (statu quo et hausse de 0,25 point) prêtes à appliquer dès le 3 décembre.",
-     "Contacter les grandes entreprises clientes avant la décision pour leur proposer de fixer le taux de leurs crédits en cours de négociation.",
-     "Ajuster la stratégie de souscription aux titres publics UMOA-Titres selon la décision."
+     "Annoncer aux entreprises clientes la stabilité de nos grilles de crédit et relancer les demandes de financement d'investissement en attente.",
+     "Proposer des crédits à taux fixe sur trois à cinq ans tant que le refinancement reste à 3 %.",
+     "Revoir la stratégie de souscription aux titres publics UMOA-Titres dans l'hypothèse d'un statu quo prolongé."
     ],
-    "vigilance": "Un communiqué qui insisterait sur l'inflation pourrait annoncer un resserrement en 2027 même en cas de statu quo.",
-    "source": "Leral (annonce BCEAO)",
-    "url": "https://www.leral.net/La-BCEAO-annonce-une-reunion-ordinaire-de-son-Comite-de-Politique-Monetaire_a411483.html"
+    "vigilance": "La flambée du maïs et des transports au Bénin pourrait pousser la BCEAO à resserrer en 2027.",
+    "source": "Financial Afrik",
+    "url": "https://www.financialafrik.com/2026/12/02/uemoa-la-bceao-maintient-ses-taux-directeurs-a-3-et-5/"
    },
    {
     "titre": "Coris Bank : l'offre ivoirienne bouclée en 2 h 30, la béninoise suit le 7 décembre",
@@ -216,16 +216,16 @@
   },
   {
    "date": "2026-12-02",
-   "titre": "Réunion du Comité de politique monétaire de la BCEAO à Dakar (taux directeur)",
-   "detail": "Le Comité de politique monétaire (CPM) de la BCEAO, l'instance qui fixe le taux directeur des huit pays de l'UEMOA, se réunit à Dakar le 2 décembre 2026, dernière réunion de l'année. Le taux est à 3 % depuis mars 2026, mais l'inflation est remontée (1,9 % au Bénin en septembre) et la BAD signale 11,4 % en moyenne en Afrique de l'Ouest. Exemple : un relèvement de 0,25 point renchérirait le refinancement d'une banque béninoise auprès de la BCEAO dès le guichet suivant.",
-   "pourquoi": "Le taux directeur détermine notre coût de refinancement et les taux de nos crédits et dépôts.",
+   "titre": "Comité de politique monétaire de la BCEAO à Dakar : taux directeur maintenu à 3 %",
+   "detail": "Le Comité de politique monétaire (CPM) de la BCEAO, qui fixe le taux directeur des huit pays de l'UEMOA, s'est réuni à Dakar le 2 décembre 2026 pour sa dernière séance de l'année. Il a maintenu le taux directeur à 3 %, le guichet de prêt marginal à 5 % et les réserves obligatoires à 3 %, malgré une inflation remontée à 1,5 % au troisième trimestre. Exemple : une banque béninoise continue d'emprunter à la BCEAO au même coût qu'avant la réunion.",
+   "pourquoi": "Notre coût de refinancement ne bouge pas, mais le ton vigilant sur l'inflation éloigne une baisse des taux à court terme.",
    "preparer": [
-    "Préparer deux scénarios chiffrés (statu quo, hausse de 0,25 point) pour nos taux de crédit et de dépôts à terme.",
-    "Suivre d'ici là le taux interbancaire et les résultats des adjudications de la BCEAO comme signaux avancés.",
-    "Prévoir un message clients prêt à diffuser le 3 décembre selon la décision."
+    "Confirmer aux entreprises clientes la stabilité de nos grilles de crédit pour le début de 2027.",
+    "Suivre l'inflation mensuelle de l'INStaD (maïs, transports) comme signal d'un éventuel resserrement en 2027.",
+    "Relever la date de la première réunion du CPM de 2027 dès sa publication."
    ],
-   "source": "Leral (annonce BCEAO)",
-   "url": "https://www.leral.net/La-BCEAO-annonce-une-reunion-ordinaire-de-son-Comite-de-Politique-Monetaire_a411483.html"
+   "source": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/02/uemoa-la-bceao-maintient-ses-taux-directeurs-a-3-et-5/"
   },
   {
    "date": "2026-12-03",
@@ -849,6 +849,21 @@
  "reglementation": [
   {
    "date": "2026-12-02",
+   "organisme": "BCEAO (Comité de politique monétaire)",
+   "titre": "Taux directeur maintenu à 3 %, guichet de prêt marginal à 5 % et réserves obligatoires à 3 %",
+   "resume": "Pour sa dernière réunion de 2026, le Comité de politique monétaire n'a rien changé à ses taux, en vigueur depuis le 16 mars 2026 ; il note une inflation remontée à 1,5 % au troisième trimestre (0,4 % au deuxième), une croissance de 5,8 % et des crédits à l'économie en hausse de 5,8 % à fin septembre, et se dit prêt à agir si les prix accéléraient.",
+   "implication": "Notre coût de refinancement auprès de la BCEAO reste inchangé jusqu'à la prochaine réunion de 2027, mais le ton plus vigilant sur l'inflation rend moins probable une baisse des taux à court terme.",
+   "pistes": [
+    "Garder nos grilles de crédit actuelles et l'annoncer aux entreprises clientes, en mettant en avant la stabilité du coût du financement pour leurs budgets 2027.",
+    "Proposer en décembre des crédits d'investissement à taux fixe sur trois à cinq ans, tant que le refinancement reste à 3 %.",
+    "Ajuster la duration de notre portefeuille de titres publics en vue d'un statu quo prolongé plutôt que d'une baisse de taux."
+   ],
+   "vigilance": "Si l'inflation continue de monter (maïs et transports en forte hausse au Bénin), la BCEAO pourrait resserrer en 2027 et renchérir nos ressources.",
+   "source": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/02/uemoa-la-bceao-maintient-ses-taux-directeurs-a-3-et-5/"
+  },
+  {
+   "date": "2026-12-02",
    "organisme": "Gouvernement du Bénin (Conseil des ministres)",
    "titre": "Anti-blanchiment : révision de la loi de 2024 et mise en conformité des sanctions financières ciblées",
    "resume": "Le Conseil des ministres a transmis à l'Assemblée un projet modifiant la loi n°2024-01 sur la lutte contre le blanchiment et le financement du terrorisme, précisé le rôle du Comité national de coordination et aligné le décret sur le gel des avoirs sur les exigences du GIABA.",
@@ -1404,9 +1419,9 @@
    {
     "label": "Taux directeur BCEAO",
     "valeur": "3,00 %",
-    "detail": "Maintenu le 9 septembre 2026",
+    "detail": "Maintenu le 2 décembre 2026 (inchangé depuis le 16 mars 2026) ; guichet de prêt marginal 5 %, réserves obligatoires 3 %",
     "source": "Financial Afrik",
-    "url": "https://www.financialafrik.com/2026/09/09/uemoa-la-bceao-maintient-ses-taux-directeurs-linflation-attendue-a-1-en-2026/"
+    "url": "https://www.financialafrik.com/2026/12/02/uemoa-la-bceao-maintient-ses-taux-directeurs-a-3-et-5/"
    },
    {
     "label": "Inflation au Bénin en 2025",
@@ -1451,11 +1466,11 @@
     "url": "https://beninwebtv.com/en/in-benin-the-2027-budget-proposal-jumps-by-14-7-to-4757-billion-fcfa/"
    },
    {
-    "label": "Inflation dans l'UEMOA",
-    "valeur": "1,9 %",
-    "detail": "En septembre 2026, après 1,3 % en août (BCEAO)",
-    "source": "PressAfrik",
-    "url": "https://www.pressafrik.com/%E2%80%8BInflation-a-19-et-petrole-a-487-la-pression-des-cours-mondiaux-s-intensifie-dans-l-UEMOA_a314339.html"
+    "label": "Inflation dans l'UEMOA (3e trimestre 2026)",
+    "valeur": "1,5 %",
+    "detail": "Moyenne du trimestre, après 0,4 % au 2e trimestre ; 1,1 % attendu en moyenne sur 2026 (BCEAO, 2 décembre 2026)",
+    "source": "Financial Afrik",
+    "url": "https://www.financialafrik.com/2026/12/02/uemoa-la-bceao-maintient-ses-taux-directeurs-a-3-et-5/"
    },
    {
     "label": "Inclusion financière UEMOA",
@@ -1519,9 +1534,51 @@
     "detail": "En rythme annuel, après 6 % au 2e trimestre ; prévision BCEAO de 6 % pour 2026",
     "source": "Financial Afrik",
     "url": "https://www.financialafrik.com/2026/12/02/bceao-le-comite-de-politique-monetaire-examine-les-perspectives-economiques-de-luemoa-pour-2026-2031/"
+   },
+   {
+    "label": "Solvabilité des banques de l'UEMOA",
+    "valeur": "≈ 15 %",
+    "detail": "Ratio cité par le gouverneur de la BCEAO le 2 décembre 2026, pour un minimum exigé de 11,5 %",
+    "source": "Dakaractu",
+    "url": "https://www.dakaractu.com/Solvabilite-des-banques-L-UEMOA-affiche-un-ratio-de-15--bien-au-dessus-des-115-requis_a278797.html"
+   },
+   {
+    "label": "Crédits à l'économie dans l'UEMOA",
+    "valeur": "+5,8 %",
+    "detail": "Sur un an à fin septembre 2026 (BCEAO, Comité de politique monétaire du 2 décembre)",
+    "source": "Lejecos",
+    "url": "https://www.lejecos.com/Comite-de-Politique-Monetaire-La-Bceao-maintient-ses-taux-directeurs-inchanges_a31956.html"
    }
   ],
   "actus": [
+   {
+    "date": "2026-12-02",
+    "titre": "BCEAO : taux directeur maintenu à 3 %, inflation à 1,5 % au troisième trimestre",
+    "resume": "Croissance de 5,8 % au troisième trimestre et 6 % attendus pour 2026 ; la banque centrale se dit prête à agir si l'inflation accélère.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.com/uemoa-bceao-taux-directeur-3-pour-cent-inflation-decembre-2026/"
+   },
+   {
+    "date": "2026-12-02",
+    "titre": "Bénin : le maïs grimpe de 36,7 % en une semaine à Cotonou",
+    "resume": "242 FCFA le kilo contre 177 ; hausses aussi pour l'oignon, les huiles et le gaz domestique, vendu au-dessus du prix réglementé (INStaD, 16-22 novembre).",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/benin-prix-mais-hausse-36-7-pourcent-instad-16-22-novembre-2026/"
+   },
+   {
+    "date": "2026-12-02",
+    "titre": "Togo : nouvelle loi sur la microfinance en cours de vulgarisation",
+    "resume": "4,8 millions de bénéficiaires, 517 milliards FCFA de dépôts, portefeuille dégradé à 6,7 % pour une norme de 3 % ; douze mois pour se conformer.",
+    "source": "Togo First",
+    "url": "https://www.togofirst.com/fr/finance/0212-20842-togo-avec-4-8-millions-de-beneficiaires-la-microfinance-se-prepare-a-un-encadrement-renforce"
+   },
+   {
+    "date": "2026-12-02",
+    "titre": "Nigeria : 850 milliards de nairas de bons du Trésor proposés",
+    "resume": "Offre relevée face à 796 milliards d'échéances en décembre ; taux directeur de la banque centrale à 23 %.",
+    "source": "Nigeria Housing Market",
+    "url": "https://www.nigeriahousingmarket.com/news/cbn-raises-treasury-bill-offer-to-n850-billion-december-2026"
+   },
    {
     "date": "2026-12-02",
     "titre": "Niger : budget 2027 à 3 429 milliards FCFA (+15 %)",
@@ -1773,38 +1830,17 @@
     "resume": "Elle centralisera consignations, comptes dormants et fonds non réclamés pour financer logement social, santé, énergie et PME ; la Caisse des dépôts du Bénin sert de référence avec 1 062 milliards FCFA de bilan en 2024.",
     "source": "Togo First",
     "url": "https://www.togofirst.com/fr/gouvernance-economique/2511-20758-togo-la-future-caisse-des-depots-franchit-une-premiere-etape-au-parlement"
-   },
-   {
-    "date": "2026-11-25",
-    "titre": "Nigeria : jusqu'à 1 million de dollars en espèces pour les bureaux de change",
-    "resume": "La banque centrale relève le plafond de vente de dollars en billets par les banques aux bureaux de change, auparavant limité à 37 500 dollars par semaine en espèces.",
-    "source": "Nairametrics",
-    "url": "https://nairametrics.com/2026/11/25/cbn-authorises-banks-to-sell-up-to-1-million-in-cash-to-bdcs/"
-   },
-   {
-    "date": "2026-11-24",
-    "titre": "Côte d'Ivoire : la BERD ouvre son bureau résident à Abidjan",
-    "resume": "Inauguré le 23 novembre, ce bureau confirme l'installation de la BERD en Afrique de l'Ouest après son entrée au Bénin et en Côte d'Ivoire.",
-    "source": "Koaci",
-    "url": "https://www.koaci.com/article/2026/11/24/cote-divoire/economie/cote-divoire-la-banque-europeenne-pour-la-reconstruction-et-le-developpement-berd-ouvre-son-bureau-resident-a-abidjan_202981.html"
-   },
-   {
-    "date": "2026-11-24",
-    "titre": "Pétrole : le Brent passe sous 90 dollars",
-    "resume": "Le baril est tombé vers 89 dollars, au plus bas de trois mois, sur fond de négociations entre les États-Unis et l'Iran, mais des analystes jugent le risque de rebond élevé.",
-    "source": "Kotak Neo",
-    "url": "https://www.kotakneo.com/news/commodities/oil-price-today-24-november-2026-brent-falls-below-90-us-iran-talks-supply-risks/"
-   },
-   {
-    "date": "2026-11-24",
-    "titre": "Dollar fort, euro au plus bas depuis 18 mois",
-    "resume": "L'euro est tombé vers 1,09 dollar et les marchés anticipent une hausse des taux de la Fed en décembre, ce qui renchérit pour la zone franc CFA les achats et dettes en dollars.",
-    "source": "Business Recorder (Reuters)",
-    "url": "https://www.brecorder.com/news/40450476/dollar-climbs-as-renewed-ai-euphoria-fuels-fed-hike-bets?v=1ZmX-utI1CTjbZ61Pc1COgJV"
    }
   ]
  },
  "groupe": [
+  {
+   "date": "2026-12-02",
+   "titre": "Ecobank Cameroun inaugure une agence modernisée à Limbe pour ses 25 ans",
+   "resume": "La filiale met l'accent sur le financement des entrepreneurs, des jeunes, des femmes et de l'agriculture dans le Sud-Ouest du pays.",
+   "source": "Pan African Visions",
+   "url": "https://panafricanvisions.com/2026/12/banking-on-limbes-future-ecobank-makes-a-renewed-bet-on-cameroons-south-west/"
+  },
   {
    "date": "2026-12-01",
    "titre": "Ecobank Togo élue meilleure banque de transactions du Togo aux Euromoney Awards 2026",
@@ -2038,6 +2074,20 @@
   }
  ],
  "tendances": [
+  {
+   "date": "2026-12-02",
+   "titre": "Stablecoins : les régulateurs américains hésitent sur qui paiera en cas de faillite",
+   "resume": "Le président de la FDIC refuse que le fonds de garantie des dépôts couvre la liquidation d'un émetteur de stablecoins non assuré, tandis que les grandes banques demandent à la Fed d'alléger les exigences en fonds propres sur ces actifs, avant l'entrée en vigueur de la loi GENIUS en janvier 2027.",
+   "implication": "Les stablecoins en dollars s'installent dans le système bancaire américain, ce qui peut accélérer leur usage pour les paiements et les transferts vers l'Afrique, hors du circuit bancaire classique.",
+   "pistes": [
+    "Suivre la part des transferts reçus par nos clients qui passent par des stablecoins pour mesurer la concurrence sur les rapatriements de fonds.",
+    "Étudier avec le groupe un partenariat avec un émetteur régulé, dans le cadre autorisé par la BCEAO, pour proposer des règlements en dollars plus rapides aux importateurs.",
+    "Renforcer la vigilance anti-blanchiment sur les flux liés aux plateformes de cryptoactifs."
+   ],
+   "vigilance": "La BCEAO n'autorise pas l'usage des stablecoins comme moyen de paiement dans l'UEMOA : toute initiative doit rester dans le cadre réglementaire.",
+   "source": "The Block ; Crypto Briefing",
+   "url": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003"
+  },
   {
    "date": "2026-12-02",
    "titre": "Mobile money : MTN veut devenir un prêteur à part entière",
@@ -2583,20 +2633,6 @@
    "vigilance": "Les revendications des pirates ne sont pas toujours vérifiées : réagir sur des faits confirmés et éviter de relayer des alertes non fondées auprès des clients.",
    "source": "TechRadar",
    "url": "https://techradar.com/pro/security/visa-confirms-apparent-cyberattack-hackers-also-claim-hit-on-jpmorgan"
-  },
-  {
-   "date": "2026-11-18",
-   "titre": "Stablecoins : Visa en fait un outil de trésorerie pour les virements internationaux",
-   "resume": "Visa Direct étend à l'Asie-Pacifique le préfinancement des paiements transfrontaliers en stablecoins, déjà commercialisé aux États-Unis, ce qui permet aux prestataires d'alimenter leurs comptes 24h/24 sans attendre l'ouverture des banques.",
-   "implication": "Les acteurs de transfert d'argent et les fintechs qui servent la diaspora béninoise pourraient, à terme, régler leurs flux sans passer par les correspondants bancaires classiques, ce qui menace une partie de nos commissions sur les rapatriements.",
-   "pistes": [
-    "Cartographier nos flux de rapatriement (Europe, Nigeria, Asie) et leurs coûts pour mesurer l'exposition à ces nouveaux circuits.",
-    "Étudier avec le groupe et les sociétés de transfert partenaires une offre de crédit en compte instantané au Bénin, y compris le week-end, via PI-SPI.",
-    "Suivre la position de la BCEAO sur les stablecoins avant toute expérimentation, puisqu'ils restent exclus de son bac à sable."
-   ],
-   "vigilance": "Dans l'UEMOA, les cryptoactifs et stablecoins n'ont pas de cadre autorisé : tout usage par des clients doit être surveillé au titre de la lutte anti-blanchiment.",
-   "source": "The Block",
-   "url": "https://www.theblock.co/news/business/2026-11-18-visa-direct-extend-stablecoin-prefunding-cross-border-payouts-asia-pacific-443457"
   }
  ],
  "marche": {
@@ -2959,34 +2995,62 @@
   "lecture": "Sur la liste PI-SPI du 31 juillet 2026, onze établissements béninois sont autorisés, dont NSIA Banque et MTN ; la BIIC et Société Générale Bénin n'y figurent pas. Selon la presse, la seule API PI-SPI Business approuvée au Bénin est celle d'Ecobank. En dehors d'UBA, aucune communication publique d'une banque béninoise sur le paiement par téléphone ou un crédit 100 % numérique : deux terrains encore peu occupés."
  },
  "bourse": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "titres": [
    {
     "nom": "BIIC",
     "code": "BICB",
-    "cours": "7 555",
-    "detail": "+7,09 % sur la séance du 1er décembre (7 055 FCFA le 30 novembre), parmi les cinq plus fortes hausses ; bénéfice de 21,2 milliards FCFA sur neuf mois (+64 %).",
-    "url": "https://www.brvm.org/en/cours-actions/officiel"
+    "cours": "7 600",
+    "detail": "+0,6 % sur la séance du 2 décembre (7 555 FCFA le 1er décembre), après +7,09 % la veille ; bénéfice de 21,2 milliards FCFA sur neuf mois (+64 %).",
+    "url": "https://www.sikafinance.com/marches/cotation_BICB.bj"
    },
    {
     "nom": "Bank of Africa Bénin",
     "code": "BOAB",
-    "cours": "8 400",
-    "detail": "+2,8 % sur la séance du 1er décembre (8 170 FCFA le 30 novembre) ; résultat net d'environ 15 milliards FCFA sur neuf mois.",
-    "url": "https://www.brvm.org/en/cours-actions/officiel"
+    "cours": "8 255",
+    "detail": "−1,73 % sur la séance du 2 décembre (8 400 FCFA le 1er décembre), parmi les cinq plus fortes baisses ; résultat net d'environ 15 milliards FCFA sur neuf mois.",
+    "url": "https://www.sikafinance.com/marches/cotation_BOAB.bj"
    },
    {
     "nom": "Ecobank Transnational (groupe)",
     "code": "ETIT",
     "cours": "50",
-    "detail": "Stable sur la séance du 1er décembre ; bénéfice avant impôt sur neuf mois de 737 millions de dollars (+12 %).",
-    "url": "https://www.brvm.org/en/cours-actions/officiel"
+    "detail": "Stable sur la séance du 2 décembre (803 385 titres échangés) ; bénéfice avant impôt sur neuf mois de 737 millions de dollars (+12 %).",
+    "url": "https://www.richbourse.com/common/mouvements/index/ETIT"
    }
   ],
-  "source": "BRVM, séance du 1er décembre 2026 ; Le Jecos (BIIC, BRVM Composite 468,75 points, +2,79 %) ; Sika Finance (clôture BOAB) ; brvm.org (cours de référence ETIT)",
-  "url": "https://www.brvm.org/en/cours-actions/officiel"
+  "source": "BRVM, séance du 2 décembre 2026 ; Le Jecos (BRVM Composite 480,43 points, +2,49 %) ; Sika Finance (BICB, BOAB) ; Richbourse (ETIT)",
+  "url": "https://www.lejecos.com/BRVM-La-capitalisation-du-marche-des-actions-augmente-de-pres-de-957-milliards-FCFA-en-l-espace-de-deux-journees-de_a31949.html"
  },
  "opportunites": [
+  {
+   "date": "2026-12-02",
+   "titre": "Finance verte : 14,5 milliards de dollars de besoins climatiques à financer d'ici 2035",
+   "resume": "La première Semaine de l'investissement vert, à Cotonou du 1er au 3 décembre avec le Luxembourg et l'institut GGGI, a présenté les besoins de la nouvelle contribution climatique du Bénin (CDN 2026-2035) et quatre outils de financement : finance mixte, obligations vertes, partenariats public-privé et crédits carbone.",
+   "implication": "Une série de projets (énergie solaire, efficacité énergétique, agriculture résiliente, transport) va chercher des banques pour les cofinancements et les crédits relais.",
+   "pistes": [
+    "Recenser les porteurs de projets présentés à la Semaine de l'investissement vert et leur proposer un crédit relais en attendant les fonds des bailleurs.",
+    "Étudier une ligne de crédit verte avec la BOAD, la BAD ou la SFI pour financer les PME qui s'équipent en solaire.",
+    "Préparer une offre de prêt « équipement solaire » pour les commerçants et les ménages, remboursable par mobile money."
+   ],
+   "vigilance": "9 des 14,5 milliards de dollars dépendent de ressources extérieures additionnelles encore incertaines ; il faut vérifier le financement acquis avant de s'engager.",
+   "source": "Bénin Web TV",
+   "url": "https://beninwebtv.bj/benin-financement-climatique-quatre-leviers-investissements-prives/"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "GDIZ : la zone industrielle ouvre ses achats et sa sous-traitance aux PME béninoises",
+   "resume": "Aux ADPME Business Days (18-20 novembre), la zone industrielle de Glo-Djigbé a présenté ses besoins en fournitures, services et sous-traitance pour y associer davantage d'entreprises locales.",
+   "implication": "Les PME qui décrochent des contrats avec la GDIZ auront besoin de préfinancement de commandes, de cautions et d'affacturage.",
+   "pistes": [
+    "Proposer aux fournisseurs retenus par la GDIZ un financement de bons de commande et l'escompte de leurs factures.",
+    "Organiser avec l'ADPME une matinée « financer vos contrats GDIZ » pour présenter nos cautions de marché et avances sur factures.",
+    "Offrir aux industriels de la zone un service de paiement groupé de leurs fournisseurs via notre plateforme de gestion de trésorerie."
+   ],
+   "vigilance": "Les délais de paiement des grands donneurs d'ordre peuvent fragiliser la trésorerie des PME : s'assurer de la qualité de la créance avant de l'escompter.",
+   "source": "Banouto",
+   "url": "https://www.banouto.bj/economie/article/20261202-adpme-business-days-2026-la-gdiz-presente-des-opportunites-d-affaires-pour-les-entreprises-beninoises"
+  },
   {
    "date": "2026-12-02",
    "titre": "Foncier : 16 250 titres fonciers bloqués vont être accélérés",
@@ -3518,34 +3582,6 @@
    "vigilance": "Le chantier n'en est qu'à la préparation : aucun calendrier ni texte n'est encore publié.",
    "source": "Bénin Web TV",
    "url": "https://beninwebtv.bj/commerce-exterieur-le-comite-national-de-facilitation-des-echanges-lance-sa-premiere-session-ordinaire-de-2026-a-cotonou/"
-  },
-  {
-   "date": "2026-11-13",
-   "titre": "Campagne soja 2026-2027 : des achats à financer, à prix libres",
-   "resume": "La campagne de commercialisation du soja a été lancée le 13 novembre à N'Dali avec l'interprofession ; les prix sont libres et le ministère du Commerce a rappelé l'interdiction des droits d'approvisionnement exclusifs.",
-   "implication": "Des prix libres et l'ouverture à tous les acheteurs multiplient les commerçants et exportateurs qui ont besoin de crédit de campagne et de paiements rapides vers les producteurs.",
-   "pistes": [
-    "Proposer des crédits de campagne courts aux acheteurs et exportateurs de soja, garantis par les stocks ou les contrats d'export.",
-    "Offrir aux acheteurs le paiement des producteurs par mobile money ou PI-SPI depuis leur compte Ecobank, pour limiter le transport d'espèces.",
-    "Approcher les transformateurs de soja de la GDIZ pour leurs besoins de préfinancement et de change."
-   ],
-   "vigilance": "Des prix libres peuvent fluctuer fortement et fragiliser les acheteurs endettés si les cours d'export baissent.",
-   "source": "Bénin Web TV",
-   "url": "https://beninwebtv.bj/benin-lancement-officiel-a-ndali-de-la-campagne-de-commercialisation-du-soja-2026-2027-sous-le-signe-de-la-liberalisation-des-prix/"
-  },
-  {
-   "date": "2026-11-12",
-   "titre": "Douane numérique commune Nigeria-Bénin-Cameroun : un pilote lancé",
-   "resume": "Les douanes nigérianes testent avec le Bénin et le Cameroun un système où le commerçant dépose une seule déclaration, reprise automatiquement par le pays de destination, avec traduction anglais-français par IA.",
-   "implication": "Un passage de frontière plus rapide à Sèmè-Kraké peut relancer le commerce formel Bénin-Nigeria et donc les besoins de financement, de garanties et de paiements transfrontaliers de nos clients importateurs.",
-   "pistes": [
-    "Proposer aux transitaires et importateurs du corridor Cotonou-Lagos une offre groupée (crédit documentaire, caution en douane, paiement en naira via le réseau Ecobank Nigeria).",
-    "Approcher les commerçants informels qui basculent vers le circuit déclaré avec un compte et un paiement mobile simplifiés.",
-    "Suivre le forum douanier prévu le 8 décembre pour repérer les premiers opérateurs inscrits au pilote."
-   ],
-   "vigilance": "Ce n'est qu'un pilote : la fermeture de la frontière avec le Niger et les changements de politique nigériane peuvent freiner l'effet attendu.",
-   "source": "PRNigeria",
-   "url": "https://prnigeria.com/2026/11/12/nigeria-benin-cameroon-pilot/"
   }
  ],
  "historique": {
@@ -3745,6 +3781,12 @@
     "date": "2026-12-01",
     "BICB": 7555,
     "BOAB": 8400,
+    "ETIT": 50
+   },
+   {
+    "date": "2026-12-02",
+    "BICB": 7600,
+    "BOAB": 8255,
     "ETIT": 50
    }
   ]
@@ -4422,9 +4464,136 @@
   "Titre foncier": "Document officiel qui prouve de façon définitive la propriété d'un terrain ; il permet de l'hypothéquer pour garantir un crédit.",
   "ANDF": "Agence nationale du domaine et du foncier du Bénin : elle gère le cadastre et délivre les titres de propriété foncière.",
   "ASIN": "Agence des systèmes d'information et du numérique du Bénin : elle pilote les projets numériques de l'État.",
-  "PSR": "Payment Systems Regulator : autorité britannique qui régule les systèmes de paiement, dont les réseaux de cartes."
+  "PSR": "Payment Systems Regulator : autorité britannique qui régule les systèmes de paiement, dont les réseaux de cartes.",
+  "Guichet de prêt marginal": "Guichet de la BCEAO où une banque peut emprunter au jour le jour, à un taux plus élevé que le taux directeur (5 % aujourd'hui), pour couvrir un besoin urgent de liquidité.",
+  "Réserves obligatoires": "Part des dépôts (3 % dans l'UEMOA) que chaque banque doit laisser en compte à la BCEAO, sans rémunération ; la relever réduit l'argent disponible pour prêter.",
+  "Ratio de solvabilité": "Rapport entre les fonds propres d'une banque et ses risques pondérés ; il mesure sa capacité à absorber des pertes (minimum 11,5 % dans l'UMOA).",
+  "CDN": "Contribution déterminée au niveau national : plan climat qu'un pays présente dans le cadre de l'Accord de Paris, avec ses objectifs et ses besoins de financement.",
+  "Finance mixte": "Montage qui combine de l'argent public ou de bailleurs (prêts bonifiés, garanties) avec des capitaux privés pour rendre finançable un projet trop risqué pour le seul secteur privé.",
+  "PPP": "Partenariat public-privé : contrat par lequel une entreprise privée finance, construit ou exploite un équipement public en échange de paiements de l'État ou des usagers.",
+  "GDIZ": "Zone industrielle de Glo-Djigbé, à environ 45 km de Cotonou, où des usines transforment sur place le coton, le cajou ou le soja avant exportation.",
+  "ADPME": "Agence de développement des petites et moyennes entreprises du Bénin, qui accompagne les PME et organise des rencontres d'affaires.",
+  "Centre de développement de l'OCDE": "Plateforme de l'OCDE ouverte aux pays non membres, consacrée aux politiques de développement et à l'échange d'analyses économiques."
  },
  "journal": [
+  {
+   "date": "2026-12-03",
+   "synthese": "La BCEAO a laissé son taux directeur à 3 % malgré une inflation remontée à 1,5 %, et la Bourse régionale poursuit son rebond (+2,49 %) ; au Bénin, la Semaine de l'investissement vert chiffre à 14,5 milliards de dollars les besoins climatiques, tandis que le prix du maïs flambe à Cotonou.",
+   "articles": [
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-02",
+     "titre": "La BCEAO laisse son taux directeur à 3 % pour finir l'année",
+     "resume": "Le Comité de politique monétaire, réuni à Dakar, maintient le taux directeur à 3 %, le guichet de prêt marginal à 5 % et les réserves obligatoires à 3 % ; l'inflation de l'UEMOA est remontée à 1,5 % au troisième trimestre, la croissance attendue reste à 6 % en 2026.",
+     "source": "Financial Afrik",
+     "url": "https://www.financialafrik.com/2026/12/02/uemoa-la-bceao-maintient-ses-taux-directeurs-a-3-et-5/"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-02",
+     "titre": "Banques de l'UEMOA : un ratio de solvabilité d'environ 15 %, au-dessus des 11,5 % exigés",
+     "resume": "Le gouverneur de la BCEAO juge les banques de la zone bien capitalisées, tout en appelant à la vigilance sur la gestion du risque de crédit.",
+     "source": "Dakaractu",
+     "url": "https://www.dakaractu.com/Solvabilite-des-banques-L-UEMOA-affiche-un-ratio-de-15--bien-au-dessus-des-115-requis_a278797.html"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-02",
+     "titre": "BRVM : nouvelle hausse de 2,49 %, Bank of Africa Bénin recule de 1,73 %",
+     "resume": "L'indice composite atteint 480,43 points et la capitalisation des actions a gagné près de 957 milliards FCFA en deux séances ; BOA Bénin termine à 8 255 FCFA, parmi les plus fortes baisses.",
+     "source": "Le Jecos",
+     "url": "https://www.lejecos.com/BRVM-La-capitalisation-du-marche-des-actions-augmente-de-pres-de-957-milliards-FCFA-en-l-espace-de-deux-journees-de_a31949.html"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-02",
+     "titre": "Finance verte : le Bénin chiffre à 14,5 milliards de dollars ses besoins climatiques sur dix ans",
+     "resume": "La première Semaine de l'investissement vert (1er-3 décembre à Cotonou) met en relation porteurs de projets et financeurs autour de quatre instruments : finance mixte, obligations vertes, partenariats public-privé et carbone.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/benin-financement-climatique-quatre-leviers-investissements-prives/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-02",
+     "titre": "Le prix du maïs bondit de 36,7 % en une semaine à Cotonou",
+     "resume": "Selon les relevés de l'INStaD du 16 au 22 novembre, le kilo de maïs séché est passé de 177 à 242 FCFA à Cotonou, avec des hausses de 15 à 27 % dans les autres grandes villes.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/benin-prix-mais-hausse-36-7-pourcent-instad-16-22-novembre-2026/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-02",
+     "titre": "Le Bénin rejoint le Centre de développement de l'OCDE",
+     "resume": "Le Conseil des ministres a approuvé cette adhésion, qui donne accès aux réseaux et outils d'analyse de l'OCDE sur l'investissement en Afrique, sans faire du Bénin un membre de l'OCDE elle-même.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/diplomatie-economiquele-benin-approuve-son-adhesion-a-locde/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-02",
+     "titre": "Tourisme : un projet de loi pour attirer l'investissement privé envoyé au Parlement",
+     "resume": "Adopté en Conseil des ministres le 2 décembre avec les mesures foncières et anti-blanchiment, le texte vise à encourager les investisseurs privés dans le secteur touristique.",
+     "source": "Banouto",
+     "url": "https://www.banouto.bj/politique/article/20261202-conseil-des-ministres-au-benin-les-grandes-decisions-du-mercredi-2-decembre-2026"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-02",
+     "titre": "La zone industrielle de Glo-Djigbé ouvre ses achats aux PME béninoises",
+     "resume": "Lors des ADPME Business Days, la GDIZ a présenté ses besoins en fournitures, services et sous-traitance pour faire travailler davantage d'entreprises locales.",
+     "source": "Banouto",
+     "url": "https://www.banouto.bj/economie/article/20261202-adpme-business-days-2026-la-gdiz-presente-des-opportunites-d-affaires-pour-les-entreprises-beninoises"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-02",
+     "titre": "Togo : la microfinance (4,8 millions de clients) se prépare à une loi plus stricte",
+     "resume": "Le secteur gère 517 milliards FCFA de dépôts et 335 milliards de crédits, avec un portefeuille dégradé à 6,7 % ; les institutions auront douze mois pour se conformer à la nouvelle loi.",
+     "source": "Togo First",
+     "url": "https://www.togofirst.com/fr/finance/0212-20842-togo-avec-4-8-millions-de-beneficiaires-la-microfinance-se-prepare-a-un-encadrement-renforce"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-02",
+     "titre": "Nigeria : la banque centrale relève à 850 milliards de nairas son offre de bons du Trésor",
+     "resume": "L'adjudication du 2 décembre dépasse les 796 milliards d'échéances du mois, alors que le taux directeur reste à 23 %.",
+     "source": "Nigeria Housing Market",
+     "url": "https://www.nigeriahousingmarket.com/news/cbn-raises-treasury-bill-offer-to-n850-billion-december-2026"
+    },
+    {
+     "theme": "Ecobank",
+     "date": "2026-12-03",
+     "titre": "Cameroun : Ecobank inaugure une agence modernisée à Limbe pour ses 25 ans dans le pays",
+     "resume": "L'agence, inaugurée le 2 décembre, doit appuyer les entrepreneurs, les jeunes, les femmes et l'agriculture dans la région du Sud-Ouest.",
+     "source": "Pan African Visions",
+     "url": "https://panafricanvisions.com/2026/12/banking-on-limbes-future-ecobank-makes-a-renewed-bet-on-cameroons-south-west/"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-12-02",
+     "titre": "États-Unis : le régulateur des dépôts refuse de payer la faillite d'une banque émettrice de stablecoins",
+     "resume": "Le président de la FDIC demande au Congrès de préciser qui financerait la liquidation d'un émetteur de stablecoins non assuré, avant l'entrée en vigueur de la loi GENIUS en janvier 2027.",
+     "source": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-12-01",
+     "titre": "Les grandes banques américaines demandent à la Fed d'alléger les règles sur les stablecoins",
+     "resume": "Le lobby Bank Policy Institute veut que les stablecoins conformes soient moins pénalisés en fonds propres et acceptés comme garantie.",
+     "source": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/banks-urge-fed-ease-stablecoin-rules/"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-12-02",
+     "titre": "Décès de Warren Buffett à 96 ans",
+     "resume": "L'investisseur, qui a bâti Berkshire Hathaway (plus de 1 000 milliards de dollars de valeur), est mort le 1er décembre ; Greg Abel dirige le groupe depuis fin 2025.",
+     "source": "Sika Finance",
+     "url": "https://www.sikafinance.com/marches/decede-a-96-ans-warren-buffett-loracle-domaha-laisse-un-heritage-de-plus-de-60-ans-de-discipline-boursiere_66074"
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "synthese": "La journée est suspendue à la décision de taux de la BCEAO, dont le comité se réunit à Dakar sur fond d'inflation remontée à 1,5 % ; au Bénin, le Conseil des ministres débloque 16 250 dossiers fonciers et révise la loi anti-blanchiment, tandis que le budget 2027 s'appuiera davantage sur l'emprunt intérieur et que la BRVM a bondi de 2,79 % mardi.",
