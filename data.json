@@ -1,5 +1,5 @@
 {
- "derniereMaj": "2026-12-03T05:14:01Z",
+ "derniereMaj": "2026-12-03T12:12:30Z",
  "brief": {
   "periode": "Semaine du 30 novembre 2026",
   "titre": "BCEAO : taux maintenu à 3 %, Coris en Bourse et nouvelles obligations en ligne au 1er décembre",
@@ -849,6 +849,36 @@
  "reglementation": [
   {
    "date": "2026-12-02",
+   "organisme": "BCEAO / Commission bancaire",
+   "titre": "Microfinances : raccordement au paiement instantané PI-SPI exigé d'ici le 30 juin 2027",
+   "resume": "Lors de sa rencontre annuelle avec les dirigeants des grandes microfinances (plus de 280 participants), le gouverneur de la BCEAO les a invitées à s'approprier la plateforme PI-SPI ; depuis le 2 novembre 2026, les transferts de monnaie électronique entre particuliers d'opérateurs différents passent déjà par elle.",
+   "implication": "Les microfinances béninoises pourront bientôt recevoir et envoyer des virements instantanés vers nos comptes, ce qui en fait à la fois des concurrentes plus équipées et des partenaires potentiels.",
+   "pistes": [
+    "Proposer aux grandes microfinances du Bénin un service de banque de règlement ou d'accompagnement technique pour leur raccordement à PI-SPI.",
+    "Préparer une offre de collecte des remboursements de microcrédits par virement instantané vers nos comptes, pour leurs clients salariés.",
+    "Identifier les clients de microfinance qui grandissent (commerçants, PME) et leur proposer un passage vers nos offres PME."
+   ],
+   "vigilance": "Une fois raccordées, les microfinances pourront capter plus facilement l'épargne des ménages modestes, notamment en zone rurale où nous sommes moins présents.",
+   "source": "Koaci",
+   "url": "https://www.koaci.com/article/2026/12/02/cote-divoire/economie/cote-divoire-microfinances-le-gouverneur-de-la-bceao-invite-les-acteurs-a-sapproprier-la-plateforme-interoperable-du-systeme-de-paiement-instantane-pi-spi_203246.html"
+  },
+  {
+   "date": "2026-12-02",
+   "organisme": "Banque centrale du Nigeria (CBN)",
+   "titre": "Nigeria : nouveau régime en trois catégories pour les cambistes non bancaires",
+   "resume": "Les opérateurs de change non bancaires devront détenir 20 milliards de nairas (catégorie 2) ou 10 milliards (catégorie 3) de capital, avec des seuils de transferts reçus pour les sociétés de transfert ; les agréments actuels expirent le 28 février 2027, ce qui ouvre la vente officielle de devises à de grandes fintechs comme OPay et Moniepoint.",
+   "implication": "Le marché des devises du principal partenaire commercial du Bénin se professionnalise, ce qui peut rendre plus transparents les règlements naira-FCFA de nos clients importateurs.",
+   "pistes": [
+    "Suivre la liste des opérateurs agréés pour orienter nos clients commerçants vers des circuits de change officiels et traçables.",
+    "Étudier avec le réseau du groupe au Nigeria une offre de paiement fournisseurs en nairas pour les importateurs béninois.",
+    "Sensibiliser nos clients frontaliers (Sèmè, Kraké) aux risques des circuits informels de change."
+   ],
+   "vigilance": "Une période de transition jusqu'à fin février 2027 peut provoquer des tensions sur le naira et désorganiser les paiements transfrontaliers informels.",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/03/cbn-introduces-three-tier-fx-dealer-system-sets-n20-billion-capital-requirement/"
+  },
+  {
+   "date": "2026-12-02",
    "organisme": "BCEAO (Comité de politique monétaire)",
    "titre": "Taux directeur maintenu à 3 %, guichet de prêt marginal à 5 % et réserves obligatoires à 3 %",
    "resume": "Pour sa dernière réunion de 2026, le Comité de politique monétaire n'a rien changé à ses taux, en vigueur depuis le 16 mars 2026 ; il note une inflation remontée à 1,5 % au troisième trimestre (0,4 % au deuxième), une croissance de 5,8 % et des crédits à l'économie en hausse de 5,8 % à fin septembre, et se dit prêt à agir si les prix accéléraient.",
@@ -1548,9 +1578,44 @@
     "detail": "Sur un an à fin septembre 2026 (BCEAO, Comité de politique monétaire du 2 décembre)",
     "source": "Lejecos",
     "url": "https://www.lejecos.com/Comite-de-Politique-Monetaire-La-Bceao-maintient-ses-taux-directeurs-inchanges_a31956.html"
+   },
+   {
+    "label": "Déficit commercial du Bénin (3e trimestre 2026)",
+    "valeur": "414 Md FCFA",
+    "detail": "Contre 354 Md au 2e trimestre ; exportations 161 Md, importations 575 Md, couverture 28 % (INStaD)",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/benin-deficit-commercial-414-milliards-troisieme-trimestre-2026/"
    }
   ],
   "actus": [
+   {
+    "date": "2026-12-03",
+    "titre": "Bénin : déficit commercial de 414 milliards FCFA au troisième trimestre",
+    "resume": "Exportations en recul à 161 milliards FCFA et importations à 575 milliards ; taux de couverture de 28 % (INStaD).",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/benin-deficit-commercial-414-milliards-troisieme-trimestre-2026/"
+   },
+   {
+    "date": "2026-12-03",
+    "titre": "Sénégal : comité de créanciers co-présidé par la Chine et la France",
+    "resume": "Étape nécessaire avant un nouveau programme du FMI d'environ 2,2 milliards de dollars.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/senegal-dette-comite-creanciers-chine-france-fmi/"
+   },
+   {
+    "date": "2026-12-03",
+    "titre": "Sahel : Niger 7,4 %, Burkina 6,3 %, Mali 5,6 % de croissance en 2025",
+    "resume": "Selon la BAD, la croissance reste forte mais les dépenses de sécurité pèsent sur les budgets.",
+    "source": "PressAfrik",
+    "url": "https://www.pressafrik.com/%E2%80%8BEconomies-de-l-AES-des-perspectives-au-vert-malgre-les-defis-securitaires-et-energetiques_a315486.html"
+   },
+   {
+    "date": "2026-12-02",
+    "titre": "Côte d'Ivoire : 96,4 milliards FCFA levés sur le marché des titres publics",
+    "resume": "Rendements moyens de 4,01 % à un an et de 7,17 % à sept ans.",
+    "source": "Le Jecos",
+    "url": "https://www.lejecos.com/La-Cote-d-Ivoire-encaisse-96389-milliards-de-FCFA-au-niveau-du-marche-financier-de-l-UEMOA_a31945.html"
+   },
    {
     "date": "2026-12-02",
     "titre": "BCEAO : taux directeur maintenu à 3 %, inflation à 1,5 % au troisième trimestre",
@@ -1802,34 +1867,6 @@
     "resume": "Le 25 novembre, la Santé (174,8 milliards FCFA) et la Décentralisation (62,9 milliards, dont 32,7 milliards d'investissement) ont présenté leurs budgets en commission, avant le vote en plénière prévu le 8 décembre.",
     "source": "Bénin Web TV",
     "url": "https://beninwebtv.bj/loi-de-finances-exercise-2027-17482-milliards-de-fcfa-pour-le-ministere-de-la-sante/"
-   },
-   {
-    "date": "2026-11-26",
-    "titre": "Nigeria : le naira à 1 392 pour un dollar, réserves à 54 milliards de dollars",
-    "resume": "Le naira s'est légèrement apprécié le 25 novembre après l'autorisation donnée aux banques de vendre jusqu'à 1 million de dollars en espèces par semaine aux bureaux de change.",
-    "source": "BusinessDay",
-    "url": "https://businessday.ng/business-economy/article/naira-seen-strengthening-to-n1360-as-cbn-lifts-parallel-dollar-market-supply"
-   },
-   {
-    "date": "2026-11-26",
-    "titre": "Sénégal : bras de fer sur le budget rectificatif lié au FMI",
-    "resume": "Les députés ont voté le 25 novembre une résolution exigeant le retrait du décret qui met en œuvre le budget rectificatif 2026 ; le président maintient son exécution, préalable au programme FMI de 2,2 milliards de dollars en discussion.",
-    "source": "Bénin Web TV",
-    "url": "https://beninwebtv.bj/senegal-deputes-retrait-decret-budgetaire-diomaye-faye-resolution-25-novembre/"
-   },
-   {
-    "date": "2026-11-25",
-    "titre": "Togo : le FMI discute d'un nouvel accord de 22 mois pour la résilience",
-    "resume": "En plus du programme de 403,4 millions de dollars en cours, un accord au titre de la facilité pour la résilience et la durabilité est en discussion ; aucun montant n'est encore fixé.",
-    "source": "Togo First",
-    "url": "https://www.togofirst.com/fr/finance/2511-20752-togo-le-fmi-discute-dun-accord-de-22-mois-en-complement-du-programme-actuel"
-   },
-   {
-    "date": "2026-11-25",
-    "titre": "Togo : la Caisse des dépôts adoptée en première lecture",
-    "resume": "Elle centralisera consignations, comptes dormants et fonds non réclamés pour financer logement social, santé, énergie et PME ; la Caisse des dépôts du Bénin sert de référence avec 1 062 milliards FCFA de bilan en 2024.",
-    "source": "Togo First",
-    "url": "https://www.togofirst.com/fr/gouvernance-economique/2511-20758-togo-la-future-caisse-des-depots-franchit-une-premiere-etape-au-parlement"
    }
   ]
  },
@@ -2074,6 +2111,20 @@
   }
  ],
  "tendances": [
+  {
+   "date": "2026-12-02",
+   "titre": "Jetons de dépôt : les banques coréennes défendent leur version tokenisée de l'argent",
+   "resume": "Face à une future loi sur les actifs numériques, les banques sud-coréennes demandent que leurs dépôts tokenisés (« jetons de dépôt ») soient exemptés et que leur part dans un émetteur de stablecoin en wons puisse dépasser 15 %.",
+   "implication": "Partout, les banques cherchent à garder le contrôle de la monnaie numérique face aux émetteurs de stablecoins ; la question se posera tôt ou tard dans l'UEMOA.",
+   "pistes": [
+    "Suivre les positions de la BCEAO sur la monnaie tokenisée et les stablecoins pour anticiper le cadre régional.",
+    "Tester avec le groupe un cas d'usage de règlement tokenisé entre filiales pour les paiements transfrontaliers d'entreprises.",
+    "Former une petite équipe interne aux enjeux des actifs numériques (risques, conformité, opportunités)."
+   ],
+   "vigilance": "Sans cadre BCEAO, tout usage de stablecoins par nos clients reste un risque de conformité (blanchiment, change).",
+   "source": "crypto.news",
+   "url": "https://crypto.news/south-korea-banks-deposit-token-exemption-stablecoin-rules/"
+  },
   {
    "date": "2026-12-02",
    "titre": "Stablecoins : les régulateurs américains hésitent sur qui paiera en cas de faillite",
@@ -2619,20 +2670,6 @@
    "vigilance": "Les effets passeraient d'abord par les taux et le dollar : surveiller les conditions de nos lignes de financement extérieur.",
    "source": "Banque de France (communiqué BCE)",
    "url": "https://www.banque-france.fr/en/press-release/risks-ai-valuations-fiscal-imbalances-and-geoeconomic-tensions-weigh-financial-stability-outlook"
-  },
-  {
-   "date": "2026-11-18",
-   "titre": "Cyberattaques : les prestataires, maillon faible des grands réseaux de paiement",
-   "resume": "Visa a confirmé un incident de sécurité chez un prestataire tiers, revendiqué par le groupe de rançongiciel n0n qui dit aussi avoir visé JPMorgan ; Visa assure que ses systèmes et les données de cartes ne sont pas touchés.",
-   "implication": "Nos propres risques cyber passent aussi par nos sous-traitants (centre d'appels, éditeurs, agrégateurs, fintechs connectées).",
-   "pistes": [
-    "Recenser les prestataires qui accèdent à nos données clients et vérifier leurs clauses de sécurité et de notification d'incident",
-    "Tester avec eux un scénario d'attaque par rançongiciel pour mesurer le temps de réaction",
-    "Mettre en avant auprès des grandes entreprises clientes notre dispositif de sécurité des paiements"
-   ],
-   "vigilance": "Les revendications des pirates ne sont pas toujours vérifiées : réagir sur des faits confirmés et éviter de relayer des alertes non fondées auprès des clients.",
-   "source": "TechRadar",
-   "url": "https://techradar.com/pro/security/visa-confirms-apparent-cyberattack-hackers-also-claim-hit-on-jpmorgan"
   }
  ],
  "marche": {
@@ -3023,6 +3060,20 @@
   "url": "https://www.lejecos.com/BRVM-La-capitalisation-du-marche-des-actions-augmente-de-pres-de-957-milliards-FCFA-en-l-espace-de-deux-journees-de_a31949.html"
  },
  "opportunites": [
+  {
+   "date": "2026-12-02",
+   "titre": "32 367 aspirants enseignants deviennent agents de l'État, avec des salaires relevés de 47 à 51 %",
+   "resume": "Le Conseil des ministres a validé leur recrutement par vagues jusqu'en 2033, avec une hausse nette de rémunération, ce qui crée une large population de nouveaux fonctionnaires aux revenus réguliers.",
+   "implication": "Des dizaines de milliers de salariés publics stables vont chercher un compte de domiciliation et des crédits personnels.",
+   "pistes": [
+    "Lancer une campagne de domiciliation de salaire ciblant les enseignants, avec un pack compte, carte et application sans frais la première année.",
+    "Proposer un crédit équipement ou moto à taux préférentiel adossé au salaire, en partenariat avec les associations d'enseignants.",
+    "Déployer des conseillers mobiles dans les directions départementales de l'enseignement lors des prises de fonction."
+   ],
+   "vigilance": "Le recrutement est étalé jusqu'en 2033 : calibrer les crédits sur le calendrier réel des titularisations et sur la capacité de remboursement.",
+   "source": "Le Matinal",
+   "url": "https://lematinal.bj/conseil-des-ministres-les-delegues-generaux-des-poles-de-developpement-territorial-connus/"
+  },
   {
    "date": "2026-12-02",
    "titre": "Finance verte : 14,5 milliards de dollars de besoins climatiques à financer d'ici 2035",
@@ -3568,20 +3619,6 @@
    "vigilance": "La baisse ne concerne que les zones couvertes par la fibre ; l'effet sur l'usage restera concentré dans les grandes villes.",
    "source": "Bénin Web TV",
    "url": "https://beninwebtv.bj/internet-fixe-au-benin-la-sbin-abaisse-de-40-son-tarif-a-50-mb-s/"
-  },
-  {
-   "date": "2026-11-13",
-   "titre": "Garantie unique de transit : les cautions douanières en chantier",
-   "resume": "Le Comité national de facilitation des échanges travaille sur une garantie unique de transit douanier, qui couvrirait une marchandise sur tout son trajet au lieu d'une caution par pays, ainsi que sur une stratégie nationale de facilitation des échanges.",
-   "implication": "Si le dispositif avance, les cautions de transit émises par les banques pour les transitaires du port de Cotonou pourraient changer de forme et de volume, au profit des banques présentes dans plusieurs pays du corridor.",
-   "pistes": [
-    "Recenser nos cautions de transit en cours et les clients transitaires concernés pour mesurer l'enjeu.",
-    "Proposer au comité et à la douane l'expertise du réseau régional Ecobank pour une caution valable du Bénin au Niger et au Burkina.",
-    "Préparer une offre groupée pour les transitaires : caution, paiement des droits et suivi en ligne."
-   ],
-   "vigilance": "Le chantier n'en est qu'à la préparation : aucun calendrier ni texte n'est encore publié.",
-   "source": "Bénin Web TV",
-   "url": "https://beninwebtv.bj/commerce-exterieur-le-comite-national-de-facilitation-des-echanges-lance-sa-premiere-session-ordinaire-de-2026-a-cotonou/"
   }
  ],
  "historique": {
@@ -4473,12 +4510,15 @@
   "PPP": "Partenariat public-privé : contrat par lequel une entreprise privée finance, construit ou exploite un équipement public en échange de paiements de l'État ou des usagers.",
   "GDIZ": "Zone industrielle de Glo-Djigbé, à environ 45 km de Cotonou, où des usines transforment sur place le coton, le cajou ou le soja avant exportation.",
   "ADPME": "Agence de développement des petites et moyennes entreprises du Bénin, qui accompagne les PME et organise des rencontres d'affaires.",
-  "Centre de développement de l'OCDE": "Plateforme de l'OCDE ouverte aux pays non membres, consacrée aux politiques de développement et à l'échange d'analyses économiques."
+  "Centre de développement de l'OCDE": "Plateforme de l'OCDE ouverte aux pays non membres, consacrée aux politiques de développement et à l'échange d'analyses économiques.",
+  "jeton de dépôt": "Version numérique (tokenisée) d'un dépôt bancaire classique, émise par une banque sur une blockchain et garantie comme un dépôt ordinaire.",
+  "balance commerciale": "Différence entre la valeur des exportations et celle des importations d'un pays ; on parle de déficit quand le pays achète plus qu'il ne vend à l'étranger.",
+  "BAT": "Bon assimilable du Trésor : titre de dette à court terme (moins de deux ans) émis par un État de l'UEMOA, souvent acheté par les banques."
  },
  "journal": [
   {
    "date": "2026-12-03",
-   "synthese": "La BCEAO a laissé son taux directeur à 3 % malgré une inflation remontée à 1,5 %, et la Bourse régionale poursuit son rebond (+2,49 %) ; au Bénin, la Semaine de l'investissement vert chiffre à 14,5 milliards de dollars les besoins climatiques, tandis que le prix du maïs flambe à Cotonou.",
+   "synthese": "La BCEAO a gardé son taux directeur à 3 % et pousse les microfinances vers le paiement instantané ; au Bénin, le déficit commercial se creuse à 414 milliards FCFA au troisième trimestre et l'État recrute plus de 32 000 enseignants, tandis que le Nigeria refond ses règles de change et que la Bourse régionale poursuit son rebond.",
    "articles": [
     {
      "theme": "Régulation et marchés",
@@ -4591,6 +4631,78 @@
      "resume": "L'investisseur, qui a bâti Berkshire Hathaway (plus de 1 000 milliards de dollars de valeur), est mort le 1er décembre ; Greg Abel dirige le groupe depuis fin 2025.",
      "source": "Sika Finance",
      "url": "https://www.sikafinance.com/marches/decede-a-96-ans-warren-buffett-loracle-domaha-laisse-un-heritage-de-plus-de-60-ans-de-discipline-boursiere_66074"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-03",
+     "titre": "Commerce extérieur : le déficit du Bénin se creuse à 414 milliards FCFA au troisième trimestre",
+     "resume": "Selon l'INStaD, les exportations ont reculé à 161 milliards FCFA et les importations ont grimpé à 575 milliards, si bien que les ventes à l'étranger ne couvrent plus que 28 % des achats ; le coton reste le premier produit exporté, le riz le premier importé.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/benin-deficit-commercial-414-milliards-troisieme-trimestre-2026/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-03",
+     "titre": "Fonction publique : plus de 32 000 aspirants enseignants recrutés comme agents de l'État",
+     "resume": "Le Conseil des ministres du 2 décembre a validé le recrutement progressif de 32 367 aspirants au métier d'enseignant, avec des hausses de rémunération de 47 à 51 %, et nommé les délégués des pôles de développement territorial.",
+     "source": "Le Matinal",
+     "url": "https://lematinal.bj/conseil-des-ministres-les-delegues-generaux-des-poles-de-developpement-territorial-connus/"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-02",
+     "titre": "Le gouverneur de la BCEAO presse les grandes microfinances de rejoindre le paiement instantané",
+     "resume": "Devant plus de 280 dirigeants de microfinances, Jean-Claude Kassi Brou a rappelé qu'elles doivent être raccordées à la plateforme PI-SPI d'ici le 30 juin 2027, les banques ayant dû l'être au 30 septembre 2026.",
+     "source": "Koaci",
+     "url": "https://www.koaci.com/article/2026/12/02/cote-divoire/economie/cote-divoire-microfinances-le-gouverneur-de-la-bceao-invite-les-acteurs-a-sapproprier-la-plateforme-interoperable-du-systeme-de-paiement-instantane-pi-spi_203246.html"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-02",
+     "titre": "Marché des titres publics : la Côte d'Ivoire lève 96,4 milliards FCFA, jusqu'à 7,17 % sur sept ans",
+     "resume": "Le Trésor ivoirien a reçu 166 milliards FCFA d'offres pour 100 milliards demandés ; les rendements moyens vont de 4,01 % sur un an à 7,17 % sur sept ans, une référence pour le coût de l'argent dans l'UEMOA.",
+     "source": "Le Jecos",
+     "url": "https://www.lejecos.com/La-Cote-d-Ivoire-encaisse-96389-milliards-de-FCFA-au-niveau-du-marche-financier-de-l-UEMOA_a31945.html"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-03",
+     "titre": "Sénégal : la Chine et la France à la tête du comité des créanciers publics",
+     "resume": "Les pays prêteurs du Sénégal ont formé un comité pour négocier le traitement de sa dette, étape exigée par le FMI avant d'approuver un nouveau programme d'environ 2,2 milliards de dollars.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/senegal-dette-comite-creanciers-chine-france-fmi/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-03",
+     "titre": "Nigeria : la banque centrale crée trois catégories de cambistes avec un capital minimum de 10 à 20 milliards de nairas",
+     "resume": "La nouvelle réglementation des opérateurs de change non bancaires ouvre la vente officielle de devises aux grandes fintechs ; les agréments actuels expirent le 28 février 2027.",
+     "source": "Nairametrics",
+     "url": "https://nairametrics.com/2026/12/03/cbn-introduces-three-tier-fx-dealer-system-sets-n20-billion-capital-requirement/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-03",
+     "titre": "Bourse de Lagos : l'action de la raffinerie Dangote perd 10 % au lendemain de son entrée",
+     "resume": "Le titre a clôturé à 566,10 nairas le 2 décembre contre 629 la veille ; à la BRVM, Sonatel a bondi de 7,34 % le même jour.",
+     "source": "Financial Afrik",
+     "url": "https://www.financialafrik.com/2026/12/03/9-infos-des-bourses-africaines-laction-dangote-refinery-perd-10-au-lendemain-de-son-introduction/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-03",
+     "titre": "Sahel : croissance au-dessus de 5 % au Niger, au Burkina et au Mali malgré la sécurité",
+     "resume": "Selon la BAD, le Niger (7,4 %), le Burkina Faso (6,3 %) et le Mali (5,6 %) ont crû fortement en 2025, mais les dépenses de sécurité pèsent lourd dans leurs budgets.",
+     "source": "PressAfrik",
+     "url": "https://www.pressafrik.com/%E2%80%8BEconomies-de-l-AES-des-perspectives-au-vert-malgre-les-defis-securitaires-et-energetiques_a315486.html"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-12-02",
+     "titre": "Corée du Sud : les banques veulent garder la main sur les « jetons de dépôt » et les stablecoins",
+     "resume": "Les banques coréennes demandent que leurs dépôts tokenisés échappent à la future loi sur les actifs numériques et que le plafond de 15 % de participation dans un émetteur de stablecoin soit relevé.",
+     "source": "crypto.news",
+     "url": "https://crypto.news/south-korea-banks-deposit-token-exemption-stablecoin-rules/"
     }
    ]
   },
