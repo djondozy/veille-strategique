@@ -1,5 +1,5 @@
 {
- "derniereMaj": "2026-12-04T05:18:04Z",
+ "derniereMaj": "2026-12-04T12:18:01Z",
  "brief": {
   "periode": "Semaine du 30 novembre 2026",
   "titre": "BCEAO : taux maintenu à 3 %, Coris en Bourse et nouvelles obligations en ligne au 1er décembre",
@@ -750,6 +750,12 @@
    "resume": "Filiale du groupe burkinabè Coris Bank International.",
    "actus": [
     {
+     "date": "2026-12-03",
+     "texte": "Au niveau du groupe : Coris Bank International (Burkina Faso) publie à fin septembre 2026 un résultat net en hausse de 9,4 milliards FCFA (+18 %), des dépôts de 2 372 milliards FCFA (+26,4 %) et des crédits nets de 1 386 milliards (+15,2 %), juste avant l'offre publique de vente de 20 % de Coris Bank Bénin (7-11 décembre).",
+     "source": "Le Jecos",
+     "url": "https://www.lejecos.com/Le-resultat-net-de-Coris-Bank-International-augmente-de-plus-de-9-milliards-FCFA-au-troisieme-trimestre-2026_a31958.html"
+    },
+    {
      "date": "2026-11-30",
      "texte": "Au niveau du groupe : l'offre publique de vente de 20 % de Coris Bank Côte d'Ivoire (62,74 milliards FCFA à 7 720 FCFA l'action), prévue jusqu'au 4 décembre, est close dès le premier jour après deux heures et demie de souscription ; l'offre de Coris Bank Bénin suit du 7 au 11 décembre.",
      "source": "Pi Business Info ; Financial Afrik",
@@ -778,12 +784,6 @@
      "texte": "Le groupe Coris confirme que les introductions en Bourse de Coris Bank Bénin (19 milliards FCFA) et de sa filiale ivoirienne (62 milliards) auront lieu à quelques jours d'écart en janvier 2027 ; prix et part offerte restent à publier, une campagne de promotion est annoncée.",
      "source": "Billionaires.Africa",
      "url": "https://www.billionaires.africa/2026/11/18/burkina-faso-banker-idrissa-nassa-plans-138-million-listings-for-two-banks/"
-    },
-    {
-     "date": "2026-11-17",
-     "texte": "Coris Bank Bénin prépare son introduction à la BRVM en janvier 2027 pour lever 19 milliards FCFA, en même temps que Coris Bank Côte d'Ivoire (62 milliards) ; l'AMF-UMOA a donné son autorisation. En 2025, la filiale béninoise (3e banque du pays) affichait 850,3 milliards de bilan et environ 8 milliards de bénéfice.",
-     "source": "Sika Finance",
-     "url": "https://www.sikafinance.com/marches/brvm-le-groupe-coris-prepare-lintroduction-en-bourse-de-ses-filiales-de-cote-divoire-et-du-benin_65787"
     }
    ]
   },
@@ -1632,6 +1632,27 @@
   ],
   "actus": [
    {
+    "date": "2026-12-04",
+    "titre": "Douane : 861 milliards FCFA de recettes en 2025 (+19 %)",
+    "resume": "378 milliards FCFA collectés au premier semestre 2026 ; le port a traité 14,7 millions de tonnes en 2025 (+52 %).",
+    "source": "Le Matinal",
+    "url": "https://lematinal.bj/douanes-beninoises-les-leviers-dune-performance-accrue/"
+   },
+   {
+    "date": "2026-12-04",
+    "titre": "Électricité : 50 à 60 % des besoins encore importés",
+    "resume": "La demande pourrait doubler à environ 700 MW d'ici 2030 ; Dogo Bis (128 MW) et quatre centrales solaires (62 MWc, 45 millions d'euros financés par IFC, Proparco et d'autres) sont attendus.",
+    "source": "Matin Libre",
+    "url": "https://matinlibre.com/2026/12/04/electricite-le-benin-peut-il-vraiment-se-passer-du-nigeria/"
+   },
+   {
+    "date": "2026-12-04",
+    "titre": "Coton : 60,2 milliards FCFA d'exportations au troisième trimestre",
+    "resume": "Plus d'un tiers des exportations de marchandises du Bénin ; Bangladesh (35 %) et Inde (18 %) premiers clients, CEDEAO 10 %.",
+    "source": "La Nouvelle Tribune",
+    "url": "https://lanouvelletribune.info/2026/12/benin-le-coton-represente-602-milliards-fcfa-dexportations-au-troisieme-trimestre-2026/"
+   },
+   {
     "date": "2026-12-03",
     "titre": "Bénin : déficit commercial de 414 milliards FCFA au troisième trimestre",
     "resume": "Exportations en recul à 161 milliards FCFA et importations à 575 milliards ; taux de couverture de 28 % (INStaD).",
@@ -1672,6 +1693,13 @@
     "resume": "Loin de la cible régionale de 20 % ; le Bénin vise 16 % en 2029.",
     "source": "Bénin Web TV",
     "url": "https://beninwebtv.bj/cedeao-transition-fiscale-plafond-depenses-fiscales-benin/"
+   },
+   {
+    "date": "2026-12-02",
+    "titre": "Ghana : taux de référence des crédits à 8,77 %",
+    "resume": "Baisse de 1,24 point en décembre après la réduction du taux directeur à 11 %.",
+    "source": "3News",
+    "url": "https://3news.com/business/banking/ghana-reference-rate-falls-8-77"
    },
    {
     "date": "2026-12-02",
@@ -1882,34 +1910,6 @@
     "resume": "Selon l'Union africaine et l'OCDE, cette part était de 16 % en 2010 et dépasse 25 % dans douze pays, ce qui lie fortement la santé des banques à celle des États.",
     "source": "Agence Ecofin",
     "url": "https://www.ecofinagency.com/news-finances/2711-61251-african-banks-have-nearly-a-quarter-of-their-assets-in-government-debt-ghana-showed-can-be-cut"
-   },
-   {
-    "date": "2026-11-27",
-    "titre": "Budget 2027 : 181,9 milliards FCFA pour l'Agriculture (+26 %)",
-    "resume": "Le ministère de l'Agriculture prévoit 123,1 milliards FCFA d'investissements et vise 724 281 tonnes de coton et 4,1 millions de tonnes de céréales pour la campagne 2027-2028.",
-    "source": "Bénin Web TV",
-    "url": "https://beninwebtv.bj/benin-budget-2027-agriculture-123-milliards-investissements/"
-   },
-   {
-    "date": "2026-11-27",
-    "titre": "Bourse régionale : le BRVM Composite se stabilise à 453,34 points",
-    "resume": "Après dix séances de baisse qui lui ont fait perdre 12,6 %, l'indice n'a cédé que 0,05 % vendredi, avec 1,3 milliard FCFA d'échanges.",
-    "source": "Le Jecos",
-    "url": "https://www.lejecos.com/BRVM-Evolutions-disparates-des-activites-du-marche-en-fin-de-semaine_a31924.html"
-   },
-   {
-    "date": "2026-11-27",
-    "titre": "CUA-OCDE : la dette intérieure pèse 65 % de la dette des États ouest-africains",
-    "resume": "Le rapport 2026 sur les dynamiques du développement en Afrique souligne que cette part élevée renforce l'exposition des banques à leurs États ; le Bénin y est cité comme le seul des dix pays étudiés à publier son plan d'emprunt avant ou pendant le vote du budget.",
-    "source": "PressAfrik",
-    "url": "https://www.pressafrik.com/%e2%80%8bAfrique-de-l-Ouest-65-de-dette-interieure-et-une-exposition-bancaire-accrue-selon-la-CUA-et-l-OCDE_a315193.html"
-   },
-   {
-    "date": "2026-11-27",
-    "titre": "Togo : programme de 200 millions de dollars de la Banque mondiale en préparation",
-    "resume": "Axé sur les compétences et l'emploi des jeunes filles sur dix ans, il reste soumis à l'approbation du conseil d'administration de la Banque mondiale.",
-    "source": "Togo First",
-    "url": "https://www.togofirst.com/fr/social/3011-20803-togo-la-banque-mondiale-prepare-un-programme-de-200-millions-pour-lemploi-des-jeunes-filles"
    }
   ]
  },
@@ -2154,6 +2154,34 @@
   }
  ],
  "tendances": [
+  {
+   "date": "2026-12-03",
+   "titre": "Fraude aux cartes : l'IA permet de pirater des prestataires de paiement pour quelques dollars",
+   "resume": "Des pirates ont détourné des outils d'IA pour compromettre des passerelles et agrégateurs de paiement ; plus de 400 000 cartes Visa et Mastercard valides ont été exposées, dont près de 185 000 avec leur code de sécurité (CVV), sans attaque directe contre les banques.",
+   "implication": "Nos cartes peuvent être compromises chez un commerçant ou un agrégateur en ligne sans faille chez nous : le risque se déplace vers nos partenaires de paiement.",
+   "pistes": [
+    "Renforcer la surveillance en temps réel des transactions cartes en ligne (montants inhabituels, pays atypiques) et la réémission rapide des cartes exposées.",
+    "Exiger des agrégateurs béninois partenaires (FedaPay, KkiaPay…) des preuves de sécurité (certification PCI DSS, tests d'intrusion).",
+    "Promouvoir auprès des clients les cartes virtuelles à usage limité et les notifications instantanées."
+   ],
+   "vigilance": "Une vague de fraude en fin d'année, période de forts achats en ligne, entraînerait rétrofacturations et perte de confiance.",
+   "source": "TechRadar",
+   "url": "https://www.techradar.com/pro/security/thousands-of-visa-and-mastercard-payment-cards-and-cvvs-stolen-after-hackers-launch-inexpensive-ai-enabled-cyberattacks"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Cybersécurité : le superviseur britannique demande aux banques de préparer leur chiffrement à l'ère de l'IA",
+   "resume": "L'autorité prudentielle britannique (PRA) se dit très préoccupée par la fragilité des systèmes de chiffrement face aux progrès de l'IA, tandis que la BCE constate une forte hausse des cyberattaques contre les banques de la zone euro.",
+   "implication": "Les régulateurs vont durcir leurs attentes en cybersécurité ; la BCEAO et la Commission bancaire suivront probablement cette tendance.",
+   "pistes": [
+    "Recenser avec le groupe les systèmes qui reposent sur des algorithmes de chiffrement anciens (cartes, banque en ligne, échanges interbancaires).",
+    "Inscrire la cybersécurité liée à l'IA à l'ordre du jour du comité des risques et prévoir un exercice de crise.",
+    "Former les équipes informatique et conformité aux nouvelles menaces (hameçonnage automatisé, deepfakes vocaux)."
+   ],
+   "vigilance": "Une migration de chiffrement mal préparée peut provoquer des interruptions de service ; elle doit être pilotée au niveau du groupe.",
+   "source": "Insurance Journal (Reuters)",
+   "url": "https://insurancejournal.com/news/international/2026/12/02/894071.htm"
+  },
   {
    "date": "2026-12-02",
    "titre": "Jetons de dépôt : les banques coréennes défendent leur version tokenisée de l'argent",
@@ -2685,34 +2713,6 @@
    "vigilance": "Le volume se gagne sur des montants très faibles : vérifier que le coût unitaire de traitement reste couvert.",
    "source": "TechFocus24 ; The Sun Nigeria",
    "url": "https://techfocus24.com/siips-africa-2026-report-african-instant-payments-hit-us1-8-trillion-in-71-billion-transactions/"
-  },
-  {
-   "date": "2026-11-19",
-   "titre": "Fraude : quand les contrôles par IA bloquent de vrais clients",
-   "resume": "Une analyse de l'Agence Ecofin souligne que plus de 60 % des utilisateurs de finance numérique en Afrique de l'Est ont subi une tentative de fraude, mais que les filtres automatiques trop stricts rejettent aussi des opérations légitimes (« faux positifs ») et font fuir les clients.",
-   "implication": "Durcir nos contrôles anti-fraude sans les calibrer pourrait irriter des clients de bonne foi et les pousser vers le mobile money.",
-   "pistes": [
-    "Mesurer chaque mois le taux de faux positifs de nos contrôles cartes et virements",
-    "Prévoir un déblocage rapide par appel ou notification quand une opération légitime est bloquée",
-    "Former les équipes du centre de contact à expliquer les blocages sans divulguer les règles"
-   ],
-   "vigilance": "Assouplir les règles sans mesure fine augmenterait le risque de fraude réelle : avancer par tests contrôlés.",
-   "source": "Agence Ecofin",
-   "url": "https://www.ecofinagency.com/news/1911-60969-ai-fraud-checks-can-block-real-customers-too"
-  },
-  {
-   "date": "2026-11-18",
-   "titre": "Stablecoins : les États-Unis fixent les règles du jeu, application au 18 janvier 2027",
-   "resume": "La règle finale de l'OCC encadre les émetteurs de stablecoins de paiement : réserves liquides, plafond d'exposition par contrepartie, audit annuel pour les plus gros et passage sous contrôle fédéral au-delà de 10 milliards de dollars en circulation.",
-   "implication": "Des stablecoins en dollars désormais encadrés gagneront en crédibilité pour les transferts de la diaspora et le commerce avec le Nigeria et l'Asie, au risque de capter une partie des flux qui passent aujourd'hui par nos comptes et nos services de transfert.",
-   "pistes": [
-    "Cartographier avec la direction Conformité les flux clients déjà liés aux cryptoactifs (rapatriements, paiements fournisseurs) pour mesurer l'exposition réelle.",
-    "Étudier avec le groupe une offre de transfert international rapide et bon marché, adossée au réseau panafricain, pour rester compétitif face aux stablecoins.",
-    "Préparer une note à l'attention de la BCEAO et de l'APBEF sur les usages observés au Bénin, en vue d'un futur cadre régional."
-   ],
-   "vigilance": "Les stablecoins restent hors du cadre de la BCEAO : toute exposition directe expose à des risques de blanchiment et de change à suivre de près.",
-   "source": "Consumer Finance Monitor (Ballard Spahr)",
-   "url": "https://www.consumerfinancemonitor.com/2026/11/18/occ-issues-final-genius-act-rule-establishing-a-federal-framework-for-payment-stablecoin-issuers/"
   }
  ],
  "marche": {
@@ -3075,34 +3075,48 @@
   "lecture": "Sur la liste PI-SPI du 31 juillet 2026, onze établissements béninois sont autorisés, dont NSIA Banque et MTN ; la BIIC et Société Générale Bénin n'y figurent pas. Selon la presse, la seule API PI-SPI Business approuvée au Bénin est celle d'Ecobank. En dehors d'UBA, aucune communication publique d'une banque béninoise sur le paiement par téléphone ou un crédit 100 % numérique : deux terrains encore peu occupés."
  },
  "bourse": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "titres": [
    {
     "nom": "BIIC",
     "code": "BICB",
-    "cours": "7 595",
-    "detail": "+0,53 % sur la séance du 2 décembre selon la cote officielle de la BRVM (2 333 titres échangés) ; bénéfice de 21,2 milliards FCFA sur neuf mois (+64 %). Cours du 3 décembre non encore publié.",
-    "url": "https://www.brvm.org/fr/bicb"
+    "cours": "7 600",
+    "detail": "+0,07 % sur la séance du 3 décembre selon la BRVM (2 175 titres échangés) ; bénéfice de 21,2 milliards FCFA sur neuf mois (+64 %).",
+    "url": "https://www.richbourse.com/common/mouvements/index/BICB"
    },
    {
     "nom": "Bank of Africa Bénin",
     "code": "BOAB",
-    "cours": "8 255",
-    "detail": "−1,73 % sur la séance du 2 décembre (8 400 FCFA le 1er décembre), parmi les cinq plus fortes baisses ; résultat net d'environ 15 milliards FCFA sur neuf mois.",
+    "cours": "8 500",
+    "detail": "+2,97 % sur la séance du 3 décembre (8 255 FCFA la veille) ; résultat net d'environ 15 milliards FCFA sur neuf mois.",
     "url": "https://www.sikafinance.com/marches/cotation_BOAB.bj"
    },
    {
     "nom": "Ecobank Transnational (groupe)",
     "code": "ETIT",
     "cours": "50",
-    "detail": "Stable sur la séance du 2 décembre (803 385 titres échangés) ; bénéfice avant impôt sur neuf mois de 737 millions de dollars (+12 %).",
-    "url": "https://www.richbourse.com/common/mouvements/index/ETIT"
+    "detail": "Stable sur la séance du 3 décembre ; bénéfice avant impôt sur neuf mois de 737 millions de dollars (+12 %).",
+    "url": "https://www.brvm.org/fr/cours-actions/0"
    }
   ],
-  "source": "BRVM, cote officielle de la séance du 2 décembre 2026 (cours par titre) ; le 3 décembre, l'indice composite a gagné 1,08 % à 485,62 points (Le Jecos), cours par titre non encore disponibles",
-  "url": "https://www.lejecos.com/BRVM-La-capitalisation-du-marche-des-actions-augmente-de-pres-de-957-milliards-FCFA-en-l-espace-de-deux-journees-de_a31949.html"
+  "source": "BRVM, cours des actions de la séance du 3 décembre 2026 ; indice composite +1,08 % à 485,62 points (Sika Finance)",
+  "url": "https://www.sikafinance.com/marches/brvm-l-elan-haussier-se-prolonge-sous-l-impulsion-de-sonatel_66122"
  },
  "opportunites": [
+  {
+   "date": "2026-12-04",
+   "titre": "Énergie : réduire la dépendance électrique du Bénin, un chantier à financer",
+   "resume": "Le Bénin importe encore 50 à 60 % de son électricité du Nigeria et du Ghana ; le barrage de Dogo Bis (128 MW, 150 millions de dollars de la Banque mondiale pour la phase 1) et quatre centrales solaires de 62 MWc (45 millions d'euros réunis par IFC, Proparco et d'autres) sont en préparation, et l'Algérie relance sa coopération sur l'électricité et le gaz.",
+   "implication": "Ces chantiers créent une demande de cautions, de crédits aux sous-traitants et de solutions de paiement, et les coupures pèsent sur la trésorerie de nos clients entreprises.",
+   "pistes": [
+    "Proposer aux entreprises de BTP et d'équipement électrique retenues sur Dogo Bis et les centrales solaires des cautions de marché et des avances sur contrats.",
+    "Monter une offre de crédit « solaire » pour PME et commerces (panneaux, batteries) en partenariat avec des installateurs agréés.",
+    "Approcher IFC et Proparco pour cofinancer ou garantir des prêts à la chaîne de sous-traitance locale."
+   ],
+   "vigilance": "Les calendriers des grands projets énergétiques glissent souvent : adosser les crédits aux paiements effectifs des maîtres d'ouvrage.",
+   "source": "Matin Libre",
+   "url": "https://matinlibre.com/2026/12/04/electricite-le-benin-peut-il-vraiment-se-passer-du-nigeria/"
+  },
   {
    "date": "2026-12-03",
    "titre": "Agriculture : le FNDA dépasse 94 milliards FCFA de financements et reçoit 15 millions d'euros de l'Allemagne",
@@ -3648,20 +3662,6 @@
    "vigilance": "Le gestionnaire, le calendrier et les conditions d'attribution des pavillons ne sont pas encore publiés.",
    "source": "La Nation",
    "url": "https://lanation.bj/actualites/agro-industrie-le-benin-cree-un-geant-marche-pour-propulser-ses-fruits-et-legumes-sur-la-scene-mondiale"
-  },
-  {
-   "date": "2026-11-14",
-   "titre": "BRVM en forte hausse, mais peu d'entreprises s'y introduisent",
-   "resume": "L'indice phare de la BRVM gagne environ 55 % à fin octobre 2026 selon l'OCDE, alors que les introductions restent rares ; la raffinerie ivoirienne SIR étudie à son tour une cotation.",
-   "implication": "Des entreprises béninoises solides pourraient chercher des capitaux en bourse et auront besoin d'une banque pour les préparer et placer leurs titres.",
-   "pistes": [
-    "Identifier trois à cinq entreprises clientes béninoises éligibles à une cotation et leur présenter les étapes avec une SGI partenaire.",
-    "Proposer aux clients patrimoniaux l'accès aux prochaines introductions et émissions obligataires de la BRVM.",
-    "Préparer des crédits relais pour les entreprises en attente de levée de fonds en bourse."
-   ],
-   "vigilance": "Après une telle hausse, une correction des cours est possible : les clients particuliers doivent être informés des risques.",
-   "source": "Agence Ecofin",
-   "url": "https://www.ecofinagency.com/insights/1411-60818-africa-s-stock-markets-are-booming-but-few-new-companies-are-getting-in"
   }
  ],
  "historique": {
@@ -3867,6 +3867,12 @@
     "date": "2026-12-02",
     "BICB": 7595,
     "BOAB": 8255,
+    "ETIT": 50
+   },
+   {
+    "date": "2026-12-03",
+    "BICB": 7600,
+    "BOAB": 8500,
     "ETIT": 50
    }
   ]
@@ -4563,12 +4569,17 @@
   "Acompte d'IS": "Versement anticipé de l'impôt sur les sociétés, calculé sur l'impôt de l'année précédente et payé en plusieurs fractions avant le solde.",
   "EGDI": "Indice de développement de l'administration en ligne publié par l'ONU tous les deux ans, qui mesure les services publics numériques, les télécommunications et le capital humain.",
   "ANaGeM": "Agence nationale de gestion des marchés du Bénin, qui exploite les marchés modernes construits par l'État.",
-  "KfW": "Banque publique de développement allemande, qui finance des projets et des fonds dans les pays partenaires."
+  "KfW": "Banque publique de développement allemande, qui finance des projets et des fonds dans les pays partenaires.",
+  "CVV": "Code de sécurité à trois chiffres au dos d'une carte bancaire, demandé pour les paiements en ligne.",
+  "PRA": "Prudential Regulation Authority : autorité britannique, rattachée à la Banque d'Angleterre, qui supervise la solidité des banques et assureurs.",
+  "Crédit syndiqué": "Prêt accordé conjointement par plusieurs banques ou institutions à un même emprunteur, sous la coordination d'un arrangeur.",
+  "Taux de référence (Ghana)": "Taux publié chaque mois au Ghana qui sert de base à la fixation des taux des crédits bancaires.",
+  "Diaspora bonds": "Emprunts obligataires émis par un État spécialement à destination de ses ressortissants vivant à l'étranger."
  },
  "journal": [
   {
    "date": "2026-12-04",
-   "synthese": "La BCEAO durcit le barème des amendes bancaires (jusqu'à 750 millions FCFA dès janvier 2027) ; au Bénin, l'actualité est fiscale — déclarations et acompte d'impôt au 10 décembre, exonération des petits achats en ligne dans le budget 2027 — tandis que le fonds agricole FNDA franchit 94 milliards FCFA et que la Bourse régionale enchaîne une troisième hausse.",
+   "synthese": "La journée reste dominée par le durcissement des amendes bancaires de la BCEAO et l'actualité fiscale béninoise ; s'y ajoutent le poids du coton dans les exportations (60 milliards FCFA au troisième trimestre), la dépendance électrique du pays, les bons résultats de Coris Bank International avant l'ouverture du capital de sa filiale béninoise le 7 décembre et une troisième séance de hausse à la Bourse régionale, où BOA Bénin gagne près de 3 %.",
    "articles": [
     {
      "theme": "Régulation et marchés",
@@ -4681,6 +4692,126 @@
      "resume": "L'estimation d'Eurostat montre une baisse depuis 4 % en octobre, mais l'énergie reste en hausse de 18 % sur un an ; la BCE décide de ses taux le 17 décembre.",
      "source": "Bénin Web TV",
      "url": "https://beninwebtv.bj/zone-euro-inflation-novembre-2026-energie/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-04",
+     "titre": "Coton : 60,2 milliards FCFA d'exportations au troisième trimestre",
+     "resume": "Le coton pèse plus du tiers des 161,3 milliards FCFA de marchandises exportées au troisième trimestre (INStaD) ; le Bangladesh et l'Inde achètent plus de la moitié. Une prime de 10 FCFA/kg est promise si la récolte dépasse 700 000 tonnes.",
+     "source": "La Nouvelle Tribune",
+     "url": "https://lanouvelletribune.info/2026/12/benin-le-coton-represente-602-milliards-fcfa-dexportations-au-troisieme-trimestre-2026/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-04",
+     "titre": "Électricité : le Bénin importe encore 50 à 60 % de ses besoins",
+     "resume": "La production nationale ne couvre que 40 à 50 % de la demande, le reste venant du Nigeria et du Ghana ; le barrage de Dogo Bis (128 MW) et quatre centrales solaires (62 MWc, mise en service prévue début 2028) doivent réduire cette dépendance.",
+     "source": "Matin Libre",
+     "url": "https://matinlibre.com/2026/12/04/electricite-le-benin-peut-il-vraiment-se-passer-du-nigeria/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-04",
+     "titre": "Bénin-Algérie : relance de la coopération sur l'électricité et le gaz",
+     "resume": "Le ministre algérien de l'Énergie est à Cotonou les 3 et 4 décembre, quelques jours après la réactivation de la commission mixte entre les deux pays, en sommeil depuis 38 ans (neuf accords signés).",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/benin-algerie-cooperation-electricite-gaz-adjal-decembre-2026/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-04",
+     "titre": "Douane : 861 milliards FCFA de recettes en 2025 et nouveau seuil de déclaration des espèces",
+     "resume": "Les recettes douanières ont progressé de 19 % en 2025 et atteignent 378 milliards FCFA au premier semestre 2026 ; depuis le 1er décembre, les voyageurs déclarent les espèces au-delà de 5 millions FCFA (hors UEMOA) ou 10 millions (dans l'UEMOA).",
+     "source": "Le Matinal",
+     "url": "https://lematinal.bj/douanes-beninoises-les-leviers-dune-performance-accrue/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-04",
+     "titre": "Villes attractives d'Afrique : Cotonou 16e du classement Jeune Afrique",
+     "resume": "Le classement 2026 (avis de 7 640 habitants et investissements étrangers) place Cotonou au 16e rang, Rabat en tête ; l'extension du port est citée parmi les atouts.",
+     "source": "La Nouvelle Tribune",
+     "url": "https://lanouvelletribune.info/2026/12/villes-attractives-dafrique-cotonou-occupe-la-16e-place-du-classement-2026-de-jeune-afrique/"
+    },
+    {
+     "theme": "Banques et concurrents",
+     "date": "2026-12-03",
+     "titre": "Coris Bank International : bénéfice en hausse de 9,4 milliards FCFA sur neuf mois",
+     "resume": "La maison mère burkinabè de Coris Bank Bénin affiche à fin septembre un résultat net en hausse d'environ 18 %, des dépôts de 2 372 milliards FCFA (+26 %) et des crédits de 1 386 milliards (+15 %), à quelques jours de l'ouverture du capital de sa filiale béninoise.",
+     "source": "Le Jecos",
+     "url": "https://www.lejecos.com/Le-resultat-net-de-Coris-Bank-International-augmente-de-plus-de-9-milliards-FCFA-au-troisieme-trimestre-2026_a31958.html"
+    },
+    {
+     "theme": "Banques et concurrents",
+     "date": "2026-12-03",
+     "titre": "Access Bank élue banque de l'année en Afrique par The Banker",
+     "resume": "Le groupe nigérian remporte trois prix (Afrique, Cameroun, Mozambique) aux Bank of the Year Awards 2026 du magazine The Banker.",
+     "source": "Nairametrics",
+     "url": "https://nairametrics.com/2026/12/03/access-bank-wins-bank-of-the-year-in-africa-cameroon-and-mozambique-by-the-banker/"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-03",
+     "titre": "Marché des titres publics : le Burkina lève 30 milliards FCFA, la Côte d'Ivoire 96 milliards",
+     "resume": "Le Burkina a reçu plus de deux fois le montant demandé le 2 décembre ; la veille, la Côte d'Ivoire a levé 96,4 milliards FCFA avec des rendements de 4 % à un an et environ 7,2 % à sept ans.",
+     "source": "Financial Afrik ; Le Jecos",
+     "url": "https://www.financialafrik.com/2026/12/03/le-burkina-faso-du-capitaine-ibrahim-traore-engrange-30-milliards-de-fcfa-sur-umoa-titres/"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-03",
+     "titre": "BRVM : troisième hausse d'affilée, BOA Bénin gagne près de 3 %",
+     "resume": "Le 3 décembre, l'indice composite progresse de 1,08 % à 485,62 points ; BOA Bénin termine à 8 500 FCFA (+2,97 %) et la BIIC à 7 600 FCFA.",
+     "source": "Sika Finance ; BRVM",
+     "url": "https://www.sikafinance.com/marches/brvm-l-elan-haussier-se-prolonge-sous-l-impulsion-de-sonatel_66122"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-04",
+     "titre": "Burkina : intérêts de l'emprunt « Diaspora Bonds » payés le 18 décembre",
+     "resume": "Le Trésor burkinabè versera environ 3 milliards FCFA nets aux porteurs de son emprunt à 6,85 % (2026-2033) destiné à la diaspora.",
+     "source": "Le Jecos",
+     "url": "https://www.lejecos.com/Diaspora-Bonds-du-Burkina-Faso-Le-paiement-des-interets-semestriels-prevu-le-18-decembre-prochain_a31965.html"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-03",
+     "titre": "RDC : Rawbank double son crédit syndiqué de financement du commerce à 100 millions de dollars",
+     "resume": "La première banque congolaise a reçu plus de 400 millions de dollars de propositions d'une vingtaine d'institutions pour une ligne d'un an destinée aux importateurs et exportateurs.",
+     "source": "Financial Afrik",
+     "url": "https://www.financialafrik.com/en/2026/12/03/drc-rawbank-mobilizes-100-million-for-trade-financing/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-02",
+     "titre": "Ghana : le taux de référence des crédits tombe à 8,77 % en décembre",
+     "resume": "Après la baisse du taux directeur de 14 % à 11 % le 18 novembre, le taux qui sert de base aux prêts bancaires recule de 1,24 point en un mois.",
+     "source": "3News",
+     "url": "https://3news.com/business/banking/ghana-reference-rate-falls-8-77"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-02",
+     "titre": "Nigeria : la banque centrale relève à 850 milliards de nairas son offre de bons du Trésor",
+     "resume": "L'offre dépasse les 796 milliards arrivant à échéance ; les rendements à un an tournent autour de 16,6 % avec un taux directeur maintenu à 23 %.",
+     "source": "Nigeria Housing Market",
+     "url": "https://www.nigeriahousingmarket.com/news/cbn-raises-treasury-bill-offer-to-n850-billion-december-2026"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-12-03",
+     "titre": "Cartes Visa et Mastercard : des centaines de milliers de numéros volés grâce à des outils d'IA bon marché",
+     "resume": "Des pirates ont utilisé des outils d'IA détournés pour compromettre des prestataires de paiement en Europe et en Russie ; plus de 400 000 cartes valides ont été exposées, sans que les banques elles-mêmes soient piratées.",
+     "source": "TechRadar",
+     "url": "https://www.techradar.com/pro/security/thousands-of-visa-and-mastercard-payment-cards-and-cvvs-stolen-after-hackers-launch-inexpensive-ai-enabled-cyberattacks"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-12-02",
+     "titre": "Royaume-Uni : le superviseur bancaire s'inquiète des risques de l'IA pour le chiffrement",
+     "resume": "La responsable de l'autorité prudentielle britannique (PRA) appelle les banques à préparer leurs systèmes de chiffrement face aux progrès de l'IA ; la BCE signale une forte hausse des cyberattaques.",
+     "source": "Insurance Journal (Reuters)",
+     "url": "https://insurancejournal.com/news/international/2026/12/02/894071.htm"
     }
    ]
   },
