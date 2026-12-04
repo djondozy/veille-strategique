@@ -1,5 +1,5 @@
 {
- "derniereMaj": "2026-12-03T12:12:30Z",
+ "derniereMaj": "2026-12-04T05:18:04Z",
  "brief": {
   "periode": "Semaine du 30 novembre 2026",
   "titre": "BCEAO : taux maintenu à 3 %, Coris en Bourse et nouvelles obligations en ligne au 1er décembre",
@@ -73,18 +73,6 @@
   ]
  },
  "echeances": [
-  {
-   "date": "2026-11-26",
-   "titre": "Next Fintech Forum à Cotonou (26-27 novembre)",
-   "detail": "Cotonou accueille les 26 et 27 novembre le Next Fintech Forum, consacré aux paiements numériques, avec des intervenants de la BCEAO, de la CENTIF (cellule de renseignement financier), de Wave, de Mastercard et de Gozem. C'est l'un des premiers grands rendez-vous du secteur après l'entrée en vigueur obligatoire de PI-SPI le 2 novembre.",
-   "pourquoi": "Les concurrents fintechs et opérateurs y présenteront leurs offres : c'est un lieu pour observer le marché et nouer des partenariats.",
-   "preparer": [
-    "Désigner un représentant de la banque digitale pour suivre les annonces et rencontrer les fintechs agréées.",
-    "Préparer une courte présentation de nos services PI-SPI et API pour les partenaires potentiels."
-   ],
-   "source": "Linfodrome",
-   "url": "https://www.linfodrome.com/economie/127164-bceao-centif-wave-mastercard-gozem-l-afrique-des-paiements-au-nff-2026-a-cotonou"
-  },
   {
    "date": "2026-11-27",
    "titre": "Foire internationale de Lomé (27 novembre - 13 décembre)",
@@ -292,6 +280,19 @@
    "url": "https://www.les4verites.bj/le-ballet-des-ministres-et-des-presidents-dinstitutions-a-commence/"
   },
   {
+   "date": "2026-12-10",
+   "titre": "Impôts : déclaration annuelle des locaux et dernier acompte de l'impôt sur les sociétés",
+   "detail": "Avant le 10 décembre, les propriétaires, principaux locataires et gérants d'immeubles doivent déclarer à la Direction générale des impôts (DGI) qui occupe leurs locaux, même vides ou prêtés gratuitement (article 161 du Code général des impôts). Le même jour, les entreprises versent le 4e acompte de l'impôt sur les sociétés (IS), égal à un quart de l'impôt de l'année précédente : une société qui a payé 40 millions FCFA d'IS verse donc 10 millions.",
+   "pourquoi": "La banque doit elle-même déclarer ses agences louées ou détenues, et nos entreprises clientes auront un pic de décaissements fiscaux autour du 10 décembre.",
+   "preparer": [
+    "Vérifier avec les services généraux que la déclaration de nos agences et locaux est déposée.",
+    "Anticiper les besoins de trésorerie des entreprises clientes (facilités de caisse) autour du 10 décembre.",
+    "Rappeler aux clients que le paiement des impôts en ligne est possible depuis leur compte."
+   ],
+   "source": "Bénin Web TV",
+   "url": "https://beninwebtv.bj/benin-impots-declaration-locataires-10-decembre-2026/"
+  },
+  {
    "date": "2026-12-11",
    "titre": "Port de Cotonou : date limite pour se positionner sur les futurs travaux",
    "detail": "Le Port autonome de Cotonou (PAC) consulte les entreprises de BTP intéressées par ses futurs chantiers (capitainerie, centre de recrutement et de formation des dockers, parkings pour camions), financés en partie par un prêt envisagé de la BERD (Banque européenne pour la reconstruction et le développement) allant jusqu'à 20 millions d'euros, soit environ 13 milliards FCFA. Les entreprises ont jusqu'au 11 décembre pour rendre leur questionnaire ; les premiers appels d'offres sont prévus au 1er trimestre 2027.",
@@ -354,6 +355,19 @@
    ],
    "source": "La Nation",
    "url": "https://lanation.bj/actualites/agro-industrie-le-benin-cree-un-geant-marche-pour-propulser-ses-fruits-et-legumes-sur-la-scene-mondiale"
+  },
+  {
+   "date": "2027-01-01",
+   "titre": "Entrée en vigueur du nouveau barème des amendes de la Commission bancaire",
+   "detail": "À partir du 1er janvier 2027, la Commission bancaire de l'UMOA (le superviseur des banques des huit pays de la zone) applique un barème d'amendes relevé : 150 à 450 millions FCFA pour une banque, 250 à 750 millions pour une banque d'importance systémique régionale (grande banque dont la faillite menacerait toute la zone) ou une holding. Les amendes se paient sous 60 jours et alimentent le Fonds de garantie des dépôts (FGDR).",
+   "pourquoi": "Un manquement de conformité coûtera beaucoup plus cher : la mise à niveau des dispositifs doit être faite avant cette date.",
+   "preparer": [
+    "Clôturer les recommandations ouvertes des dernières inspections avant fin décembre.",
+    "Présenter au conseil d'administration l'impact potentiel du nouveau barème.",
+    "Renforcer les contrôles anti-blanchiment sur les opérations les plus risquées."
+   ],
+   "source": "Bénin Web TV",
+   "url": "https://beninwebtv.bj/umoa-sanctions-bancaires-bceao-janvier-2027/"
   },
   {
    "date": "2027-01-04",
@@ -434,6 +448,20 @@
    ],
    "source": "La Nation",
    "url": "https://lanation.bj/economie/innovation-et-systeme-de-paiement-en-afrique-de-louest-omoa-groupe-veut-deployer-son-reseau-de-guichets-automatiques-koriva"
+  },
+  {
+   "date": "2027-03-01",
+   "dateApprox": true,
+   "titre": "Pôles de développement territorial : priorités d'intervention arrêtées",
+   "detail": "Au plus tard en mars 2027, chacun des six délégués généraux des pôles de développement territorial (Nord-Ouest, Nord-Est, Centre, Sud-Est, Sud-Ouest, Grand-Nokoué) doit présenter les premières priorités de son pôle. Par exemple, le pôle Centre (Zou et Collines) est confié à Faki Adjé, ancien dirigeant de la zone industrielle de Glo-Djigbé (GDIZ). Les projets démarreront au second semestre 2027.",
+   "pourquoi": "Les priorités retenues indiqueront où se concentreront les investissements publics et privés en région, donc où placer nos efforts commerciaux.",
+   "preparer": [
+    "Rencontrer les délégués de pôle pendant leur diagnostic (décembre 2026 – février 2027).",
+    "Préparer une offre de financement adaptée aux filières de chaque pôle.",
+    "Ajuster le plan d'implantation d'agences et d'agents selon les priorités annoncées."
+   ],
+   "source": "La Nouvelle Tribune",
+   "url": "https://lanouvelletribune.info/2026/12/benin-wadagni-fixe-mars-2027-comme-echeance-aux-delegues-des-poles/"
   },
   {
    "date": "2027-06-01",
@@ -847,6 +875,51 @@
   }
  ],
  "reglementation": [
+  {
+   "date": "2026-12-03",
+   "organisme": "BCEAO / Commission bancaire de l'UMOA",
+   "titre": "Nouveau barème des amendes de la Commission bancaire : jusqu'à 750 millions FCFA dès le 1er janvier 2027",
+   "resume": "Une instruction de la BCEAO du 1er décembre 2026 fixe les sanctions pécuniaires : 150 à 450 millions FCFA pour une banque, 250 à 750 millions pour une banque d'importance systémique régionale, une compagnie financière ou une holding, 50 à 120 millions pour un établissement financier ; l'amende se paie sous 60 jours et est recouvrée pour le fonds de garantie des dépôts (FGDR).",
+   "implication": "Une défaillance de conformité (lutte anti-blanchiment, ratios, reporting) coûtera nettement plus cher à partir de 2027, d'autant qu'un groupe comme le nôtre peut relever de la catégorie systémique.",
+   "pistes": [
+    "Faire un point avec la conformité sur les constats encore ouverts des dernières missions de la Commission bancaire et fixer leur clôture avant le 31 décembre 2026.",
+    "Chiffrer, pour le comité des risques, l'exposition aux nouvelles fourchettes d'amende et prévoir une provision si nécessaire.",
+    "Renforcer les contrôles de premier niveau sur les dossiers d'ouverture de compte et les transferts, domaines les plus sanctionnés dans l'UMOA."
+   ],
+   "vigilance": "Les sanctions récentes ont visé des banques de Côte d'Ivoire, du Niger et du Togo : le régulateur montre qu'il applique effectivement les amendes.",
+   "source": "Bénin Web TV",
+   "url": "https://beninwebtv.bj/umoa-sanctions-bancaires-bceao-janvier-2027/"
+  },
+  {
+   "date": "2026-12-03",
+   "organisme": "Gouvernement du Bénin (projet de loi de finances 2027)",
+   "titre": "Budget 2027 : exonération des petits achats en ligne et TVA collectée par les plateformes",
+   "resume": "L'article 10 du projet de budget 2027 exonère de droits de douane et de TVA certains biens importés commandés en ligne, jusqu'à 300 000 FCFA de valeur en douane, à condition de passer par une plateforme locale agréée et de payer par voie électronique ; l'article 23 charge les plateformes de calculer et reverser la TVA sur les services de prestataires non résidents. Vote prévu le 8 décembre.",
+   "implication": "La condition de paiement électronique favorise les cartes, virements et portefeuilles mobiles : c'est un levier direct pour nos encaissements de commerçants en ligne et nos cartes.",
+   "pistes": [
+    "Démarcher les plateformes de commerce en ligne béninoises qui demanderont l'agrément pour leur proposer notre solution d'encaissement par carte et virement.",
+    "Préparer une campagne carte prépayée ou virtuelle « achats en ligne » ciblant les particuliers dès janvier 2027.",
+    "Proposer aux plateformes un compte de collecte dédié pour la TVA qu'elles devront reverser au fisc."
+   ],
+   "vigilance": "Le texte n'est pas encore voté et les modalités d'agrément des plateformes restent à préciser.",
+   "source": "Bénin Web TV",
+   "url": "https://beninwebtv.bj/benin-budget-2027-commerce-electronique-exoneration/"
+  },
+  {
+   "date": "2026-12-03",
+   "organisme": "CEDEAO",
+   "titre": "Transition fiscale : la CEDEAO recommande de limiter les exonérations à 2 % du PIB",
+   "resume": "Le premier rapport régional sur la transition fiscale (données 2024, dix pays dont le Bénin) relève une pression fiscale moyenne de 13,9 % du PIB contre une cible de 20 % et propose de plafonner les dépenses fiscales (exonérations, réductions) à 2 % du PIB ; le Bénin vise 16 % de pression fiscale en 2029.",
+   "implication": "À moyen terme, les avantages fiscaux dont bénéficient certains clients (zones franches, codes d'investissement) pourraient être réduits, ce qui pèserait sur leur trésorerie et leur capacité de remboursement.",
+   "pistes": [
+    "Repérer dans le portefeuille les entreprises dont la rentabilité dépend fortement d'exonérations et en tenir compte dans l'analyse de crédit.",
+    "Proposer aux entreprises clientes des produits de gestion de trésorerie fiscale (dépôts à terme calés sur les échéances d'impôt).",
+    "Suivre la transposition de ces recommandations dans les prochaines lois de finances béninoises."
+   ],
+   "vigilance": "Il s'agit de recommandations sans effet immédiat : aucune décision ne doit être anticipée sans texte national.",
+   "source": "Bénin Web TV",
+   "url": "https://beninwebtv.bj/cedeao-transition-fiscale-plafond-depenses-fiscales-benin/"
+  },
   {
    "date": "2026-12-02",
    "organisme": "BCEAO / Commission bancaire",
@@ -1398,36 +1471,6 @@
     "Suivre la décision de la BCE du 29 octobre pour ajuster la politique de taux des dépôts."
    ],
    "vigilance": "Hausse des taux de la BCE : écart à surveiller pour la trésorerie en devises."
-  },
-  {
-   "date": "2026-08-31",
-   "organisme": "Commission bancaire de l'UMOA",
-   "titre": "Sanctions renforcées dans le rapport 2025",
-   "resume": "30 blâmes, 6 avertissements et 35 sanctions pécuniaires prononcés, très majoritairement contre des établissements de crédit.",
-   "implication": "La supervision se durcit : la conformité et la qualité des déclarations réglementaires restent un sujet de direction générale.",
-   "source": "L'Intégration",
-   "url": "https://l-integration.com/2026/08/31/la-commission-bancaire-de-lumoa-durcit-les-sanctions/",
-   "pistes": [
-    "Faire un point sur la qualité et les délais des déclarations réglementaires.",
-    "Renforcer les contrôles de conformité sur les nouveaux produits numériques.",
-    "Désigner un responsable du suivi des recommandations des missions de supervision."
-   ],
-   "vigilance": "Risque d'image en cas de sanction publique."
-  },
-  {
-   "date": "2026-01-29",
-   "organisme": "GIM-UEMOA / BCEAO",
-   "titre": "Décision n°31 : routage régional des cartes internationales",
-   "resume": "Visa, Mastercard et UnionPay doivent traiter dans la zone les transactions domestiques réalisées avec leurs cartes, à partir du 31 mars 2026.",
-   "implication": "Impact sur les coûts et les circuits de traitement monétique de la banque.",
-   "source": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/01/29/uemoa-les-cartes-visa-et-mastercard-ont-90-jours-pour-se-conformer/",
-   "pistes": [
-    "Vérifier l'impact sur les coûts de traitement des cartes Visa et Mastercard.",
-    "Promouvoir les cartes et l'e-commerce régional traités dans la zone.",
-    "Négocier avec les réseaux de cartes les conditions tarifaires du traitement régional."
-   ],
-   "vigilance": "Interruptions de service possibles pendant les migrations techniques."
   }
  ],
  "economie": {
@@ -1610,6 +1653,27 @@
     "url": "https://www.pressafrik.com/%E2%80%8BEconomies-de-l-AES-des-perspectives-au-vert-malgre-les-defis-securitaires-et-energetiques_a315486.html"
    },
    {
+    "date": "2026-12-03",
+    "titre": "Administration numérique : le Bénin 142e mondial (+4 places)",
+    "resume": "Indice ONU en hausse de 22 % à 0,559, porté par les services publics en ligne ; 20e rang africain.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/benin-classement-onu-administration-numerique-egdi-2026/"
+   },
+   {
+    "date": "2026-12-03",
+    "titre": "Nigeria : le naira gagne 3,6 % depuis janvier",
+    "resume": "La banque centrale a vendu davantage de devises (4,8 milliards de dollars d'interventions) pour freiner la dépréciation.",
+    "source": "BusinessDay",
+    "url": "https://businessday.ng/business-economy/article/cbns-4-8bn-intervention-slows-naira-depreciation/"
+   },
+   {
+    "date": "2026-12-03",
+    "titre": "CEDEAO : pression fiscale moyenne de 13,9 % du PIB",
+    "resume": "Loin de la cible régionale de 20 % ; le Bénin vise 16 % en 2029.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/cedeao-transition-fiscale-plafond-depenses-fiscales-benin/"
+   },
+   {
     "date": "2026-12-02",
     "titre": "Côte d'Ivoire : 96,4 milliards FCFA levés sur le marché des titres publics",
     "resume": "Rendements moyens de 4,01 % à un an et de 7,17 % à sept ans.",
@@ -1671,6 +1735,13 @@
     "resume": "Le taux de base des prêts bancaires perd 1,24 point en un mois après la baisse du taux directeur de la Banque du Ghana.",
     "source": "MyJoyOnline",
     "url": "https://www.myjoyonline.com/ghana-reference-rate-plunges-to-8-77-boosting-prospects-for-cheaper-loans/"
+   },
+   {
+    "date": "2026-12-02",
+    "titre": "Zone euro : inflation à 3,7 % en novembre",
+    "resume": "Après 4 % en octobre ; énergie +18 % sur un an. Décision de la BCE le 17 décembre, à suivre pour l'euro et donc le franc CFA.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/zone-euro-inflation-novembre-2026-energie/"
    },
    {
     "date": "2026-12-01",
@@ -1839,34 +1910,6 @@
     "resume": "Axé sur les compétences et l'emploi des jeunes filles sur dix ans, il reste soumis à l'approbation du conseil d'administration de la Banque mondiale.",
     "source": "Togo First",
     "url": "https://www.togofirst.com/fr/social/3011-20803-togo-la-banque-mondiale-prepare-un-programme-de-200-millions-pour-lemploi-des-jeunes-filles"
-   },
-   {
-    "date": "2026-11-26",
-    "titre": "Togo : budget 2027 de 2 684 milliards FCFA adopté par les députés",
-    "resume": "Le budget recule de 2,5 % par rapport à 2026, avec une croissance prévue de 6,5 % en 2027 ; le collectif 2026 relève le déficit à 3,4 % du PIB contre 3 % prévu.",
-    "source": "Togo First",
-    "url": "https://www.togofirst.com/fr/gouvernance-economique/2711-20780-togo-l-assemblee-nationale-adopte-le-budget-2027-de-2684-milliards-fcfa"
-   },
-   {
-    "date": "2026-11-26",
-    "titre": "UEMOA : 11 200 milliards FCFA levés par les États sur le marché des titres publics en 2026",
-    "resume": "UMOA-Titres indique que le total pourrait atteindre 12 500 milliards FCFA fin 2026, soit environ 16 % du PIB de l'Union ; l'encours de dette des États est estimé entre 23 000 et 24 000 milliards FCFA.",
-    "source": "APS via allAfrica",
-    "url": "https://fr.allafrica.com/stories/202611260333.html"
-   },
-   {
-    "date": "2026-11-26",
-    "titre": "Bourse régionale : le BRVM Composite tombe à 453,57 points",
-    "resume": "Dixième séance de baisse d'affilée le 26 novembre (−2,41 %), avec une capitalisation des actions ramenée à 17 787 milliards FCFA.",
-    "source": "Le Jecos",
-    "url": "https://lejecos.com/BRVM-10eme-journee-de-baisse-ininterrompue-des-indices-phares-de-la-Bourse-ce-jeudi-26-novembre-2026_a31913.html"
-   },
-   {
-    "date": "2026-11-26",
-    "titre": "Budget 2027 : les ministères défendent leurs crédits devant les députés",
-    "resume": "Le 25 novembre, la Santé (174,8 milliards FCFA) et la Décentralisation (62,9 milliards, dont 32,7 milliards d'investissement) ont présenté leurs budgets en commission, avant le vote en plénière prévu le 8 décembre.",
-    "source": "Bénin Web TV",
-    "url": "https://beninwebtv.bj/loi-de-finances-exercise-2027-17482-milliards-de-fcfa-pour-le-ministere-de-la-sante/"
    }
   ]
  },
@@ -2194,6 +2237,20 @@
    "vigilance": "Ces cartes élargissent les possibilités de fraude interne si les contrôles de dépenses et la connaissance du client ne suivent pas.",
    "source": "TechAfrica News",
    "url": "https://techafricanews.com/2026/12/01/miden-and-visa-partner-to-expand-virtual-commercial-cards-for-african-businesses/"
+  },
+  {
+   "date": "2026-12-01",
+   "titre": "Fraude : l'IA et les attaques contre les prestataires en forte hausse selon Visa",
+   "resume": "Le rapport de Visa sur les menaces de paiement relève une hausse de 62 % des incidents visant des tiers (prestataires, sous-traitants) et plus de 1,4 milliard de dollars de fraudes potentielles repérées par son service anti-arnaque, avec un recours croissant à l'IA par les fraudeurs.",
+   "implication": "Nos partenaires techniques (processeurs, agrégateurs, fintechs connectées) deviennent un point d'entrée privilégié des fraudeurs, au-delà de nos propres systèmes.",
+   "pistes": [
+    "Recenser les prestataires connectés à nos systèmes de paiement et exiger d'eux un niveau minimal de sécurité contrôlé chaque année.",
+    "Tester un outil de détection de fraude en temps réel fondé sur l'IA pour les opérations carte et mobile.",
+    "Lancer une campagne de sensibilisation des clients aux arnaques par usurpation (faux conseillers, faux SMS)."
+   ],
+   "vigilance": "La hausse des plafonds et la rapidité des paiements instantanés réduisent le temps disponible pour bloquer une fraude.",
+   "source": "Visa (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412826/0/fr/un-rapport-visa-la-fraude-facilit%C3%A9e-par-l-ia-et-les-attaques-visant-des-tiers-s-amplifient-dans-le-monde-alors-que-de-nouvelles-menaces-%C3%A9mergent-au-canada.html"
   },
   {
    "date": "2026-11-30",
@@ -2656,20 +2713,6 @@
    "vigilance": "Les stablecoins restent hors du cadre de la BCEAO : toute exposition directe expose à des risques de blanchiment et de change à suivre de près.",
    "source": "Consumer Finance Monitor (Ballard Spahr)",
    "url": "https://www.consumerfinancemonitor.com/2026/11/18/occ-issues-final-genius-act-rule-establishing-a-federal-framework-for-payment-stablecoin-issuers/"
-  },
-  {
-   "date": "2026-11-18",
-   "titre": "BCE : l'intelligence artificielle devient un risque pour tout le système financier",
-   "resume": "La Revue de stabilité financière de novembre de la BCE juge les risques élevés : valorisations des valeurs de l'IA financées de plus en plus par la dette, déficits publics et tensions géopolitiques ; les banques européennes restent jugées solides.",
-   "implication": "Un choc sur les marchés mondiaux (correction des valeurs de l'IA, hausse des taux sur les dettes publiques) renchérirait les financements en devises et les lignes de nos correspondants, et pèserait sur les clients exportateurs.",
-   "pistes": [
-    "Tester nos besoins de refinancement en euros et en dollars dans un scénario de choc de marché, avec les équipes Trésorerie du groupe",
-    "Proposer aux importateurs et exportateurs béninois des couvertures de change et de taux simples avant une éventuelle volatilité",
-    "Encadrer nos propres usages de l'IA (fraude, crédit) par une charte de gouvernance inspirée des attentes des superviseurs"
-   ],
-   "vigilance": "Les effets passeraient d'abord par les taux et le dollar : surveiller les conditions de nos lignes de financement extérieur.",
-   "source": "Banque de France (communiqué BCE)",
-   "url": "https://www.banque-france.fr/en/press-release/risks-ai-valuations-fiscal-imbalances-and-geoeconomic-tensions-weigh-financial-stability-outlook"
   }
  ],
  "marche": {
@@ -3037,9 +3080,9 @@
    {
     "nom": "BIIC",
     "code": "BICB",
-    "cours": "7 600",
-    "detail": "+0,6 % sur la séance du 2 décembre (7 555 FCFA le 1er décembre), après +7,09 % la veille ; bénéfice de 21,2 milliards FCFA sur neuf mois (+64 %).",
-    "url": "https://www.sikafinance.com/marches/cotation_BICB.bj"
+    "cours": "7 595",
+    "detail": "+0,53 % sur la séance du 2 décembre selon la cote officielle de la BRVM (2 333 titres échangés) ; bénéfice de 21,2 milliards FCFA sur neuf mois (+64 %). Cours du 3 décembre non encore publié.",
+    "url": "https://www.brvm.org/fr/bicb"
    },
    {
     "nom": "Bank of Africa Bénin",
@@ -3056,10 +3099,38 @@
     "url": "https://www.richbourse.com/common/mouvements/index/ETIT"
    }
   ],
-  "source": "BRVM, séance du 2 décembre 2026 ; Le Jecos (BRVM Composite 480,43 points, +2,49 %) ; Sika Finance (BICB, BOAB) ; Richbourse (ETIT)",
+  "source": "BRVM, cote officielle de la séance du 2 décembre 2026 (cours par titre) ; le 3 décembre, l'indice composite a gagné 1,08 % à 485,62 points (Le Jecos), cours par titre non encore disponibles",
   "url": "https://www.lejecos.com/BRVM-La-capitalisation-du-marche-des-actions-augmente-de-pres-de-957-milliards-FCFA-en-l-espace-de-deux-journees-de_a31949.html"
  },
  "opportunites": [
+  {
+   "date": "2026-12-03",
+   "titre": "Agriculture : le FNDA dépasse 94 milliards FCFA de financements et reçoit 15 millions d'euros de l'Allemagne",
+   "resume": "Le Fonds national de développement agricole a financé 12 156 projets pour plus de 94 milliards FCFA à fin septembre 2026 (13 milliards en 2022) ; un don de la KfW de 15 millions d'euros va le refinancer et l'assurance agricole, dont l'État paie 80 % des primes, doit couvrir 122 000 producteurs en 2026-2027.",
+   "implication": "Le FNDA partage le risque avec les banques partenaires : chaque nouvelle ressource élargit le volume de crédits agricoles que nous pouvons accorder avec garantie ou bonification.",
+   "pistes": [
+    "Vérifier notre convention avec le FNDA et négocier une part de la nouvelle enveloppe refinancée par la KfW.",
+    "Monter avec le FNDA une offre de crédit de campagne pour les coopératives de riz et de coton assurées, avec domiciliation des paiements de récolte chez nous.",
+    "Proposer le paiement des indemnités d'assurance agricole sur comptes ou portefeuilles mobiles liés à la banque."
+   ],
+   "vigilance": "Le crédit agricole reste exposé aux aléas climatiques et aux variations de prix, comme la récente flambée du maïs.",
+   "source": "La Nouvelle Tribune",
+   "url": "https://lanouvelletribune.info/2026/12/agriculture-au-benin-le-fnda-fait-passer-les-financements-de-13-a-94-milliards-fcfa-en-quatre-ans/"
+  },
+  {
+   "date": "2026-12-03",
+   "titre": "Pôles de développement territorial : priorités fixées d'ici mars 2027, projets au second semestre 2027",
+   "resume": "Les six délégués généraux nommés le 2 décembre (Nord-Ouest, Nord-Est, Centre, Sud-Est, Sud-Ouest, Grand-Nokoué), rattachés à la présidence, doivent arrêter leurs priorités au plus tard en mars 2027 ; les premiers projets démarreront entre juillet et décembre 2027 dans les 77 communes.",
+   "implication": "Ces pôles vont orienter des investissements régionaux (agro-industrie, infrastructures, services) qui auront besoin de banques présentes hors de Cotonou.",
+   "pistes": [
+    "Désigner un correspondant de la banque pour chaque pôle et rencontrer les délégués pendant la phase de diagnostic.",
+    "Cartographier nos agences et points de service face aux six pôles pour cibler les zones à renforcer.",
+    "Préparer une offre de financement des PME sous-traitantes des futurs projets régionaux."
+   ],
+   "vigilance": "Les délégués n'ont pas autorité sur les maires et préfets : les projets pourraient tarder si la coordination locale est lente.",
+   "source": "La Nouvelle Tribune",
+   "url": "https://lanouvelletribune.info/2026/12/benin-wadagni-fixe-mars-2027-comme-echeance-aux-delegues-des-poles/"
+  },
   {
    "date": "2026-12-02",
    "titre": "32 367 aspirants enseignants deviennent agents de l'État, avec des salaires relevés de 47 à 51 %",
@@ -3115,6 +3186,20 @@
    "vigilance": "Les délais réels de délivrance et la qualité des titres restent à vérifier avant d'assouplir nos critères de garantie.",
    "source": "La Nouvelle Tribune",
    "url": "https://lanouvelletribune.info/2026/12/conseil-des-ministres-du-2-decembre-2026-de-grandes-decisions-pour-les-ame-et-le-foncier-une-vague-de-nominations/"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Marchés modernes : nouvelle direction pour l'agence qui gère 21 marchés",
+   "resume": "Armand Ologoudou, administrateur délégué depuis 2023, devient directeur général de l'ANaGeM, qui exploite 21 marchés modernes ; certaines redevances rentrent moins que prévu et une deuxième phase couvrira des marchés secondaires.",
+   "implication": "La faiblesse du recouvrement des redevances ouvre la porte à des solutions d'encaissement numérique, et les milliers de commerçants installés forment une clientèle à bancariser.",
+   "pistes": [
+    "Proposer à l'ANaGeM une solution de collecte des loyers et redevances par paiement mobile et virement instantané PI-SPI.",
+    "Déployer dans les marchés modernes une offre de compte et de petit crédit pour les commerçants, avec agents sur place.",
+    "Étudier le financement des aménagements de la deuxième phase avec l'agence."
+   ],
+   "vigilance": "Les commerçants des marchés sont aussi la cible prioritaire des opérateurs de mobile money, déjà très présents.",
+   "source": "Bénin Web TV",
+   "url": "https://beninwebtv.bj/benin-armand-ologoudou-anagem-marches-modernes/"
   },
   {
    "date": "2026-12-01",
@@ -3577,48 +3662,6 @@
    "vigilance": "Après une telle hausse, une correction des cours est possible : les clients particuliers doivent être informés des risques.",
    "source": "Agence Ecofin",
    "url": "https://www.ecofinagency.com/insights/1411-60818-africa-s-stock-markets-are-booming-but-few-new-companies-are-getting-in"
-  },
-  {
-   "date": "2026-11-13",
-   "titre": "Carburant : des stations agréées qui doivent financer plus de stocks",
-   "resume": "Les ventes des stations officielles passent d'environ 270 000 à plus de 600 000 litres par jour, avec des pics à 2,5 millions, à mesure que l'essence informelle recule.",
-   "implication": "Le besoin de trésorerie des distributeurs pétroliers et des gérants de stations augmente fortement.",
-   "pistes": [
-    "Proposer des lignes de financement de stocks adossées aux enlèvements aux dépôts pétroliers.",
-    "Installer des terminaux de paiement et le virement instantané dans les stations clientes.",
-    "Financer l'ouverture de stations dans les zones où le réseau formel est absent."
-   ],
-   "vigilance": "La politique d'approvisionnement depuis le Nigeria peut évoluer vite et retourner la situation.",
-   "source": "Le Matinal",
-   "url": "https://lematinal.bj/tensions-autour-du-carburant-au-benin-le-formel-a-lheure-du-grand-tournant/"
-  },
-  {
-   "date": "2026-11-13",
-   "titre": "Écoles agricoles : 27,7 milliards FCFA de chantiers",
-   "resume": "Cinq écoles agricoles ont été attribuées à des groupes chinois, dont 12,16 milliards FCFA pour Kétou et Zangnanado (15 mois de travaux).",
-   "implication": "Les attributaires et leurs sous-traitants béninois auront besoin de cautions, d'avances et de paiements locaux.",
-   "pistes": [
-    "Proposer aux attributaires cautions de bonne exécution et garanties de restitution d'avance.",
-    "Cibler les sous-traitants locaux (matériaux, transport) avec des crédits de préfinancement de marchés.",
-    "Offrir la gestion de la paie des ouvriers sur les chantiers par compte ou mobile money."
-   ],
-   "vigilance": "Les grands groupes étrangers travaillent souvent avec leurs banques habituelles : il faut viser surtout la sous-traitance locale.",
-   "source": "La Marina",
-   "url": "https://lamarina.bj/2026/11/13/benin-ce-que-va-couter-la-construction-des-ecoles-agricoles-de-ketou-et-zangnanado/"
-  },
-  {
-   "date": "2026-11-13",
-   "titre": "Internet fixe moins cher : plus de PME raccordées à la banque en ligne",
-   "resume": "Selon les grilles de l'ARCEP, la SBIN a ramené son forfait fibre 50 Mb/s de 24 900 à 14 900 FCFA par mois entre juin et septembre 2026 et propose un 100 Mb/s à 24 900 FCFA.",
-   "implication": "Une connexion fixe plus abordable lève un frein à l'usage de la banque en ligne et des paiements numériques par les PME et les commerces.",
-   "pistes": [
-    "Proposer aux PME nouvellement raccordées une offre groupée : banque en ligne entreprise, terminal de paiement et encaissement PI-SPI.",
-    "Étudier un partenariat avec la SBIN (offre de bienvenue pour nos clients entreprises ou paiement des factures par nos canaux).",
-    "Former les chargés de clientèle PME à accompagner la mise en service de la banque en ligne lors du raccordement."
-   ],
-   "vigilance": "La baisse ne concerne que les zones couvertes par la fibre ; l'effet sur l'usage restera concentré dans les grandes villes.",
-   "source": "Bénin Web TV",
-   "url": "https://beninwebtv.bj/internet-fixe-au-benin-la-sbin-abaisse-de-40-son-tarif-a-50-mb-s/"
   }
  ],
  "historique": {
@@ -3822,7 +3865,7 @@
    },
    {
     "date": "2026-12-02",
-    "BICB": 7600,
+    "BICB": 7595,
     "BOAB": 8255,
     "ETIT": 50
    }
@@ -4513,9 +4556,134 @@
   "Centre de développement de l'OCDE": "Plateforme de l'OCDE ouverte aux pays non membres, consacrée aux politiques de développement et à l'échange d'analyses économiques.",
   "jeton de dépôt": "Version numérique (tokenisée) d'un dépôt bancaire classique, émise par une banque sur une blockchain et garantie comme un dépôt ordinaire.",
   "balance commerciale": "Différence entre la valeur des exportations et celle des importations d'un pays ; on parle de déficit quand le pays achète plus qu'il ne vend à l'étranger.",
-  "BAT": "Bon assimilable du Trésor : titre de dette à court terme (moins de deux ans) émis par un État de l'UEMOA, souvent acheté par les banques."
+  "BAT": "Bon assimilable du Trésor : titre de dette à court terme (moins de deux ans) émis par un État de l'UEMOA, souvent acheté par les banques.",
+  "Banque d'importance systémique": "Banque dont la taille ou les liens avec les autres établissements sont tels que sa défaillance menacerait la stabilité financière de toute la zone ; elle est soumise à des exigences renforcées.",
+  "FGDR": "Fonds de garantie des dépôts et de résolution dans l'UMOA : il indemnise les déposants en cas de faillite d'une banque et finance son redressement.",
+  "Dépense fiscale": "Manque à gagner pour l'État lié aux exonérations, réductions ou taux préférentiels d'impôt accordés à certaines activités ou entreprises.",
+  "Acompte d'IS": "Versement anticipé de l'impôt sur les sociétés, calculé sur l'impôt de l'année précédente et payé en plusieurs fractions avant le solde.",
+  "EGDI": "Indice de développement de l'administration en ligne publié par l'ONU tous les deux ans, qui mesure les services publics numériques, les télécommunications et le capital humain.",
+  "ANaGeM": "Agence nationale de gestion des marchés du Bénin, qui exploite les marchés modernes construits par l'État.",
+  "KfW": "Banque publique de développement allemande, qui finance des projets et des fonds dans les pays partenaires."
  },
  "journal": [
+  {
+   "date": "2026-12-04",
+   "synthese": "La BCEAO durcit le barème des amendes bancaires (jusqu'à 750 millions FCFA dès janvier 2027) ; au Bénin, l'actualité est fiscale — déclarations et acompte d'impôt au 10 décembre, exonération des petits achats en ligne dans le budget 2027 — tandis que le fonds agricole FNDA franchit 94 milliards FCFA et que la Bourse régionale enchaîne une troisième hausse.",
+   "articles": [
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-03",
+     "titre": "Banques de l'UMOA : des amendes pouvant atteindre 750 millions FCFA à partir de janvier 2027",
+     "resume": "Une instruction de la BCEAO du 1er décembre fixe le nouveau barème des sanctions de la Commission bancaire : 150 à 450 millions FCFA pour une banque ordinaire, 250 à 750 millions pour les banques d'importance systémique et les holdings, à payer sous 60 jours au profit du fonds de garantie des dépôts.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/umoa-sanctions-bancaires-bceao-janvier-2027/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-03",
+     "titre": "Impôts : déclaration des locaux et 4e acompte de l'impôt sur les sociétés avant le 10 décembre",
+     "resume": "Propriétaires, principaux locataires et gérants doivent déclarer l'occupation de leurs locaux (même vides) d'ici le 10 décembre ; les entreprises versent le même jour le dernier quart de leur impôt sur les sociétés.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/benin-impots-declaration-locataires-10-decembre-2026/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-03",
+     "titre": "Budget 2027 : achats en ligne jusqu'à 300 000 FCFA exonérés sous conditions",
+     "resume": "Le projet de loi de finances exonère de droits de douane et de TVA certains biens commandés en ligne via une plateforme locale agréée et payés électroniquement ; il fait aussi collecter par les plateformes la TVA sur les services de prestataires étrangers. Vote prévu le 8 décembre.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/benin-budget-2027-commerce-electronique-exoneration/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-03",
+     "titre": "Financement agricole : le FNDA dépasse 94 milliards FCFA pour plus de 12 000 projets",
+     "resume": "Le Fonds national de développement agricole est passé de 13 milliards FCFA de financements en 2022 à plus de 94 milliards fin septembre 2026 ; il reçoit un don allemand (KfW) de 15 millions d'euros et vise 122 000 producteurs assurés en 2026-2027.",
+     "source": "La Nouvelle Tribune",
+     "url": "https://lanouvelletribune.info/2026/12/agriculture-au-benin-le-fnda-fait-passer-les-financements-de-13-a-94-milliards-fcfa-en-quatre-ans/"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-03",
+     "titre": "CEDEAO : plafonner les exonérations fiscales à 2 % du PIB",
+     "resume": "Le premier rapport régional sur la transition fiscale relève une pression fiscale moyenne de 13,9 % du PIB, loin de l'objectif de 20 % ; le Bénin vise 16 % en 2029 contre 14,5 % en 2026. Ce sont des recommandations, pas encore des règles.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/cedeao-transition-fiscale-plafond-depenses-fiscales-benin/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-03",
+     "titre": "Pôles de développement : premières priorités attendues d'ici mars 2027",
+     "resume": "Le président Wadagni a fixé aux six délégués généraux nommés le 2 décembre l'échéance de mars 2027 pour arrêter leurs priorités ; les premiers projets doivent démarrer au second semestre 2027 dans les 77 communes.",
+     "source": "La Nouvelle Tribune",
+     "url": "https://lanouvelletribune.info/2026/12/benin-wadagni-fixe-mars-2027-comme-echeance-aux-delegues-des-poles/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-03",
+     "titre": "Administration numérique : le Bénin gagne quatre places au classement de l'ONU (142e)",
+     "resume": "L'indice de l'ONU passe de 0,458 à 0,559 grâce surtout aux services publics en ligne ; le Bénin est 20e en Afrique et entre dans le groupe des pays à indice élevé.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/benin-classement-onu-administration-numerique-egdi-2026/"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-03",
+     "titre": "BRVM : troisième séance de hausse, l'indice composite à 485,62 points",
+     "resume": "L'indice composite gagne 1,08 % le 3 décembre avec 2 milliards FCFA échangés ; la capitalisation des actions atteint 19 044 milliards FCFA.",
+     "source": "Le Jecos",
+     "url": "https://www.lejecos.com/BRVM-Troisieme-journee-de-hausse-ininterrompue-des-indices-phares-ce-jeudi-3-decembre-2026_a31961.html"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-04",
+     "titre": "Bloomfield confirme la note A+ de la Loterie nationale du Bénin",
+     "resume": "L'agence maintient la note long terme A+ et court terme A1−, perspective stable, jusqu'au 31 juillet 2027, malgré un résultat net 2025 en baisse à 4,6 milliards FCFA.",
+     "source": "Matin Libre",
+     "url": "https://matinlibre.com/2026/12/04/notation-financiere-bloomfield-maintient-le-a-et-le-a1%e2%88%92-de-la-lnb-avec-perspective-stable/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-04",
+     "titre": "Journées scientifiques de l'économie béninoise : croissance et inclusion au menu",
+     "resume": "La 7e édition, ouverte le 3 décembre à Cotonou par le ministère de l'Économie et des Finances, réunit chercheurs et décideurs autour du prix Nobel Philippe Aghion sur l'innovation et la croissance inclusive.",
+     "source": "Matin Libre",
+     "url": "https://matinlibre.com/2026/12/04/jseb-2026-chercheurs-et-decideurs-appeles-a-transformer-la-croissance-en-prosperite-pour-tous/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-02",
+     "titre": "Marchés modernes : Armand Ologoudou nommé à la tête de l'ANaGeM",
+     "resume": "L'agence publique qui gère 21 marchés modernes passe sous la direction de son administrateur délégué ; certaines redevances restent inférieures aux attentes et une deuxième phase visera les marchés secondaires.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/benin-armand-ologoudou-anagem-marches-modernes/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-03",
+     "titre": "Nigeria : 4,8 milliards de dollars d'interventions de la banque centrale freinent la baisse du naira",
+     "resume": "Les ventes de devises accrues de la banque centrale ont ralenti la dépréciation du naira, qui gagne 3,6 % depuis le début de l'année.",
+     "source": "BusinessDay",
+     "url": "https://businessday.ng/business-economy/article/cbns-4-8bn-intervention-slows-naira-depreciation/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-03",
+     "titre": "Propriété intellectuelle : l'OAPI prépare la succession de son directeur général",
+     "resume": "Réunis à Abidjan, les 17 États membres, dont le Bénin, désignent le successeur de Denis Bohoussou et font le point sur un dispositif de financement des inventeurs.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/oapi-abidjan-succession-denis-bohoussou-financement-innovation-decembre-2026/"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-12-02",
+     "titre": "Zone euro : l'inflation ralentit à 3,7 % en novembre",
+     "resume": "L'estimation d'Eurostat montre une baisse depuis 4 % en octobre, mais l'énergie reste en hausse de 18 % sur un an ; la BCE décide de ses taux le 17 décembre.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/zone-euro-inflation-novembre-2026-energie/"
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "synthese": "La BCEAO a gardé son taux directeur à 3 % et pousse les microfinances vers le paiement instantané ; au Bénin, le déficit commercial se creuse à 414 milliards FCFA au troisième trimestre et l'État recrute plus de 32 000 enseignants, tandis que le Nigeria refond ses règles de change et que la Bourse régionale poursuit son rebond.",
