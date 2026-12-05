@@ -1,5 +1,5 @@
 {
- "derniereMaj": "2026-12-04T12:18:01Z",
+ "derniereMaj": "2026-12-05T05:17:44Z",
  "brief": {
   "periode": "Semaine du 30 novembre 2026",
   "titre": "BCEAO : taux maintenu à 3 %, Coris en Bourse et nouvelles obligations en ligne au 1er décembre",
@@ -876,6 +876,36 @@
  ],
  "reglementation": [
   {
+   "date": "2026-12-01",
+   "organisme": "BCEAO",
+   "titre": "Paiement instantané : la BCEAO homologue une deuxième banque pour l'interface PI-SPI des entreprises",
+   "resume": "La liste des banques dotées d'une API (interface de programmation) homologuée pour la plateforme de paiement instantané PI-SPI, actualisée le 1er décembre, compte désormais la succursale togolaise de la Banque de développement du Mali aux côtés d'Ecobank ; l'homologation ne vaut pas autorisation d'offrir le service au public.",
+   "implication": "L'avance d'Ecobank sur les API de paiement instantané pour entreprises commence à être rattrapée : l'argument commercial reste fort au Bénin tant que les concurrents locaux ne sont pas homologués.",
+   "pistes": [
+    "Démarcher dès maintenant les grands facturiers béninois (distribution, énergie, assurances, écoles privées) avec une offre d'encaissement instantané par API avant l'arrivée des concurrents.",
+    "Proposer aux fintechs et agrégateurs locaux (FedaPay, KkiaPay) un raccordement à PI-SPI via notre API, en échange de flux de règlement domiciliés chez nous.",
+    "Suivre chaque mise à jour de la liste BCEAO pour repérer les banques béninoises qui s'apprêtent à être homologuées."
+   ],
+   "vigilance": "Une fois plusieurs banques homologuées, la différence se fera sur la tarification et la qualité de service : éviter de construire l'offre sur la seule exclusivité.",
+   "source": "Togo First",
+   "url": "https://www.togofirst.com/fr/finance/0412-20863-togo-la-bdm-rejoint-ecobank-parmi-les-banques-dotees-d-une-api-homologuee-pour-pi-spi"
+  },
+  {
+   "date": "2026-12-02",
+   "organisme": "Banque centrale du Nigeria (CBN)",
+   "titre": "Nigeria : nouveau cadre pour les sociétés de transfert d'argent international (IMTO)",
+   "resume": "En vigueur depuis le 2 décembre, il fixe à 20 millions de nairas les frais annuels de renouvellement des opérateurs principaux, interdit le change et le service direct aux clients aux agrégateurs et sous-agents, et laisse 30 jours pour régulariser les partenariats avec des opérateurs étrangers non agréés.",
+   "implication": "Les transferts de la diaspora et les flux commerciaux Nigeria–Bénin passant par des intermédiaires pourraient se concentrer sur les opérateurs agréés et les banques.",
+   "pistes": [
+    "Vérifier que nos partenaires de transfert d'argent au Nigeria restent agréés selon le nouveau cadre et ajuster les accords si nécessaire.",
+    "Promouvoir auprès des commerçants frontaliers (Sèmè, Malanville) les transferts bancaires régionaux du réseau du groupe comme alternative aux circuits informels.",
+    "Préparer un message aux clients bénéficiaires de transferts depuis le Nigeria en cas d'interruption chez un partenaire."
+   ],
+   "vigilance": "Une période de régularisation de 30 jours peut provoquer des suspensions temporaires de certains corridors.",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/03/cbn-sets-n20-million-annual-renewal-fee-for-imtos-tightens-remittance-rule/"
+  },
+  {
    "date": "2026-12-03",
    "organisme": "BCEAO / Commission bancaire de l'UMOA",
    "titre": "Nouveau barème des amendes de la Commission bancaire : jusqu'à 750 millions FCFA dès le 1er janvier 2027",
@@ -1441,36 +1471,6 @@
     "Étudier une offre de compte bancaire simplifié destinée aux clients dont le solde wallet approche les nouveaux plafonds."
    ],
    "vigilance": "Baisse des dépôts de la clientèle de détail."
-  },
-  {
-   "date": "2026-10-02",
-   "organisme": "BCEAO",
-   "titre": "PI-SPI rendu obligatoire et tarifs révisés",
-   "resume": "Le communiqué du 2 octobre rend la plateforme obligatoire à partir du 2 novembre et fait de nouveaux usages un objectif explicite.",
-   "implication": "Opportunité de construire de nouveaux services au-dessus de PI-SPI (paiement marchand, paiements de masse, demandes de paiement).",
-   "source": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/10/04/la-bceao-rend-pi-spi-obligatoire-revoit-ses-tarifs-et-pose-enfin-la-question-de-nouveaux-services-financiers-adosses-a-la-plateforme/",
-   "pistes": [
-    "Préparer une offre de paiement marchand par QR code adossée à PI-SPI.",
-    "Proposer aux entreprises et à l'État le paiement des salaires en instantané.",
-    "Valoriser auprès des entreprises l'API PI-SPI Business de la banque, seule approuvée au Bénin selon la presse."
-   ],
-   "vigilance": "Concurrence frontale des wallets sur les virements du quotidien."
-  },
-  {
-   "date": "2026-09-09",
-   "organisme": "BCEAO",
-   "titre": "Taux directeur maintenu à 3 %",
-   "resume": "Le Comité de politique monétaire laisse ses taux inchangés, avec une inflation attendue autour de 1 % en 2026 dans l'UEMOA.",
-   "implication": "Conditions de refinancement stables à court terme, alors que la BCE a relevé ses taux.",
-   "source": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/09/09/uemoa-la-bceao-maintient-ses-taux-directeurs-linflation-attendue-a-1-en-2026/",
-   "pistes": [
-    "Profiter de la stabilité du refinancement pour relancer le crédit aux entreprises.",
-    "Revoir la rémunération des dépôts à terme pour rester compétitif face à UBA ou BSIC.",
-    "Suivre la décision de la BCE du 29 octobre pour ajuster la politique de taux des dépôts."
-   ],
-   "vigilance": "Hausse des taux de la BCE : écart à surveiller pour la trésorerie en devises."
   }
  ],
  "economie": {
@@ -1631,6 +1631,27 @@
    }
   ],
   "actus": [
+   {
+    "date": "2026-12-04",
+    "titre": "Burkina Faso : excédent budgétaire de 210 milliards FCFA à fin septembre",
+    "resume": "Recettes supérieures de 12,4 % à l'objectif sur neuf mois (3 073 milliards FCFA).",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/burkina-faso-excedent-budgetaire-septembre-2026/"
+   },
+   {
+    "date": "2026-12-03",
+    "titre": "Mali : 80 milliards FCFA d'obligations pour la filière coton",
+    "resume": "Deux emprunts (6,35 % sur sept ans et 3,50 % sur trois ans) pour couvrir les déficits de la CMDT.",
+    "source": "Agence Ecofin",
+    "url": "https://www.ecofinagency.com/news-finances/0312-61449-mali-to-raise-132-million-on-regional-bond-market-to-cover-cotton-sector-funding-shortfalls"
+   },
+   {
+    "date": "2026-12-03",
+    "titre": "Port de Cotonou : chantier d'un centre de formation de 5 millions d'euros",
+    "resume": "Première phase de dix mois cofinancée par le port et l'Union européenne ; 15 millions d'euros promis par le Luxembourg pour la suite.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/port-cotonou-centre-formation-metiers-portuaires-travaux-decembre-2026/"
+   },
    {
     "date": "2026-12-04",
     "titre": "Douane : 861 milliards FCFA de recettes en 2025 (+19 %)",
@@ -1889,27 +1910,6 @@
     "resume": "La banque centrale vise environ 24 % du PIB contre 12 % en 2025 ; l'inflation est tombée à 14,06 % en octobre et le naira est remonté à 1 376 pour un dollar le 27 novembre.",
     "source": "BusinessDay ; Nairametrics",
     "url": "https://businessday.ng/business-economy/article/cbn-plans-doubling-credit-to-private-sector-in-growth-push"
-   },
-   {
-    "date": "2026-11-28",
-    "titre": "Ghana : rachat anticipé de 1,1 milliard de dollars de dette intérieure",
-    "resume": "L'État a remboursé 44 % d'une obligation à échéance de février 2027 et prévoit une nouvelle opération d'ici deux semaines.",
-    "source": "The Rio Times",
-    "url": "https://www.riotimesonline.com/ghana-ddep-bond-buyback-12-9-billion-february-2027/"
-   },
-   {
-    "date": "2026-11-28",
-    "titre": "Niger : sept sanctions contre les exploitants chinois du pétrole, dont l'oléoduc vers Sèmè",
-    "resume": "Niamey reproche à CNPC, SORAZ et WAPCO plus de 3 000 milliards FCFA (environ 5 milliards de dollars) de recettes non rapatriées et met fin à la prise en charge par l'État de certains frais de l'oléoduc ; les exportations via le Bénin ne sont pas arrêtées.",
-    "source": "Financial Afrik / Bénin Web TV",
-    "url": "https://www.financialafrik.com/2026/11/29/niger-5-milliards-de-dollars-de-recettes-petrolieres-non-rapatriees-niamey-annonce-des-sanctions-contre-ses-partenaires-chinois/"
-   },
-   {
-    "date": "2026-11-27",
-    "titre": "Banques africaines : 23 % de leurs actifs en titres d'État",
-    "resume": "Selon l'Union africaine et l'OCDE, cette part était de 16 % en 2010 et dépasse 25 % dans douze pays, ce qui lie fortement la santé des banques à celle des États.",
-    "source": "Agence Ecofin",
-    "url": "https://www.ecofinagency.com/news-finances/2711-61251-african-banks-have-nearly-a-quarter-of-their-assets-in-government-debt-ghana-showed-can-be-cut"
    }
   ]
  },
@@ -2154,6 +2154,20 @@
   }
  ],
  "tendances": [
+  {
+   "date": "2026-12-04",
+   "titre": "Cyberattaques au Ghana : les prestataires de paiement bientôt classés infrastructures critiques",
+   "resume": "Huit banques restaient hors ligne le 3 décembre et les plafonds de transactions imposés le 29 novembre n'ont pas de date de levée ; le gouvernement veut appliquer aux prestataires de paiement et émetteurs de monnaie électronique le régime des infrastructures critiques, alors que les pertes déclarées ont dépassé 209 millions de cedis sur neuf mois.",
+   "implication": "Une attaque contre le système de paiement d'un pays voisin montre qu'une coupure prolongée est possible ; les régulateurs de l'UEMOA pourraient durcir leurs exigences de résilience.",
+   "pistes": [
+    "Tester en conditions réelles notre plan de continuité : bascule des paiements, plafonds d'urgence et communication clients en moins de 24 heures.",
+    "Vérifier avec le groupe la dépendance de nos flux Bénin–Ghana et prévoir des circuits de secours pour les clients importateurs.",
+    "Faire de la sécurité un argument commercial auprès des entreprises (authentification forte, alertes en temps réel)."
+   ],
+   "vigilance": "Les fraudeurs réutilisent les mêmes méthodes d'un pays à l'autre : surveiller les tentatives similaires sur nos canaux numériques au Bénin.",
+   "source": "Socialnetlink",
+   "url": "https://www.socialnetlink.org/2026/12/04/ghana-cyberattacks-digital-payments-ghipss/"
+  },
   {
    "date": "2026-12-03",
    "titre": "Fraude aux cartes : l'IA permet de pirater des prestataires de paiement pour quelques dollars",
@@ -2699,20 +2713,6 @@
    "vigilance": "Plus de participants signifie aussi plus de points d'entrée pour les fraudeurs : surveiller les fraudes par usurpation sur les virements instantanés.",
    "source": "Financial Afrik",
    "url": "https://www.financialafrik.com/2026/11/19/gim-uemoa-219-620-milliards-de-fcfa-de-transactions-la-securite-des-paiements-au-coeur-du-9e-salon-monetique-regional/"
-  },
-  {
-   "date": "2026-11-19",
-   "titre": "Paiements instantanés en Afrique : 71 milliards d'opérations en 2025, le mobile money domine",
-   "resume": "Le rapport SIIPS 2026 (AfricaNenda, CEA, Banque mondiale) recense 71,4 milliards de paiements instantanés en 2025 pour 1 800 milliards de dollars, dont 73 % via le mobile money ; le montant moyen chute de 45 à 26 dollars et 43 % des victimes de pertes réduisent leur usage du numérique.",
-   "implication": "Les petits paiements du quotidien passent massivement par les wallets ; la confiance et le traitement des réclamations deviennent un facteur de choix.",
-   "pistes": [
-    "Promouvoir les virements PI-SPI gratuits ou à faible coût depuis l'application pour capter les petits montants",
-    "Mettre en avant un délai garanti de traitement des réclamations de paiement",
-    "Nouer des partenariats d'interopérabilité avec MTN MoMo, Moov Money et Celtiis pour l'alimentation des comptes"
-   ],
-   "vigilance": "Le volume se gagne sur des montants très faibles : vérifier que le coût unitaire de traitement reste couvert.",
-   "source": "TechFocus24 ; The Sun Nigeria",
-   "url": "https://techfocus24.com/siips-africa-2026-report-african-instant-payments-hit-us1-8-trillion-in-71-billion-transactions/"
   }
  ],
  "marche": {
@@ -3103,6 +3103,20 @@
   "url": "https://www.sikafinance.com/marches/brvm-l-elan-haussier-se-prolonge-sous-l-impulsion-de-sonatel_66122"
  },
  "opportunites": [
+  {
+   "date": "2026-12-04",
+   "titre": "Aviculture : 22,4 millions de dollars de crédits recherchés pour la filière d'ici 2030",
+   "resume": "Le programme BeniPoule (Pays-Bas, TechnoServe) veut adapter les crédits aux cycles d'élevage, avec un mécanisme de co-investissement de 2,9 millions de dollars ; le Bénin produit environ 20 000 tonnes de volaille pour au moins 100 000 tonnes consommées, et vise 51 000 tonnes de poulets de chair en 2030.",
+   "implication": "Un financement agricole partiellement sécurisé par un bailleur s'ouvre sur une filière en fort déficit, donc avec une demande assurée.",
+   "pistes": [
+    "Prendre contact avec TechnoServe pour devenir banque partenaire du mécanisme de co-investissement et accéder à des dossiers déjà préparés.",
+    "Concevoir un crédit de campagne avicole remboursable à la fin de chaque bande (environ 45 jours) et un crédit d'équipement pour poulaillers et couvoirs.",
+    "Coupler ces crédits avec le Fonds national de développement agricole (FNDA) pour obtenir une garantie partielle."
+   ],
+   "vigilance": "Risque sanitaire (grippe aviaire) et prix des aliments importés : exiger une assurance ou un suivi technique dans les dossiers.",
+   "source": "Bénin Web TV",
+   "url": "https://beninwebtv.bj/benin-benipoule-credit-aviculteurs/"
+  },
   {
    "date": "2026-12-04",
    "titre": "Énergie : réduire la dépendance électrique du Bénin, un chantier à financer",
@@ -3648,20 +3662,6 @@
    "vigilance": "Les partenariats avec des fintechs non agréées exposent à des risques de conformité et de réputation.",
    "source": "SRTB",
    "url": "https://srtb.bj/benin-digital-innovation-week-cotonou-accueille-une-semaine-dediee-a-linnovation-numerique/"
-  },
-  {
-   "date": "2026-11-14",
-   "titre": "Marché de gros de 160 hectares au nord de Cotonou",
-   "resume": "Le futur marché, inspiré de Rungis, comptera au moins 16 pavillons (frais, froid, secs) et sera relié à 35 marchés de détail, pour une ouverture annoncée début 2027.",
-   "implication": "Des centaines de grossistes, transporteurs et producteurs vont devoir s'équiper et payer leurs fournisseurs de façon plus organisée.",
-   "pistes": [
-    "Concevoir un pack « grossiste » : compte, terminal de paiement, crédit d'aménagement et encaissement mobile money.",
-    "Approcher l'opérateur du marché pour devenir banque partenaire de l'encaissement des loyers et redevances.",
-    "Financer les chambres froides et camions frigorifiques des exportateurs de fruits et légumes."
-   ],
-   "vigilance": "Le gestionnaire, le calendrier et les conditions d'attribution des pavillons ne sont pas encore publiés.",
-   "source": "La Nation",
-   "url": "https://lanation.bj/actualites/agro-industrie-le-benin-cree-un-geant-marche-pour-propulser-ses-fruits-et-legumes-sur-la-scene-mondiale"
   }
  ],
  "historique": {
@@ -4574,9 +4574,114 @@
   "PRA": "Prudential Regulation Authority : autorité britannique, rattachée à la Banque d'Angleterre, qui supervise la solidité des banques et assureurs.",
   "Crédit syndiqué": "Prêt accordé conjointement par plusieurs banques ou institutions à un même emprunteur, sous la coordination d'un arrangeur.",
   "Taux de référence (Ghana)": "Taux publié chaque mois au Ghana qui sert de base à la fixation des taux des crédits bancaires.",
-  "Diaspora bonds": "Emprunts obligataires émis par un État spécialement à destination de ses ressortissants vivant à l'étranger."
+  "Diaspora bonds": "Emprunts obligataires émis par un État spécialement à destination de ses ressortissants vivant à l'étranger.",
+  "IMTO": "Société de transfert d'argent international (International Money Transfer Operator), agréée au Nigeria pour les envois de fonds vers et depuis l'étranger.",
+  "infrastructure critique": "Système dont l'arrêt menacerait l'économie ou la sécurité d'un pays et qui doit respecter des règles de cybersécurité renforcées.",
+  "CMDT": "Compagnie malienne pour le développement des textiles, société publique qui achète et égrène le coton au Mali."
  },
  "journal": [
+  {
+   "date": "2026-12-05",
+   "synthese": "Journée de fin de semaine sans grande annonce béninoise : la Bourse régionale signe une quatrième hausse d'affilée avant l'ouverture lundi de la souscription Coris Bank Bénin, une deuxième banque rejoint Ecobank au Togo sur l'interface de paiement instantané pour entreprises, et les cyberattaques au Ghana poussent à classer les prestataires de paiement en infrastructures critiques.",
+   "articles": [
+    {
+     "theme": "Bénin",
+     "date": "2026-12-04",
+     "titre": "Aviculture : le programme BeniPoule veut mobiliser 22,4 millions de dollars de crédits d'ici 2030",
+     "resume": "Soutenu par les Pays-Bas et mis en œuvre par TechnoServe, il a réuni le 3 décembre à Cotonou banques et éleveurs sur des crédits adaptés aux cycles de production ; le pays produit environ 20 000 tonnes de volaille pour une consommation d'au moins 100 000 tonnes.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/benin-benipoule-credit-aviculteurs/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-04",
+     "titre": "Port de Cotonou : lancement d'un centre de formation aux métiers portuaires de 5 millions d'euros",
+     "resume": "Les travaux de la première phase ont démarré le 3 décembre pour dix mois, financés par le port (3 millions d'euros) et l'Union européenne via la GIZ (2 millions) ; le Luxembourg a promis 15 millions d'euros pour la seconde tranche.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/port-cotonou-centre-formation-metiers-portuaires-travaux-decembre-2026/"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-04",
+     "titre": "BRVM : quatrième séance de hausse d'affilée, l'indice composite à 488,53 points",
+     "resume": "L'indice principal gagne 0,60 % vendredi avec 1,14 milliard FCFA échangés ; ERIUM Côte d'Ivoire (+7,19 %) et Bank of Africa Burkina (+4 %) mènent la hausse.",
+     "source": "Sika Finance",
+     "url": "https://www.sikafinance.com/marches/brvm-5eme-seance-consecutive-dans-le-vert-erium-ci-rebondit_66153"
+    },
+    {
+     "theme": "Banques et concurrents",
+     "date": "2026-12-04",
+     "titre": "Paiement instantané : une deuxième banque obtient au Togo l'interface PI-SPI pour entreprises, après Ecobank",
+     "resume": "La succursale togolaise de la Banque de développement du Mali rejoint Ecobank sur la liste BCEAO actualisée le 1er décembre des banques dotées d'une API homologuée ; au Togo, la plateforme a traité près de 15 milliards FCFA à fin octobre.",
+     "source": "Togo First",
+     "url": "https://www.togofirst.com/fr/finance/0412-20863-togo-la-bdm-rejoint-ecobank-parmi-les-banques-dotees-d-une-api-homologuee-pour-pi-spi"
+    },
+    {
+     "theme": "Banques et concurrents",
+     "date": "2026-12-03",
+     "titre": "Burkina : Fidelis Finance obtient une licence bancaire et devient AccordBank",
+     "resume": "L'agrément a été accordé par la Commission bancaire de l'UMOA le 30 septembre ; dans le pays, le bénéfice cumulé des banques et établissements financiers a reculé de 16,9 % en 2025.",
+     "source": "Agence Ecofin",
+     "url": "https://www.ecofinagency.com/news-finances/0312-61457-burkina-faso-s-fidelis-finance-gets-banking-license-rebrands-as-accordbank"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-03",
+     "titre": "Mali : 80 milliards FCFA d'obligations pour éponger les dettes de la filière coton",
+     "resume": "Deux emprunts sont ouverts du 30 novembre au 4 décembre : 50 milliards à 6,35 % sur sept ans et 30 milliards à 3,50 % sur trois ans, pour couvrir les déficits de la société cotonnière CMDT.",
+     "source": "Agence Ecofin",
+     "url": "https://www.ecofinagency.com/news-finances/0312-61449-mali-to-raise-132-million-on-regional-bond-market-to-cover-cotton-sector-funding-shortfalls"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-04",
+     "titre": "Burkina Faso : un excédent budgétaire de 210 milliards FCFA à fin septembre",
+     "resume": "Les recettes de neuf mois (3 073 milliards FCFA) dépassent de 12,4 % l'objectif, pour 2 738 milliards de dépenses exécutées.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/burkina-faso-excedent-budgetaire-septembre-2026/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-04",
+     "titre": "Ghana : huit banques encore hors ligne après les cyberattaques, six personnes interpellées",
+     "resume": "La banque centrale ne fixe pas de date pour lever les plafonds de transactions ; le gouvernement veut classer tous les prestataires de paiement et émetteurs de monnaie électronique comme infrastructures critiques.",
+     "source": "Socialnetlink",
+     "url": "https://www.socialnetlink.org/2026/12/04/ghana-cyberattacks-digital-payments-ghipss/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-03",
+     "titre": "Nigeria : la banque centrale durcit les règles des sociétés de transfert d'argent",
+     "resume": "Les opérateurs principaux paieront 20 millions de nairas par an pour renouveler leur licence ; agrégateurs et sous-agents ne peuvent plus faire de change ni servir directement les clients, et les partenariats non agréés ont 30 jours pour se régulariser.",
+     "source": "Nairametrics",
+     "url": "https://nairametrics.com/2026/12/03/cbn-sets-n20-million-annual-renewal-fee-for-imtos-tightens-remittance-rule/"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-12-04",
+     "titre": "États-Unis : des élus demandent de bloquer la licence bancaire de World Liberty Financial",
+     "resume": "Quatre parlementaires démocrates réclament au régulateur bancaire (OCC) la suspension du dossier après la chute de plus de 50 % du jeton WLFI et le décrochage de son stablecoin USD1.",
+     "source": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-12-04",
+     "titre": "Payoneer prépare son propre stablecoin pour les paiements entre entreprises",
+     "resume": "La fintech veut fluidifier les règlements transfrontaliers ; l'article souligne que la difficulté reste l'entrée et la sortie vers la monnaie classique.",
+     "source": "American Banker",
+     "url": "https://americanbanker.com/payments/news/fintech-payoneer-takes-its-swing-at-stablecoin-payments"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-02",
+     "titre": "Finance verte : la première Semaine de l'investissement vert appelle le privé à financer la transition",
+     "resume": "Du 1er au 3 décembre à Cotonou, le Luxembourg, le GGGI et le gouvernement ont mis en avant obligations vertes, financement mixte et marché carbone ; plus de 14 milliards de dollars de besoins sont chiffrés pour 2026-2035.",
+     "source": "Le Matinal",
+     "url": "https://lematinal.bj/benin-green-investment-week-2026-des-investissements-prives-attendus-pour-accelerer-la-transition-ecologique/"
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "synthese": "La journée reste dominée par le durcissement des amendes bancaires de la BCEAO et l'actualité fiscale béninoise ; s'y ajoutent le poids du coton dans les exportations (60 milliards FCFA au troisième trimestre), la dépendance électrique du pays, les bons résultats de Coris Bank International avant l'ouverture du capital de sa filiale béninoise le 7 décembre et une troisième séance de hausse à la Bourse régionale, où BOA Bénin gagne près de 3 %.",
