@@ -1,5 +1,5 @@
 {
- "derniereMaj": "2026-12-05T12:12:58Z",
+ "derniereMaj": "2026-12-06T05:12:20Z",
  "brief": {
   "periode": "Semaine du 30 novembre 2026",
   "titre": "BCEAO : taux maintenu à 3 %, Coris en Bourse et nouvelles obligations en ligne au 1er décembre",
@@ -948,6 +948,21 @@
   },
   {
    "date": "2026-12-02",
+   "organisme": "Sénat du Nigeria / Banque centrale du Nigeria (CBN)",
+   "titre": "Nigeria : audit obligatoire des frais bancaires prélevés sur deux ans et remboursement des abus",
+   "resume": "Une motion adoptée le 2 décembre donne 60 jours à la CBN pour auditer les frais prélevés par les banques sur 24 mois et faire rembourser les prélèvements excessifs, en double ou non autorisés ; elle doit aussi remettre sous 30 jours le guide officiel des tarifs en vigueur depuis le 1er mai 2026.",
+   "implication": "Ce n'est pas une règle de l'UEMOA, mais le cas nigérian montre que les frais bancaires deviennent un sujet politique ; au Bénin, la BCEAO a déjà imposé des services gratuits et la gratuité des petits virements instantanés, et la clientèle compare de plus en plus les tarifs.",
+   "pistes": [
+    "Faire vérifier par le contrôle interne que chaque frais prélevé correspond bien à la grille tarifaire publiée et aux services gratuits imposés par la BCEAO.",
+    "Mettre en avant un relevé annuel des frais clair et simple pour les particuliers et les PME, comme argument de transparence face à la concurrence.",
+    "Prévoir une procédure rapide de remboursement des frais prélevés à tort, suivie dans les indicateurs de réclamations."
+   ],
+   "vigilance": "Les groupes nigérians présents au Bénin (UBA, et Access au niveau régional) pourraient devoir revoir leurs tarifs chez eux, avec un possible effet d'image sur l'ensemble du secteur.",
+   "source": "WithinNigeria",
+   "url": "https://www.withinnigeria.com/2026/12/05/senate-gives-cbn-60-days-to-investigate-unauthorised-bank-charges-and-refund-affected-customers-details/"
+  },
+  {
+   "date": "2026-12-02",
    "organisme": "Banque centrale du Nigeria (CBN)",
    "titre": "Nigeria : nouveau cadre pour les sociétés de transfert d'argent international (IMTO)",
    "resume": "En vigueur depuis le 2 décembre, il fixe à 20 millions de nairas les frais annuels de renouvellement des opérateurs principaux, interdit le change et le service direct aux clients aux agrégateurs et sous-agents, et laisse 30 jours pour régulariser les partenariats avec des opérateurs étrangers non agréés.",
@@ -1482,21 +1497,6 @@
    "vigilance": "Les critères et la date d'entrée en vigueur restent inconnus : aucune conclusion chiffrée avant le texte officiel.",
    "source": "Ouestaf",
    "url": "https://www.ouestaf.com/uemoa-alassane-ouattara-signe-un-acte-pour-retablir-le-pacte-de-convergence-economique/"
-  },
-  {
-   "date": "2026-10-21",
-   "organisme": "Tribunal de commerce de Cotonou",
-   "titre": "Le tribunal de commerce de Cotonou se réorganise en six chambres",
-   "resume": "Par ordonnance du 21 octobre, applicable le 26 octobre, le tribunal répartit les dossiers entre six chambres spécialisées (procédures collectives et litiges financiers, saisies immobilières, référés et exécution, etc.) et limite les renvois à environ une semaine dans plusieurs procédures.",
-   "implication": "Les dossiers de recouvrement, de saisie et de difficultés d'entreprises de la banque changeront de chambre et pourraient être jugés plus vite.",
-   "pistes": [
-    "Recenser les dossiers contentieux en cours et vérifier leur nouvelle chambre d'affectation avec les avocats de la banque.",
-    "Préparer des dossiers complets dès la première audience pour profiter des renvois limités à une semaine.",
-    "Revoir les délais de provisionnement des créances en contentieux si les jugements s'accélèrent."
-   ],
-   "vigilance": "Les dossiers transférés doivent être notifiés aux parties 48 heures avant l'audience : un oubli peut entraîner un renvoi.",
-   "source": "La Marina",
-   "url": "https://lamarina.bj/2026/10/23/au-tribunal-de-commerce-de-cotonou-une-nouvelle-organisation-pour-ameliorer-le-traitement-des-litiges/"
   }
  ],
  "economie": {
@@ -1666,10 +1666,24 @@
   "actus": [
    {
     "date": "2026-12-05",
+    "titre": "Prix alimentaires mondiaux : -1,3 % en novembre, mais le riz +4,8 %",
+    "resume": "L'indice FAO s'établit à 132 points (+5,4 % sur un an) ; la hausse du riz importé peut peser sur l'inflation au Bénin, déjà remontée à 2,5 % en octobre.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/prix-alimentaires-mondiaux-novembre-2026-sucre-mais-riz/"
+   },
+   {
+    "date": "2026-12-05",
     "titre": "Impayés bancaires au Bénin : 204,5 milliards FCFA à fin octobre (+24,9 %)",
     "resume": "Le taux brut de dégradation du portefeuille passe à 5,3 % (4,3 % un an plus tôt, 5,5 % en septembre), toujours le plus bas de l'UEMOA, mais le taux de couverture par les provisions recule à 39 % (BCEAO).",
     "source": "Bénin Web TV",
     "url": "https://beninwebtv.bj/benin-creances-bancaires-souffrance-octobre-2026/"
+   },
+   {
+    "date": "2026-12-04",
+    "titre": "Sénégal : 80 milliards FCFA levés à 7,97-8,41 % sur le marché régional",
+    "resume": "Le coût de la dette sénégalaise reste nettement supérieur à celui de la Côte d'Ivoire et du Bénin, signe de la prime de risque exigée par les banques de l'UEMOA.",
+    "source": "Le Jecos",
+    "url": "https://www.lejecos.com/Senegal-La-DGFD-mobilise-80-milliards-de-FCFA-au-niveau-du-marche-financier-de-l-UEMOA_a31970.html"
    },
    {
     "date": "2026-12-04",
@@ -1929,20 +1943,6 @@
     "resume": "Selon le relevé de l'INStaD pour la semaine du 9 au 15 novembre, plusieurs produits de base augmentent, la tomate étant la seule à baisser grâce à l'offre locale et togolaise.",
     "source": "Le Matinal",
     "url": "https://lematinal.bj/benin-plusieurs-produits-de-grande-consommation-en-hausse-sur-les-marches/"
-   },
-   {
-    "date": "2026-11-30",
-    "titre": "Sénégal : vers un budget 2027 adopté par décret",
-    "resume": "Le chef de l'État envisage un deuxième décret budgétaire après celui du budget rectificatif 2026, sur fond de blocage avec l'Assemblée nationale et de programme FMI en discussion.",
-    "source": "Financial Afrik",
-    "url": "https://www.financialafrik.com/2026/11/30/senegal-diomaye-faye-envisage-un-deuxieme-decret-budgetaire-et-nexclut-pas-la-dissolution-de-lassemblee-nationale/"
-   },
-   {
-    "date": "2026-11-30",
-    "titre": "Nigeria : le crédit à la consommation recule de 17 % sur un an",
-    "resume": "À 2 930 milliards de nairas en juillet, il baisse alors que l'encours total des crédits atteint 63 910 milliards ; l'inflation est de 14,06 % en octobre et le taux directeur de 23 %.",
-    "source": "THEWILL",
-    "url": "https://thewillnews.com/nigerias-consumer-credit-falls-17-as-household-borrowing-trails-business-lending/"
    }
   ]
  },
@@ -2187,6 +2187,20 @@
   }
  ],
  "tendances": [
+  {
+   "date": "2026-12-04",
+   "titre": "Ghana : riposte nationale « Unified Shield » après les cyberattaques contre les paiements",
+   "resume": "Après les attaques qui ont mis hors ligne plusieurs banques et la plateforme interbancaire GhIPSS, le gouvernement ghanéen coordonne une riposte nationale, avec rapport au président sous sept jours et numéros verts de signalement.",
+   "implication": "Le voisin anglophone montre qu'une attaque contre un maillon commun (switch interbancaire, prestataire de paiement) peut paralyser plusieurs banques à la fois ; dans l'UEMOA, PI-SPI et GIM-UEMOA sont des maillons de ce type, et la Commission bancaire vient de durcir le cadre cyber.",
+   "pistes": [
+    "Tester un scénario de panne de PI-SPI ou du GIM-UEMOA dans le plan de continuité : file d'attente des paiements, communication aux clients, mode dégradé en agence.",
+    "Partager avec les autres banques de l'APBEF Bénin un canal d'alerte rapide sur les incidents cyber, sur le modèle ghanéen.",
+    "Utiliser l'expérience des filiales du groupe au Ghana pour mettre à jour la cartographie des menaces."
+   ],
+   "vigilance": "Les fraudeurs exploitent souvent la période de panne pour lancer des escroqueries par téléphone se faisant passer pour la banque.",
+   "source": "allAfrica (Ghanaian Times)",
+   "url": "https://allafrica.com/stories/202612040580.html"
+  },
   {
    "date": "2026-12-04",
    "titre": "Cyberattaques au Ghana : les prestataires de paiement bientôt classés infrastructures critiques",
@@ -2732,20 +2746,6 @@
    "vigilance": "Les cryptoactifs restent exclus du bac à sable de la BCEAO : toute offre doit attendre un cadre clair et respecter les règles anti-blanchiment.",
    "source": "crypto.news ; The Coin Republic",
    "url": "https://crypto.news/ecb-policymaker-warns-stablecoin-runs-could-force-interest-rate-changes"
-  },
-  {
-   "date": "2026-11-20",
-   "titre": "Paiement instantané : un an après, PI-SPI s'impose comme infrastructure commune",
-   "resume": "La plateforme de la BCEAO a dépassé 4 millions d'opérations et 300 milliards FCFA en un an, avec 175 institutions connectées, et un pilote la relie au système panafricain PAPSS ; l'UEMOA compte 294 millions de comptes de monnaie électronique.",
-   "implication": "Les virements entre banques et portefeuilles mobiles deviennent instantanés et bon marché : la différence se fera sur l'expérience client et les services ajoutés, plus sur l'accès au réseau.",
-   "pistes": [
-    "Intégrer le paiement par PI-SPI dans nos offres aux commerçants et aux entreprises (encaissement, paiement des salaires)",
-    "Proposer aux importateurs béninois un parcours de paiement vers le Nigeria et le Ghana via PAPSS dès son ouverture",
-    "Mesurer chaque mois nos volumes PI-SPI face aux concurrents pour ajuster les tarifs et la communication"
-   ],
-   "vigilance": "Plus de flux instantanés signifie aussi des fraudes plus rapides : renforcer les contrôles en temps réel et l'information des clients.",
-   "source": "Financial Afrik ; allAfrica",
-   "url": "https://www.financialafrik.com/2026/11/20/siips-2026-le-pi-spi-depasse-les-4-millions-de-transactions-en-un-an-dans-luemoa/"
   }
  ],
  "marche": {
@@ -3136,6 +3136,20 @@
   "url": "https://www.financialafrik.com/2026/12/05/la-quotidienne-des-marches-financiers-africains-sonatel-sonne-la-revolte-a-la-brvm-dangote-refinery-chahutee/"
  },
  "opportunites": [
+  {
+   "date": "2026-12-05",
+   "titre": "Douane : plan stratégique 2027-2029 et transit numérisé avec le Nigeria",
+   "resume": "Après avoir accueilli l'OMD du 1er au 3 décembre, la douane béninoise annonce un plan stratégique 2027-2029 ; depuis septembre, les déclarations de transit sont échangées en temps réel avec le Nigeria au poste de Sèmè-Kraké, et 551 points d'entrée sont recensés.",
+   "implication": "Un transit plus rapide et plus traçable vers le Nigeria et l'hinterland augmente les flux des importateurs, transitaires et commissionnaires en douane, clients naturels du financement du commerce et des paiements transfrontaliers.",
+   "pistes": [
+    "Proposer aux transitaires et importateurs du corridor Cotonou-Lagos une offre groupée : cautions douanières, paiement électronique des droits et compte en naira ou en devises via le réseau du groupe au Nigeria.",
+    "Approcher la direction des douanes pour se positionner sur les paiements numériques prévus dans le plan 2027-2029.",
+    "Cibler les entreprises de logistique installées près de Sèmè-Kraké avec du crédit de fonds de roulement adossé aux flux de transit."
+   ],
+   "vigilance": "La frontière avec le Niger reste fermée : le gain de trafic dépend surtout du corridor nigérian et de la stabilité de la politique de change du Nigeria.",
+   "source": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/05/douanes-le-benin-affirme-son-ambition-de-hub-commercial-regional/"
+  },
   {
    "date": "2026-12-04",
    "titre": "Aviculture : 22,4 millions de dollars de crédits recherchés pour la filière d'ici 2030",
@@ -3681,20 +3695,6 @@
    "vigilance": "Les délais de paiement des marchés publics peuvent peser sur la trésorerie des entreprises sous-traitantes financées.",
    "source": "La Nouvelle Tribune",
    "url": "https://lanouvelletribune.info/2026/11/benin-la-sbee-fait-le-bilan-de-trois-ans-de-transformation-avec-114-million-de-clients-raccordes/"
-  },
-  {
-   "date": "2026-11-17",
-   "titre": "Un nouveau fonds de 40 millions d'euros pour les start-up d'Afrique francophone",
-   "resume": "Saviu II, soutenu notamment par la BAD et Bpifrance, financera une vingtaine de jeunes entreprises en Afrique francophone, quatre fois plus que le fonds précédent.",
-   "implication": "Les start-up béninoises financées auront besoin d'une banque pour leurs comptes, leurs encaissements et la gestion de leurs levées en devises.",
-   "pistes": [
-    "Prendre contact avec Saviu pour être référencés comme banque partenaire de ses participations au Bénin.",
-    "Préparer une offre « start-up financée » : compte en devises, API de paiement et accompagnement des levées de fonds.",
-    "Profiter de la présence des incubateurs à Cotonou cette semaine (AfriLabs) pour repérer les candidats au fonds."
-   ],
-   "vigilance": "Les jeunes entreprises restent des clients à risque de crédit élevé : l'offre doit privilégier les services plutôt que le prêt.",
-   "source": "Launch Base Africa",
-   "url": "https://launchbaseafrica.com/2026/11/17/saviu-francophone-fund-ii/"
   }
  ],
  "historique": {
@@ -4625,9 +4625,82 @@
   "SBPE": "Société béninoise de production d'électricité : entreprise publique qui exploite les centrales électriques du Bénin.",
   "SoBeMines": "Société béninoise des mines : société publique créée en octobre 2026 pour développer l'exploitation des ressources minières du pays.",
   "Afrobarometer": "Réseau panafricain indépendant qui réalise des enquêtes d'opinion publique sur la gouvernance, l'économie et la société dans une quarantaine de pays.",
-  "pondération de risque": "Coefficient appliqué à un actif pour calculer les fonds propres qu'une banque doit détenir : une pondération de 100 % impose le plein montant de capital réglementaire."
+  "pondération de risque": "Coefficient appliqué à un actif pour calculer les fonds propres qu'une banque doit détenir : une pondération de 100 % impose le plein montant de capital réglementaire.",
+  "Indice FAO des prix alimentaires": "Indicateur mensuel de l'Organisation des Nations unies pour l'alimentation et l'agriculture qui suit l'évolution des prix mondiaux d'un panier de produits (céréales, huiles, sucre, viande, produits laitiers).",
+  "CES": "Conseil économique et social du Bénin : institution consultative qui donne des avis au gouvernement et au Parlement sur les questions économiques, sociales et culturelles.",
+  "GhIPSS": "Ghana Interbank Payment and Settlement Systems : société publique qui gère les systèmes de paiement interbancaires du Ghana (virements, cartes, paiement instantané)."
  },
  "journal": [
+  {
+   "date": "2026-12-06",
+   "synthese": "Week-end calme : le Bénin met en avant sa douane comme atout commercial régional après la réunion de l'OMD, le Sénégal paie toujours cher sa dette sur le marché régional (8,4 % à cinq ans), et au Nigeria le Sénat lance un audit des frais bancaires ; Coris Bank Bénin ouvre sa souscription en Bourse lundi.",
+   "articles": [
+    {
+     "theme": "Bénin",
+     "date": "2026-12-05",
+     "titre": "Douane : Cotonou se pose en plateforme commerciale régionale après la réunion de l'OMD",
+     "resume": "En marge de la 95e session de la Commission de politique générale de l'Organisation mondiale des douanes (1er-3 décembre), le Bénin annonce un plan stratégique douanier 2027-2029 et met en avant l'échange en temps réel des déclarations de transit avec le Nigeria au poste de Sèmè-Kraké depuis septembre.",
+     "source": "Financial Afrik",
+     "url": "https://www.financialafrik.com/2026/12/05/douanes-le-benin-affirme-son-ambition-de-hub-commercial-regional/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-04",
+     "titre": "Budget 2027 : le Conseil économique et social demande 5,3 milliards FCFA (+40,7 %)",
+     "resume": "La hausse s'explique surtout par la reprise des missions de l'ancien Médiateur de la République ; le CES présidé par Abdoulaye Bio Tchané se dote d'un plan stratégique 2027-2031.",
+     "source": "Banouto",
+     "url": "https://www.banouto.bj/economie/article/20261204-budget-2027-au-benin-le-ces-sollicite-5-295-milliards-fcfa-pour-renforcer-ses-missions-et-se-rapprocher-des-populations"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-04",
+     "titre": "Marché des titres publics : le Sénégal lève 80 milliards FCFA, jusqu'à 8,41 % sur cinq ans",
+     "resume": "L'adjudication organisée par UMOA-Titres a été couverte à 109 % ; les rendements moyens ressortent à 7,97 % à un an, 8,24 % à trois ans et 8,41 % à cinq ans, bien au-dessus des niveaux ivoiriens de la même semaine.",
+     "source": "Le Jecos",
+     "url": "https://www.lejecos.com/Senegal-La-DGFD-mobilise-80-milliards-de-FCFA-au-niveau-du-marche-financier-de-l-UEMOA_a31970.html"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-12-05",
+     "titre": "Prix alimentaires mondiaux : deuxième baisse d'affilée en novembre, mais le riz renchérit",
+     "resume": "L'indice FAO recule de 1,3 % à 132 points (+5,4 % sur un an) ; le sucre chute de 9,7 % tandis que le riz, très consommé au Bénin, gagne 4,8 % sur le mois.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/prix-alimentaires-mondiaux-novembre-2026-sucre-mais-riz/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-05",
+     "titre": "Nigeria : le Sénat donne 60 jours à la banque centrale pour auditer les frais bancaires",
+     "resume": "Les sénateurs demandent un audit des frais prélevés sur 24 mois et le remboursement des montants excessifs, en double ou non autorisés, ainsi que la copie du guide officiel des tarifs entré en vigueur le 1er mai 2026.",
+     "source": "WithinNigeria",
+     "url": "https://www.withinnigeria.com/2026/12/05/senate-gives-cbn-60-days-to-investigate-unauthorised-bank-charges-and-refund-affected-customers-details/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-06",
+     "titre": "Nigeria : près de 20 000 milliards de nairas de réserves obligatoires immobilisées chez sept grandes banques",
+     "resume": "Au 30 septembre, Zenith, UBA, First HoldCo et quatre autres banques cotées gardaient 19 960 milliards de nairas bloqués à la banque centrale, où le coefficient de réserves reste fixé à 45 % des dépôts.",
+     "source": "ThisDay",
+     "url": "https://www.thisdaylive.com/2026/12/06/zenith-bank-uba-five-others-mandatory-reserve-deposits-with-cbn-rise-to-n19-96tn/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-04",
+     "titre": "Ghana : opération « Unified Shield » après les cyberattaques contre le système financier",
+     "resume": "Le gouvernement annonce une riposte coordonnée, un rapport préliminaire au président sous sept jours et deux numéros verts pour signaler les attaques.",
+     "source": "allAfrica (Ghanaian Times)",
+     "url": "https://allafrica.com/stories/202612040580.html"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-05",
+     "titre": "Côte d'Ivoire : le plan de développement 2026-2030 compte sur le privé pour 70 % des investissements",
+     "resume": "Selon le directeur général de la chambre de commerce libanaise de Côte d'Ivoire interrogé par Financial Afrik, l'État attend du secteur privé l'essentiel du financement de son nouveau plan national.",
+     "source": "Financial Afrik",
+     "url": "https://www.financialafrik.com/2026/12/05/serge-akl-avec-le-pnd-2026-2030-letat-confie-au-secteur-prive-70-des-investissements-prevus/"
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "synthese": "Fin de semaine dominée par la régulation et la qualité du crédit : la Commission bancaire impose un nouveau cadre de cybersécurité (alerte sous 10 heures, 18 mois pour se conformer), les impayés des banques béninoises dépassent 204 milliards FCFA tandis que la BRVM finit la semaine en hausse de 7,8 % avant l'ouverture lundi de la souscription Coris Bank Bénin.",
