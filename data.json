@@ -1,91 +1,78 @@
 {
- "derniereMaj": "2026-12-06T12:12:13Z",
+ "derniereMaj": "2026-12-07T05:13:26Z",
  "brief": {
-  "periode": "Semaine du 30 novembre 2026",
-  "titre": "BCEAO : taux maintenu à 3 %, Coris en Bourse et nouvelles obligations en ligne au 1er décembre",
+  "periode": "Semaine du 7 décembre 2026",
+  "titre": "Coris Bank Bénin en Bourse, budget 2027 au vote et cybersécurité bancaire sous pression",
   "intro": "Les cinq informations publiques qui comptent le plus pour la banque au Bénin cette semaine, classées par importance.",
   "points": [
    {
-    "titre": "La BCEAO maintient son taux directeur à 3 %",
-    "texte": "Le 2 décembre à Dakar, le Comité de politique monétaire de la BCEAO a laissé inchangés le taux directeur (3 %), le guichet de prêt marginal (5 %) et les réserves obligatoires (3 %). Il relève toutefois une inflation remontée à 1,5 % au troisième trimestre et se dit prêt à agir si elle accélère.",
-    "implication": "Notre coût de refinancement reste stable pour finir l'année, mais une baisse des taux en 2027 devient moins probable.",
+    "titre": "Coris Bank Bénin ouvre 20 % de son capital au public du 7 au 11 décembre",
+    "texte": "La souscription s'ouvre ce lundi : 4 018 000 actions à 4 700 FCFA pour le public et 82 000 au personnel à 3 760 FCFA, soit 19,19 milliards FCFA au total. L'offre de la filiale ivoirienne du même groupe avait été close en deux heures et demie le 30 novembre.",
+    "source": "OnlyBenki",
+    "url": "https://onlybenki.com/coris-bank-benin-opv-brvm-decembre-2026/",
+    "implication": "Un concurrent mieux classé que nous capte cette semaine l'épargne des particuliers et des investisseurs béninois et gagne en notoriété.",
     "pistes": [
-     "Annoncer aux entreprises clientes la stabilité de nos grilles de crédit et relancer les demandes de financement d'investissement en attente.",
-     "Proposer des crédits à taux fixe sur trois à cinq ans tant que le refinancement reste à 3 %.",
-     "Revoir la stratégie de souscription aux titres publics UMOA-Titres dans l'hypothèse d'un statu quo prolongé."
+     "Proposer à nos clients patrimoniaux intéressés un accompagnement via une SGI partenaire, avec un crédit adossé aux titres si besoin.",
+     "Lancer cette semaine une offre de dépôt à terme de fin d'année pour retenir l'épargne tentée par les actions.",
+     "Suivre le résultat de l'offre et le cours de première cotation pour mesurer l'appétit des investisseurs béninois pour les banques."
     ],
-    "vigilance": "La flambée du maïs et des transports au Bénin pourrait pousser la BCEAO à resserrer en 2027.",
-    "source": "Financial Afrik",
-    "url": "https://www.financialafrik.com/2026/12/02/uemoa-la-bceao-maintient-ses-taux-directeurs-a-3-et-5/"
+    "vigilance": "Si l'offre est close dès le premier jour, l'argent non servi revient aux souscripteurs : c'est une épargne disponible à capter rapidement."
    },
    {
-    "titre": "Coris Bank : l'offre ivoirienne bouclée en 2 h 30, la béninoise suit le 7 décembre",
-    "texte": "L'offre de 20 % de Coris Bank Côte d'Ivoire (62,74 milliards FCFA à 7 720 FCFA l'action), prévue jusqu'au 4 décembre, a été close dès le 30 novembre après deux heures et demie. Coris Bank Bénin ouvrira à son tour 20 % de son capital du 7 au 11 décembre, à 4 700 FCFA l'action, pour environ 19,2 milliards FCFA.",
-    "implication": "Un concurrent mieux classé que nous va solliciter directement l'épargne des Béninois et gagner en visibilité auprès des clients.",
+    "titre": "Budget 2027 : vote en plénière le 8 décembre, sans hausse des taux d'impôts",
+    "texte": "Le projet de loi de finances 2027 atteint 4 757 milliards FCFA (+14,7 %) avec un déficit ramené à 2,8 % du PIB. Le gouvernement vise une pression fiscale de 15 % du PIB en 2027 puis 16 % en 2029, par l'élargissement de l'assiette plutôt que par la hausse des taux.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/finances-publiques-le-benin-projette-de-porter-sa-pression-fiscale-a-16-du-pib-a-lhorizon-2029/",
+    "implication": "Une collecte fiscale plus large et plus numérique augmente les paiements électroniques d'impôts et la formalisation des PME, deux sources de nouveaux clients.",
     "pistes": [
-     "Proposer à nos clients patrimoniaux un service de souscription et de conservation de titres BRVM, avec un crédit adossé aux titres si besoin.",
-     "Prévoir que l'offre Coris Bank Bénin puisse être close dès le 7 décembre et préparer en amont les ordres des clients intéressés.",
-     "Prévoir une offre de dépôt à terme compétitive en décembre pour retenir l'épargne tentée par les actions."
+     "Proposer aux entreprises le paiement des impôts et taxes depuis notre banque en ligne, avec relevés prêts pour la déclaration.",
+     "Cibler les PME qui se formalisent avec un pack compte, carte et crédit de trésorerie.",
+     "Analyser le texte voté pour repérer les mesures touchant les banques (retenues à la source, exonérations des microfinances)."
     ],
-    "vigilance": "Des retraits de dépôts à terme au profit de l'offre Coris sont possibles en décembre.",
-    "source": "Pi Business Info ; Bénin Web TV",
-    "url": "https://www.pibusinessinfo.com/brvm-opv-coris-bank-ci-record-2h30-coris-bank-benin/"
+    "vigilance": "Un déficit plus bas signifie moins d'émissions de titres publics : le rendement de notre portefeuille d'obligations de l'État pourrait baisser."
    },
    {
-    "titre": "Budget 2027 : vote en séance plénière le 8 décembre",
-    "texte": "Après l'examen en commission des budgets de chaque ministère, le projet de budget 2027 doit être voté en séance plénière le 8 décembre. Le gouvernement vise une croissance d'au moins 8 %, avec 1 597 milliards FCFA de dépenses sociales.",
-    "implication": "Les crédits votés orienteront la commande publique 2027 et donc les besoins de cautions, d'avances et de crédits de nos entreprises clientes.",
+    "titre": "Cybersécurité : 18 mois pour se conformer à partir du 1er janvier, le Ghana montre le risque",
+    "texte": "La circulaire de la Commission bancaire impose une fonction cybersécurité dotée d'un budget, un responsable rattaché au directeur général, un plan de conformité sous six mois et l'alerte des autorités en 10 heures en cas d'incident majeur. Au Ghana, huit banques étaient encore hors ligne le 3 décembre et les plafonds de retrait restent sans date de fin.",
+    "source": "Sika Finance ; 3News",
+    "url": "https://www.sikafinance.com/marches/umoa-les-etablissements-financiers-ont-18-mois-des-janvier-2027-pour-creer-une-fonction-cybersecurite-et-nommer-un-rssi_66149",
+    "implication": "Le plan de mise en conformité doit être prêt d'ici fin juin 2027 et sera examiné par le superviseur.",
     "pistes": [
-     "Recenser les clients titulaires de marchés publics dans les ministères les mieux dotés (agriculture, enseignement technique, infrastructures).",
-     "Préparer une offre de cautions de marché et d'avances sur créances publiques pour janvier 2027.",
-     "Analyser la loi de finances votée pour repérer toute mesure fiscale touchant les banques ou les placements."
+     "Lancer dès janvier l'auto-évaluation exigée et chiffrer le budget cybersécurité 2027.",
+     "Organiser un exercice de crise simulant une coupure de plusieurs jours des canaux numériques.",
+     "Coordonner avec le groupe les tests d'intrusion pour remettre le rapport annuel avant le 30 avril."
     ],
-    "vigilance": "La part importante de financements extérieurs dans certains budgets peut retarder les décaissements et les paiements aux entreprises.",
-    "source": "Le Matinal",
-    "url": "https://lematinal.bj/budget-general-de-letat-2027-le-gouvernement-mise-sur-une-croissance-dau-moins-8/"
+    "vigilance": "Une infrastructure partagée (interbancaire ou mobile money) peut être la porte d'entrée d'une attaque, même si nos propres systèmes sont solides."
    },
    {
-    "titre": "1er décembre : espèces des voyageurs et attestations CNSS passent en ligne",
-    "texte": "Dès le 1er décembre, les voyageurs devront déclarer en ligne à la douane les espèces qu'ils transportent, et la CNSS ne délivrera plus les attestations des employeurs qu'en ligne. Ces deux mesures poursuivent la dématérialisation des démarches au Bénin.",
-    "implication": "Nos clients voyageurs et entreprises auront besoin de justificatifs de retrait et de paiement en ligne, et nos dossiers de crédit devront intégrer les attestations CNSS électroniques.",
+    "titre": "Électrification rurale : 44 milliards FCFA de marchés ouverts jusqu'au 11 février",
+    "texte": "La SBEE lance l'appel d'offres du PERU II pour 376 localités, en deux lots (Nord et Zou-Sud), financé par la BAD. Les offres sont attendues jusqu'au 11 février 2027.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/benin-electrification-rurale-peru-ii-marche-376-localites/",
+    "implication": "Les entreprises candidates auront besoin de cautions de soumission dès janvier, puis de garanties et d'avances de démarrage.",
     "pistes": [
-     "Informer les clients particuliers qui retirent de grosses sommes en devises des nouvelles règles de déclaration.",
-     "Adapter les listes de pièces des dossiers de crédit et de marchés pour accepter les attestations CNSS en ligne.",
-     "Proposer aux voyageurs fréquents une carte prépayée en devises comme alternative aux espèces."
+     "Recenser les entreprises d'électricité et de BTP susceptibles de soumissionner et leur proposer des cautions rapides.",
+     "Préparer une offre de préfinancement adaptée aux règles de décaissement de la BAD.",
+     "Proposer aux groupements attributaires des comptes de chantier et la paie de leurs équipes locales."
     ],
-    "vigilance": "Des clients mal informés pourraient voir leurs espèces retenues à la frontière et reprocher à la banque un manque de conseil.",
-    "source": "Bénin Web TV ; La Nouvelle Tribune",
-    "url": "https://beninwebtv.bj/benin-douane-declaration-argent-liquide-voyageurs-1er-decembre-2026/"
+    "vigilance": "Les chantiers dispersés en zone rurale comportent un risque d'exécution : bien vérifier la capacité des entreprises garanties."
    },
    {
-    "titre": "Sécurité : cyberattaques au Ghana et fraude interne entre Abidjan et Dakar",
-    "texte": "Au Ghana, la banque centrale a dû abaisser les plafonds de transactions et allonger les horaires des agences après des cyberattaques contre plusieurs banques. Entre Abidjan et Dakar, des employés de banque figurent parmi les suspects d'un réseau de virements frauduleux de plusieurs milliards FCFA.",
-    "implication": "Les attaques et la fraude interne visent désormais des banques de la région : la continuité de nos services numériques et nos contrôles internes sont exposés.",
+    "titre": "Sénégal : décision attendue en décembre sur la dette et le FMI, les taux régionaux restent élevés",
+    "texte": "Le programme du FMI de 2,2 milliards de dollars, conclu au niveau des équipes le 1er septembre, n'était toujours pas approuvé fin novembre, et un comité de créanciers coprésidé par la Chine et la France vient d'être formé. Le 4 décembre, Dakar a encore payé jusqu'à 8,41 % sur cinq ans sur le marché régional.",
+    "source": "Pi Business Info",
+    "url": "https://www.pibusinessinfo.com/dette-senegal-132-pib-paris-pekin-fmi-decembre/",
+    "implication": "L'issue du dossier sénégalais fixera le niveau des taux sur le marché des titres publics de l'UEMOA, où nous plaçons une partie de notre liquidité.",
     "pistes": [
-     "Tester notre plan de continuité d'activité sur un scénario d'arrêt de l'application mobile et des paiements par carte.",
-     "Renforcer la surveillance en temps réel des virements inhabituels et des accès des agents aux comptes clients.",
-     "Préparer un message clients rassurant prêt à diffuser en cas d'incident."
+     "Limiter l'exposition nouvelle aux titres sénégalais tant que le programme FMI n'est pas approuvé.",
+     "Comparer le rendement ajusté du risque des titres béninois, ivoiriens et sénégalais avant les adjudications de janvier.",
+     "Préparer un point pour les clients institutionnels sur les conséquences possibles d'un accord ou d'un report."
     ],
-    "vigilance": "Un incident au Bénin pourrait conduire la BCEAO à imposer des plafonds ou des contrôles supplémentaires, comme au Ghana.",
-    "source": "MyJoyOnline ; Koaci",
-    "url": "https://www.myjoyonline.com/bog-intensifies-moves-to-protect-customers-funds-after-cyber-attacks/"
+    "vigilance": "Un report ou une restructuration de la dette intérieure sénégalaise pourrait faire monter les taux pour tous les États de l'Union, y compris le Bénin."
    }
   ]
  },
  "echeances": [
-  {
-   "date": "2026-11-27",
-   "titre": "Foire internationale de Lomé (27 novembre - 13 décembre)",
-   "detail": "La 21e Foire internationale de Lomé réunit exposants et commerçants de la sous-région pendant plus de deux semaines. La douane togolaise (OTR) y applique trois taux sur la valeur des marchandises importées : 7 % pour les produits agréés de l'UEMOA ou de la CEDEAO, 23 % pour les produits régionaux non agréés et 28 % pour ceux des pays tiers ; par exemple, un lot béninois non agréé de 1 million FCFA paiera 230 000 FCFA.",
-   "pourquoi": "Des commerçants et PME béninois clients vont exposer ou s'approvisionner à Lomé, avec des besoins de trésorerie, de paiements transfrontaliers et de change.",
-   "preparer": [
-    "Informer les clients commerçants exposants des taux applicables et de l'intérêt de l'agrément UEMOA/CEDEAO.",
-    "Proposer des avances de trésorerie courtes et des virements instantanés vers le Togo via le réseau du groupe.",
-    "Promouvoir le paiement par carte et QR code sur les stands pour limiter le transport d'espèces."
-   ],
-   "source": "Togo First",
-   "url": "https://www.togofirst.com/fr/finances-publiques/2511-20754-21e-foire-internationale-de-lome-l-otr-fixe-trois-taux-de-taxation-pour-les-marchandises-importees"
-  },
   {
    "date": "2026-11-30",
    "titre": "Date limite de candidature au Laboratoire d'innovation financière de la BCEAO",
@@ -448,6 +435,19 @@
    "url": "https://www.lejecos.com/Rencontres-du-Marche-des-titres-publics-Ouverture-des-inscriptions-pour-la-9e-edition-prevue-en-janvier-a-Dakar_a31864.html"
   },
   {
+   "date": "2027-02-11",
+   "titre": "Électrification rurale (PERU II) : date limite des offres pour 376 localités",
+   "detail": "La SBEE (Société béninoise d'énergie électrique) attend jusqu'au 11 février 2027 à 10 heures les offres pour étendre le réseau électrique dans 376 localités, dans le cadre du PERU II (deuxième projet d'électrification rurale) financé par la Banque africaine de développement. Le marché est estimé à 44,1 milliards FCFA hors taxes, en deux lots : 200 localités dans l'Alibori, le Borgou, l'Atacora et la Donga, et 176 dans le Zou et le Sud. Exemple : une entreprise d'électricité de Parakou qui vise le lot 1 doit joindre une caution bancaire de soumission à son offre.",
+   "pourquoi": "Les candidats auront besoin de cautions de soumission dès janvier, puis de garanties et d'avances de démarrage s'ils gagnent : c'est un flux d'affaires concret pour notre activité d'engagements par signature.",
+   "preparer": [
+    "Identifier d'ici fin décembre les entreprises clientes ou prospects capables de soumissionner et leur présenter nos délais d'émission de cautions.",
+    "Fixer avec les risques une enveloppe et des critères d'analyse rapide pour les cautions liées à ce marché.",
+    "Préparer une offre d'avance de démarrage et de compte de chantier pour les futurs attributaires."
+   ],
+   "source": "Bénin Web TV",
+   "url": "https://beninwebtv.bj/benin-electrification-rurale-peru-ii-marche-376-localites/"
+  },
+  {
    "date": "2027-02-28",
    "titre": "Nigeria : fin des agréments actuels des bureaux de change non bancaires",
    "detail": "La banque centrale du Nigeria (CBN) a créé le 2 décembre 2026 un nouveau régime de licences pour les opérateurs de change qui ne sont pas des banques : 20 milliards de nairas de capital minimum pour la catégorie 2, 10 milliards pour la catégorie 3, et ventes limitées à 100 000 dollars par client et par trimestre. Les agréments existants cesseront d'être valables après le 28 février 2027. Les cambistes et commerçants qui échangent nairas et francs CFA à la frontière de Sèmè-Kraké seront touchés.",
@@ -789,6 +789,12 @@
    "resume": "Filiale du groupe burkinabè Coris Bank International.",
    "actus": [
     {
+     "date": "2026-12-07",
+     "texte": "Ouverture de l'offre publique de vente de 20 % du capital (7-11 décembre) : 4 018 000 actions à 4 700 FCFA pour le public et 82 000 actions réservées au personnel à 3 760 FCFA, soit 19,19 milliards FCFA ; la holding passerait de 95,24 % à 75,24 % du capital (visa AMF-UMOA du 11 novembre).",
+     "source": "OnlyBenki",
+     "url": "https://onlybenki.com/coris-bank-benin-opv-brvm-decembre-2026/"
+    },
+    {
      "date": "2026-12-03",
      "texte": "Au niveau du groupe : Coris Bank International (Burkina Faso) publie à fin septembre 2026 un résultat net en hausse de 9,4 milliards FCFA (+18 %), des dépôts de 2 372 milliards FCFA (+26,4 %) et des crédits nets de 1 386 milliards (+15,2 %), juste avant l'offre publique de vente de 20 % de Coris Bank Bénin (7-11 décembre).",
      "source": "Le Jecos",
@@ -817,12 +823,6 @@
      "texte": "Au niveau du groupe : Coris Bank Côte d'Ivoire lance une offre publique de vente de 20 % de son capital à 7 720 FCFA l'action, du 30 novembre au 4 décembre 2026, préalable à sa cotation à la BRVM ; l'introduction de Coris Bank Bénin, annoncée pour la même période, n'a pas encore de calendrier de souscription publié.",
      "source": "Burkina24",
      "url": "https://burkina24.com/2026/11/20/cote-divoire-coris-bank-international-ouvre-20-de-son-capital-au-public-a-7-720-fcfa-laction/"
-    },
-    {
-     "date": "2026-11-18",
-     "texte": "Le groupe Coris confirme que les introductions en Bourse de Coris Bank Bénin (19 milliards FCFA) et de sa filiale ivoirienne (62 milliards) auront lieu à quelques jours d'écart en janvier 2027 ; prix et part offerte restent à publier, une campagne de promotion est annoncée.",
-     "source": "Billionaires.Africa",
-     "url": "https://www.billionaires.africa/2026/11/18/burkina-faso-banker-idrissa-nassa-plans-138-million-listings-for-two-banks/"
     }
    ]
   },
@@ -1678,6 +1678,34 @@
   ],
   "actus": [
    {
+    "date": "2026-12-06",
+    "titre": "Burkina Faso : 25 projets de la Banque mondiale à accélérer (4 milliards de dollars)",
+    "resume": "Le nouveau cadre 2026-2031 cible l'électricité, la santé, l'éducation et l'agriculture ; des décaissements plus rapides soutiendraient la demande dans le corridor Cotonou-Ouagadougou.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.com/burkina-banque-mondiale-25-projets-deblocage-financements/"
+   },
+   {
+    "date": "2026-12-04",
+    "titre": "Nigeria : 1 milliard de dollars d'envois de la diaspora par mois",
+    "resume": "Les transferts progressent de 50 % sur un an ; le taux directeur reste à 23 % et l'inflation à 14,06 % en octobre, ce qui stabilise le naira face au franc CFA aux frontières.",
+    "source": "Nairametrics",
+    "url": "https://nairametrics.com/2026/12/04/naira-holds-festive-ground-near-n1796-1-as-remittance-surge-meets-hawkish-bank-of-england/"
+   },
+   {
+    "date": "2026-12-03",
+    "titre": "Le Bénin demande à rejoindre le Centre de développement de l'OCDE",
+    "resume": "Approuvée en Conseil des ministres le 2 décembre, l'adhésion donnerait accès aux études et aux échanges de politiques de 56 pays membres.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.com/benin-adhesion-centre-developpement-ocde-ce-qui-change/"
+   },
+   {
+    "date": "2026-12-01",
+    "titre": "Bénin : pression fiscale visée à 16 % du PIB en 2029",
+    "resume": "Le cadrage 2027-2029 prévoit 15 % en 2027 et un déficit à 2,8 % du PIB, sans hausse des taux d'impôts existants : l'effort passe par l'élargissement de l'assiette et la numérisation.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/finances-publiques-le-benin-projette-de-porter-sa-pression-fiscale-a-16-du-pib-a-lhorizon-2029/"
+   },
+   {
     "date": "2026-12-05",
     "titre": "Prix alimentaires mondiaux : -1,3 % en novembre, mais le riz +4,8 %",
     "resume": "L'indice FAO s'établit à 132 points (+5,4 % sur un an) ; la hausse du riz importé peut peser sur l'inflation au Bénin, déjà remontée à 2,5 % en octobre.",
@@ -1928,34 +1956,6 @@
     "resume": "Il termine à 1 380 nairas pour un dollar, sa plus forte baisse mensuelle de 2026, et les réserves de change reculent à 53,99 milliards de dollars ; un naira plus faible renchérit les achats nigérians au Bénin.",
     "source": "The News Chronicle",
     "url": "https://thenews-chronicle.com/naira-suffers-biggest-monthly-loss-of-2026-despite-17-56bn-fx-turnover/"
-   },
-   {
-    "date": "2026-12-01",
-    "titre": "Conseil de l'Entente : réunion des ministres le 4 décembre à Lomé",
-    "resume": "Les cinq États membres (dont le Bénin) cherchent à financer l'institution, dont le programme 2026 était équilibré à 7,7 milliards FCFA.",
-    "source": "Bénin Web TV",
-    "url": "https://beninwebtv.bj/conseil-entente-lome-cinq-etats-financement-2027/"
-   },
-   {
-    "date": "2026-11-30",
-    "titre": "ECO : négociations encore ouvertes sur la gouvernance de la future monnaie de la CEDEAO",
-    "resume": "Le calendrier 2027-2030, le siège de la future banque centrale et le partage des infrastructures de paiement restent à trancher.",
-    "source": "La Nation",
-    "url": "https://lanation.bj/economie/monnaie-eco-le-partage-du-pouvoir-au-coeur-des-negociations"
-   },
-   {
-    "date": "2026-11-30",
-    "titre": "Togo-Inde : 3,36 milliards de dollars d'échanges en 2025-2026",
-    "resume": "Les échanges reculent légèrement ; la transformation locale du cajou, du soja et du karité a été discutée à la Foire de Lomé.",
-    "source": "Togo First",
-    "url": "https://www.togofirst.com/fr/gouvernance-economique/3011-20802-togo-inde-plus-de-3-milliards-d-echanges-commerciaux-la-transformation-locale-au-centre-des-discussions"
-   },
-   {
-    "date": "2026-11-30",
-    "titre": "Niger : la CNPC privée de champs pétroliers d'Agadem",
-    "resume": "Niamey reprend des champs non exploités après un ultimatum expiré le 28 novembre et réclame plus de 5 milliards de dollars ; l'État aurait cessé de financer l'oléoduc vers le Bénin.",
-    "source": "FinScans (d'après OilPrice)",
-    "url": "https://finscans.com/fr/news/2026/11/30/le-niger-retire-a-la-cnpc-les-champs-petroliers-dagadem"
    }
   ]
  },
@@ -2200,6 +2200,48 @@
   }
  ],
  "tendances": [
+  {
+   "date": "2026-12-04",
+   "titre": "Ghana : plafonds de retrait sans date de fin, huit banques toujours hors ligne",
+   "resume": "Une semaine après les cyberattaques, la banque centrale ghanéenne ne fixe aucune date pour lever les limites de transactions et huit banques commerciales n'ont pas rétabli leurs services en ligne.",
+   "source": "3News",
+   "url": "https://3news.com/business/banking/bank-of-ghana-no-date-limits-eight-banks-offline",
+   "implication": "Un incident prolongé de ce type montre ce que la future circulaire de la Commission bancaire veut éviter : une banque coupée de ses canaux numériques plusieurs jours perd revenus et confiance.",
+   "pistes": [
+    "Tester un scénario de coupure de plusieurs jours de la banque en ligne et de l'interface mobile money, avec un mode dégradé en agence.",
+    "Préparer un message client type et un dispositif d'information rapide en cas d'incident, en français et en langues locales.",
+    "Vérifier avec les opérateurs de mobile money et le GIM-UEMOA les procédures de coupure et de reprise des flux en cas d'attaque."
+   ],
+   "vigilance": "Les attaquants ciblent les infrastructures partagées (GhIPSS au Ghana) : une faille chez un tiers peut paralyser des banques saines."
+  },
+  {
+   "date": "2026-12-03",
+   "titre": "IA « agentique » : le régulateur de New York consulte les acteurs financiers",
+   "resume": "Le NYDFS lance une consultation de 26 questions sur les agents d'IA capables d'agir pour le compte des clients (paiements, souscriptions), avec réponses attendues avant le 16 février 2027.",
+   "source": "NYDFS",
+   "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI",
+   "implication": "Les grands régulateurs commencent à encadrer les assistants d'IA qui passent des opérations ; les standards qui en sortiront arriveront tôt ou tard dans l'UEMOA.",
+   "pistes": [
+    "Inventorier les usages d'IA déjà en place ou prévus (chatbot, scoring, détection de fraude) et documenter qui valide chaque décision.",
+    "Prévoir dans tout projet d'assistant client une limite claire sur les opérations qu'il peut exécuter sans confirmation humaine.",
+    "Suivre les conclusions de cette consultation pour anticiper les attentes de la BCEAO et de la Commission bancaire."
+   ],
+   "vigilance": "Des agents d'IA externes (applications tierces) pourraient bientôt initier des paiements au nom de nos clients, avec un risque de fraude difficile à attribuer."
+  },
+  {
+   "date": "2026-12-04",
+   "titre": "Mastercard change de directrice pour l'Afrique de l'Ouest",
+   "resume": "Kari Tukur, ancienne de Standard Chartered, Standard Bank et Access Bank, prend la tête de Mastercard pour l'Afrique de l'Ouest en tant que vice-présidente.",
+   "source": "allAfrica (Ghanaian Times)",
+   "url": "https://allafrica.com/stories/202612040607.html",
+   "implication": "Un changement de direction régionale ouvre souvent une fenêtre pour renégocier les programmes d'émission et les soutiens marketing.",
+   "pistes": [
+    "Solliciter un premier rendez-vous avec la nouvelle direction régionale pour présenter nos projets cartes au Bénin.",
+    "Préparer une demande de cofinancement d'une campagne d'usage des cartes pour les fêtes et le début 2027.",
+    "Comparer les conditions Mastercard et Visa avant le renouvellement de nos accords."
+   ],
+   "vigilance": "Les priorités de Mastercard en Afrique de l'Ouest restent tournées vers le Nigeria et le Ghana ; le Bénin doit faire valoir ses volumes."
+  },
   {
    "date": "2026-12-04",
    "titre": "Ghana : riposte nationale « Unified Shield » après les cyberattaques contre les paiements",
@@ -2717,48 +2759,6 @@
    "vigilance": "Les montants en jeu ne sont pas publiés et ces attaques évoluent vite : un dispositif figé deviendra rapidement insuffisant.",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html"
-  },
-  {
-   "date": "2026-11-23",
-   "titre": "Tokenisation : la BCE acceptera des titres numériques en garantie dès juin 2027",
-   "resume": "Les titres émis sur des plateformes de registre distribué agréées dans l'Union européenne pourront servir de garantie pour se refinancer auprès de l'Eurosystème, à condition d'être reliés aux dépositaires centraux ; les règles détaillées seront publiées au printemps 2027.",
-   "implication": "La tokenisation des titres entre dans la mécanique des banques centrales : la BCEAO et le marché UMOA-Titres pourraient suivre, ce qui changerait la gestion de notre portefeuille de titres publics et de notre refinancement.",
-   "pistes": [
-    "Suivre avec la Trésorerie les travaux du Laboratoire d'innovation financière de la BCEAO sur les titres numériques.",
-    "Identifier avec le groupe les partenaires de conservation de titres déjà engagés dans la tokenisation en Europe.",
-    "Sensibiliser nos clients institutionnels (assurances, caisses de retraite) aux futurs titres tokenisés pour nous positionner comme conservateur."
-   ],
-   "vigilance": "Il s'agit d'une décision européenne : aucune date ni règle comparable n'est annoncée dans l'UEMOA à ce stade.",
-   "source": "crypto.news",
-   "url": "https://crypto.news/ecb-tokenized-securities-collateral-june-2027"
-  },
-  {
-   "date": "2026-11-23",
-   "titre": "Stablecoins : les fintechs demandent des licences bancaires aux États-Unis",
-   "resume": "MoonPay sollicite une charte de banque fiduciaire nationale auprès de l'OCC pour émettre des stablecoins, après Galaxy Digital et Dave, en prévision des règles fédérales qui s'appliquent début 2027.",
-   "implication": "Les acteurs des cryptoactifs se transforment en banques régulées, ce qui rendra leurs services plus crédibles pour la diaspora et les entreprises béninoises qui commercent avec l'étranger.",
-   "pistes": [
-    "Comparer le coût et la rapidité de nos transferts internationaux avec ceux des émetteurs de stablecoins agréés.",
-    "Étudier avec le groupe un partenariat de correspondance avec un émetteur régulé pour les règlements commerciaux.",
-    "Former les équipes Conformité à reconnaître les flux venant de ces nouveaux établissements."
-   ],
-   "vigilance": "Les émetteurs étrangers ne sont pas autorisés à opérer dans l'UEMOA ; l'usage par nos clients doit rester dans le cadre de la réglementation des changes.",
-   "source": "American Banker",
-   "url": "https://www.americanbanker.com/news/moonpay-seeks-bank-charter-to-federally-issue-stablecoins"
-  },
-  {
-   "date": "2026-11-20",
-   "titre": "Stablecoins : banques centrales américaine et européenne en alerte",
-   "resume": "Le gouverneur de la Fed Christopher Waller juge que le monopole des banques sur les paiements se fissure, et Olaf Sleijpen (BCE) prévient qu'une panique sur les stablecoins pourrait forcer à revoir la politique monétaire.",
-   "implication": "Les monnaies numériques privées gagnent du terrain dans les transferts internationaux : les flux de la diaspora et du commerce vers le Bénin pourraient en partie contourner les banques.",
-   "pistes": [
-    "Suivre la position de la BCEAO sur les cryptoactifs et préparer une note sur l'exposition de nos clients",
-    "Rendre nos transferts internationaux et rapatriements de la diaspora plus rapides et moins chers pour rester compétitifs",
-    "Étudier avec le groupe les dépôts tokenisés comme réponse bancaire régulée"
-   ],
-   "vigilance": "Les cryptoactifs restent exclus du bac à sable de la BCEAO : toute offre doit attendre un cadre clair et respecter les règles anti-blanchiment.",
-   "source": "crypto.news ; The Coin Republic",
-   "url": "https://crypto.news/ecb-policymaker-warns-stablecoin-runs-could-force-interest-rate-changes"
   }
  ],
  "marche": {
@@ -3149,6 +3149,20 @@
   "url": "https://www.financialafrik.com/2026/12/05/la-quotidienne-des-marches-financiers-africains-sonatel-sonne-la-revolte-a-la-brvm-dangote-refinery-chahutee/"
  },
  "opportunites": [
+  {
+   "date": "2026-12-06",
+   "titre": "Électrification rurale : 44 milliards FCFA de travaux pour 376 localités (PERU II)",
+   "resume": "La SBEE lance un appel d'offres international en deux lots (Nord et Zou-Sud), financé par la BAD dans le cadre du PERU II, avec dépôt des offres jusqu'au 11 février 2027.",
+   "source": "Bénin Web TV",
+   "url": "https://beninwebtv.bj/benin-electrification-rurale-peru-ii-marche-376-localites/",
+   "implication": "Les entreprises candidates auront besoin de cautions de soumission puis de garanties de bonne exécution et d'avances de démarrage, des produits que nous pouvons placer avant février.",
+   "pistes": [
+    "Recenser dès décembre les entreprises d'électricité et de BTP clientes ou prospects susceptibles de soumissionner, et leur proposer des cautions de soumission délivrées rapidement.",
+    "Préparer une offre de préfinancement des marchés publics (avance de démarrage garantie, escompte des décomptes) adaptée aux règles de paiement de la BAD.",
+    "Proposer aux groupements étrangers attributaires l'ouverture de comptes de chantier et la paie des équipes locales via notre réseau."
+   ],
+   "vigilance": "Le risque d'exécution est élevé sur des chantiers dispersés en zone rurale, notamment au Nord : la solidité technique et financière des entreprises garanties doit être vérifiée."
+  },
   {
    "date": "2026-12-05",
    "titre": "Douane : plan stratégique 2027-2029 et transit numérisé avec le Nigeria",
@@ -3694,20 +3708,6 @@
    "vigilance": "Une émission réussie remplace souvent des crédits bancaires : il faut proposer le service d'arrangement avant qu'un concurrent ou une SGI ne capte le client.",
    "source": "Le Jecos",
    "url": "https://www.lejecos.com/Finance-verte-Swami-Agri-mobilise-30-milliards-de-FCFA-pour-renforcer-ses-capacites-de-production-et-de-stockage_a31870.html"
-  },
-  {
-   "date": "2026-11-17",
-   "titre": "SBEE : 52 milliards FCFA pour étendre le réseau électrique",
-   "resume": "La société d'électricité, qui compte 1,14 million de clients raccordés, a signé avec l'AFD 61,9 milliards FCFA de conventions dont 52,1 milliards pour étendre le réseau de distribution.",
-   "implication": "Des chantiers d'extension financés par l'AFD vont générer des marchés pour des entreprises béninoises d'électricité et de génie civil, qui auront besoin de cautions et d'avances.",
-   "pistes": [
-    "Identifier les entreprises retenues sur les lots d'extension du réseau et leur proposer cautions de marché et préfinancement.",
-    "Étudier avec la SBEE un partenariat d'encaissement des factures et du prépaiement via nos canaux digitaux et PI-SPI.",
-    "Proposer des crédits d'équipement solaire ou de raccordement aux ménages et PME nouvellement raccordés."
-   ],
-   "vigilance": "Les délais de paiement des marchés publics peuvent peser sur la trésorerie des entreprises sous-traitantes financées.",
-   "source": "La Nouvelle Tribune",
-   "url": "https://lanouvelletribune.info/2026/11/benin-la-sbee-fait-le-bilan-de-trois-ans-de-transformation-avec-114-million-de-clients-raccordes/"
   }
  ],
  "historique": {
@@ -4355,6 +4355,77 @@
      "url": "https://thesun.ng/naira-under-pressure-despite-cbns-1-3bn-intervention/"
     }
    ]
+  },
+  {
+   "periode": "Semaine du 30 novembre 2026",
+   "titre": "BCEAO : taux maintenu à 3 %, Coris en Bourse et nouvelles obligations en ligne au 1er décembre",
+   "points": [
+    {
+     "titre": "La BCEAO maintient son taux directeur à 3 %",
+     "texte": "Le 2 décembre à Dakar, le Comité de politique monétaire de la BCEAO a laissé inchangés le taux directeur (3 %), le guichet de prêt marginal (5 %) et les réserves obligatoires (3 %). Il relève toutefois une inflation remontée à 1,5 % au troisième trimestre et se dit prêt à agir si elle accélère.",
+     "implication": "Notre coût de refinancement reste stable pour finir l'année, mais une baisse des taux en 2027 devient moins probable.",
+     "pistes": [
+      "Annoncer aux entreprises clientes la stabilité de nos grilles de crédit et relancer les demandes de financement d'investissement en attente.",
+      "Proposer des crédits à taux fixe sur trois à cinq ans tant que le refinancement reste à 3 %.",
+      "Revoir la stratégie de souscription aux titres publics UMOA-Titres dans l'hypothèse d'un statu quo prolongé."
+     ],
+     "vigilance": "La flambée du maïs et des transports au Bénin pourrait pousser la BCEAO à resserrer en 2027.",
+     "source": "Financial Afrik",
+     "url": "https://www.financialafrik.com/2026/12/02/uemoa-la-bceao-maintient-ses-taux-directeurs-a-3-et-5/"
+    },
+    {
+     "titre": "Coris Bank : l'offre ivoirienne bouclée en 2 h 30, la béninoise suit le 7 décembre",
+     "texte": "L'offre de 20 % de Coris Bank Côte d'Ivoire (62,74 milliards FCFA à 7 720 FCFA l'action), prévue jusqu'au 4 décembre, a été close dès le 30 novembre après deux heures et demie. Coris Bank Bénin ouvrira à son tour 20 % de son capital du 7 au 11 décembre, à 4 700 FCFA l'action, pour environ 19,2 milliards FCFA.",
+     "implication": "Un concurrent mieux classé que nous va solliciter directement l'épargne des Béninois et gagner en visibilité auprès des clients.",
+     "pistes": [
+      "Proposer à nos clients patrimoniaux un service de souscription et de conservation de titres BRVM, avec un crédit adossé aux titres si besoin.",
+      "Prévoir que l'offre Coris Bank Bénin puisse être close dès le 7 décembre et préparer en amont les ordres des clients intéressés.",
+      "Prévoir une offre de dépôt à terme compétitive en décembre pour retenir l'épargne tentée par les actions."
+     ],
+     "vigilance": "Des retraits de dépôts à terme au profit de l'offre Coris sont possibles en décembre.",
+     "source": "Pi Business Info ; Bénin Web TV",
+     "url": "https://www.pibusinessinfo.com/brvm-opv-coris-bank-ci-record-2h30-coris-bank-benin/"
+    },
+    {
+     "titre": "Budget 2027 : vote en séance plénière le 8 décembre",
+     "texte": "Après l'examen en commission des budgets de chaque ministère, le projet de budget 2027 doit être voté en séance plénière le 8 décembre. Le gouvernement vise une croissance d'au moins 8 %, avec 1 597 milliards FCFA de dépenses sociales.",
+     "implication": "Les crédits votés orienteront la commande publique 2027 et donc les besoins de cautions, d'avances et de crédits de nos entreprises clientes.",
+     "pistes": [
+      "Recenser les clients titulaires de marchés publics dans les ministères les mieux dotés (agriculture, enseignement technique, infrastructures).",
+      "Préparer une offre de cautions de marché et d'avances sur créances publiques pour janvier 2027.",
+      "Analyser la loi de finances votée pour repérer toute mesure fiscale touchant les banques ou les placements."
+     ],
+     "vigilance": "La part importante de financements extérieurs dans certains budgets peut retarder les décaissements et les paiements aux entreprises.",
+     "source": "Le Matinal",
+     "url": "https://lematinal.bj/budget-general-de-letat-2027-le-gouvernement-mise-sur-une-croissance-dau-moins-8/"
+    },
+    {
+     "titre": "1er décembre : espèces des voyageurs et attestations CNSS passent en ligne",
+     "texte": "Dès le 1er décembre, les voyageurs devront déclarer en ligne à la douane les espèces qu'ils transportent, et la CNSS ne délivrera plus les attestations des employeurs qu'en ligne. Ces deux mesures poursuivent la dématérialisation des démarches au Bénin.",
+     "implication": "Nos clients voyageurs et entreprises auront besoin de justificatifs de retrait et de paiement en ligne, et nos dossiers de crédit devront intégrer les attestations CNSS électroniques.",
+     "pistes": [
+      "Informer les clients particuliers qui retirent de grosses sommes en devises des nouvelles règles de déclaration.",
+      "Adapter les listes de pièces des dossiers de crédit et de marchés pour accepter les attestations CNSS en ligne.",
+      "Proposer aux voyageurs fréquents une carte prépayée en devises comme alternative aux espèces."
+     ],
+     "vigilance": "Des clients mal informés pourraient voir leurs espèces retenues à la frontière et reprocher à la banque un manque de conseil.",
+     "source": "Bénin Web TV ; La Nouvelle Tribune",
+     "url": "https://beninwebtv.bj/benin-douane-declaration-argent-liquide-voyageurs-1er-decembre-2026/"
+    },
+    {
+     "titre": "Sécurité : cyberattaques au Ghana et fraude interne entre Abidjan et Dakar",
+     "texte": "Au Ghana, la banque centrale a dû abaisser les plafonds de transactions et allonger les horaires des agences après des cyberattaques contre plusieurs banques. Entre Abidjan et Dakar, des employés de banque figurent parmi les suspects d'un réseau de virements frauduleux de plusieurs milliards FCFA.",
+     "implication": "Les attaques et la fraude interne visent désormais des banques de la région : la continuité de nos services numériques et nos contrôles internes sont exposés.",
+     "pistes": [
+      "Tester notre plan de continuité d'activité sur un scénario d'arrêt de l'application mobile et des paiements par carte.",
+      "Renforcer la surveillance en temps réel des virements inhabituels et des accès des agents aux comptes clients.",
+      "Préparer un message clients rassurant prêt à diffuser en cas d'incident."
+     ],
+     "vigilance": "Un incident au Bénin pourrait conduire la BCEAO à imposer des plafonds ou des contrôles supplémentaires, comme au Ghana.",
+     "source": "MyJoyOnline ; Koaci",
+     "url": "https://www.myjoyonline.com/bog-intensifies-moves-to-protect-customers-funds-after-cyber-attacks/"
+    }
+   ]
   }
  ],
  "alerte": null,
@@ -4645,9 +4716,90 @@
   "Fenêtre islamique": "Branche d'une banque classique qui propose des produits conformes à la finance islamique, avec des guichets et une comptabilité séparés du reste de la banque.",
   "FEC (Facilité élargie de crédit)": "Programme de prêt du FMI à taux très bas pour les pays à faible revenu, versé par tranches après des revues régulières des réformes.",
   "Dites-le-nous une fois": "Principe selon lequel l'administration ne peut pas redemander à un usager une information ou un document que l'État possède déjà.",
-  "DTS (droits de tirage spéciaux)": "Unité de compte du FMI, calculée à partir d'un panier de grandes monnaies, dans laquelle sont exprimés ses prêts."
+  "DTS (droits de tirage spéciaux)": "Unité de compte du FMI, calculée à partir d'un panier de grandes monnaies, dans laquelle sont exprimés ses prêts.",
+  "PERU": "Projet d'électrification rurale financé notamment par la Banque africaine de développement pour raccorder des villages béninois au réseau électrique.",
+  "Pression fiscale": "Part de la richesse produite dans le pays (PIB) prélevée chaque année sous forme d'impôts et de taxes.",
+  "Caution de soumission": "Garantie bancaire jointe à une offre d'appel d'offres, qui assure l'acheteur public que l'entreprise signera le marché si elle le remporte."
  },
  "journal": [
+  {
+   "date": "2026-12-07",
+   "synthese": "La semaine s'ouvre sur la souscription à l'entrée en Bourse de Coris Bank Bénin (7-11 décembre) et le vote du budget 2027 prévu mardi ; le week-end a aussi apporté un appel d'offres de 44 milliards FCFA pour l'électrification rurale et rappelé, avec le Ghana, l'urgence du nouveau cadre de cybersécurité bancaire.",
+   "articles": [
+    {
+     "theme": "Bénin",
+     "date": "2026-12-06",
+     "titre": "Électrification rurale : la SBEE lance un appel d'offres de 44 milliards FCFA pour 376 localités",
+     "resume": "Dans le cadre du PERU II financé par la BAD (107,35 millions d'euros), deux lots couvrent le Nord (200 localités) et le Zou et le Sud (176 localités) ; les offres sont attendues jusqu'au 11 février 2027.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.bj/benin-electrification-rurale-peru-ii-marche-376-localites/"
+    },
+    {
+     "theme": "Bénin",
+     "date": "2026-12-03",
+     "titre": "Le Bénin demande à rejoindre le Centre de développement de l'OCDE",
+     "resume": "Le Conseil des ministres du 2 décembre a approuvé l'adhésion à ce forum de 56 pays consacré aux politiques de développement, où siègent déjà le Ghana, la Côte d'Ivoire, le Sénégal et le Togo.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.com/benin-adhesion-centre-developpement-ocde-ce-qui-change/"
+    },
+    {
+     "theme": "Régulation et marchés",
+     "date": "2026-12-04",
+     "titre": "Cybersécurité bancaire : 18 mois à partir de janvier 2027 pour se mettre en conformité",
+     "resume": "La circulaire de la Commission bancaire adoptée le 1er décembre impose une fonction cybersécurité dotée d'un budget, un responsable rattaché au directeur général et un plan de conformité sous six mois ; un incident majeur doit être signalé en 10 heures.",
+     "source": "Sika Finance",
+     "url": "https://www.sikafinance.com/marches/umoa-les-etablissements-financiers-ont-18-mois-des-janvier-2027-pour-creer-une-fonction-cybersecurite-et-nommer-un-rssi_66149"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-04",
+     "titre": "Ghana : aucune date pour lever les plafonds de retrait, huit banques encore hors ligne",
+     "resume": "La banque centrale ghanéenne maintient les limites de transactions imposées depuis le 29 novembre après les cyberattaques ; huit banques n'avaient toujours pas rétabli leurs services en ligne le 3 décembre au soir.",
+     "source": "3News",
+     "url": "https://3news.com/business/banking/bank-of-ghana-no-date-limits-eight-banks-offline"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-04",
+     "titre": "Nigeria : les fintechs admises sur le marché des changes avec 10 à 20 milliards de nairas de capital",
+     "resume": "La banque centrale crée trois catégories d'intermédiaires agréés depuis le 2 décembre, avec des seuils de transferts entrants pour les sociétés de transfert d'argent ; les anciennes autorisations expirent le 28 février 2027.",
+     "source": "Daily Trust",
+     "url": "https://dailytrust.com/cbn-sets-n10bn-n20bn-fx-capital-benchmark-for-fintechs-others/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-04",
+     "titre": "Nigeria : record des envois de la diaspora, à 1 milliard de dollars par mois",
+     "resume": "Les transferts progressent de 50 % sur un an et soutiennent le naira pendant les fêtes ; la banque centrale garde son taux directeur à 23 % et l'inflation est retombée à 14,06 % en octobre.",
+     "source": "Nairametrics",
+     "url": "https://nairametrics.com/2026/12/04/naira-holds-festive-ground-near-n1796-1-as-remittance-surge-meets-hawkish-bank-of-england/"
+    },
+    {
+     "theme": "Afrique",
+     "date": "2026-12-06",
+     "titre": "Burkina Faso : la Banque mondiale veut accélérer 25 projets représentant 4 milliards de dollars",
+     "resume": "Le nouveau directeur de division pour le Sahel a rencontré le Premier ministre le 4 décembre ; le cadre de partenariat 2026-2031 porte sur l'électricité, la santé, l'éducation et l'agriculture.",
+     "source": "Bénin Web TV",
+     "url": "https://beninwebtv.com/burkina-banque-mondiale-25-projets-deblocage-financements/"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-12-04",
+     "titre": "Mastercard nomme une nouvelle directrice pour l'Afrique de l'Ouest",
+     "resume": "Kari Tukur, passée par Standard Chartered, Standard Bank et Access Bank, devient vice-présidente et directrice pays pour la région, interlocutrice directe des banques émettrices de cartes.",
+     "source": "allAfrica (Ghanaian Times)",
+     "url": "https://allafrica.com/stories/202612040607.html"
+    },
+    {
+     "theme": "Monde",
+     "date": "2026-12-03",
+     "titre": "New York consulte le secteur financier sur les agents d'IA qui agissent pour les clients",
+     "resume": "Le régulateur financier de l'État de New York (NYDFS) pose 26 questions sur les usages, la cybersécurité et la protection des consommateurs ; réponses attendues avant le 16 février 2027.",
+     "source": "NYDFS",
+     "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI"
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "synthese": "Week-end marqué par les nouvelles règles de la BCEAO pour la banque islamique au 1er janvier 2027 et par le principe « Dites-le-nous une fois » au Bénin ; à l'international, le Sénégal paie toujours plus de 8 % sur le marché régional, le Nigeria audite les frais bancaires et le Ghana précise la cible de la cyberattaque, à la veille de la souscription de Coris Bank Bénin en Bourse lundi.",
